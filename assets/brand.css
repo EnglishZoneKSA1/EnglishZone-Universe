@@ -1,5 +1,13 @@
-/* English Zone — brand logos bar (English Zone · Masar · Riyada) */
-.brandbar{margin-top:24px;border-top:1px solid #e8e8ed;background:#fff;padding:14px 16px 18px}
-.brandbar .bb-inner{display:flex;justify-content:center;align-items:center;gap:14mm;flex-wrap:wrap}
-.brandbar .bb-inner img{height:12mm;object-fit:contain}
-@media print{.brandbar{page-break-inside:avoid}}
+/* English Zone — brand logos bar (English Zone · Masar · Riyada) — compact */
+.brandbar{margin-top:20px;border-top:1px solid #e8e8ed;background:#fff;padding:10px 16px 12px}
+.brandbar .bb-inner{display:flex;justify-content:center;align-items:center;gap:26px;flex-wrap:wrap}
+.brandbar .bb-inner img{height:22px;width:auto;max-height:22px;max-width:120px;object-fit:contain;opacity:.92}
+@media (max-width:640px){
+  .brandbar{padding:8px 12px 10px}
+  .brandbar .bb-inner{gap:16px}
+  .brandbar .bb-inner img{height:18px;max-height:18px;max-width:96px}
+}
+@media print{
+  .brandbar{page-break-inside:avoid;padding:6px 0}
+  .brandbar .bb-inner img{height:16px}
+}
