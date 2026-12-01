@@ -1,0 +1,16 @@
+{
+  "name": "English Zone — Interactive Learning Universe",
+  "short_name": "English Zone",
+  "description": "Interactive worksheets, games and revision plans for nine grades (Term 1).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "assets/logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

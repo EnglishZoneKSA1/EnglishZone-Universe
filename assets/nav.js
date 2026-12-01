@@ -1,10 +1,10 @@
-/* English Zone — shared navigation: back button + search link + keyboard shortcuts */
+/* English Zone — shared navigation: back button, search, favicon, keyboard hints */
 (function () {
   "use strict";
   var EN = (document.documentElement.lang || "").indexOf("en") === 0;
   var T = EN
-    ? { back: "Back", search: "Search", home: "Home" }
-    : { back: "رجوع", search: "بحث", home: "الرئيسية" };
+    ? { back: "Back", search: "Search", hint: "Tip: press 1–4 to answer, Enter to check." }
+    : { back: "رجوع", search: "بحث", hint: "نصيحة: اضغط 1–4 للاختيار، وEnter للتحقق." };
 
   function rootPath() {
     var m = location.pathname.match(/^\/(EnglishZone-?Universe)\//i);
@@ -12,7 +12,25 @@
   }
 
   function isHome() {
-    return /\/(index\.html)?$/.test(location.pathname) && !/\/EnglishZone-?Universe\/[a-z]/i.test(location.pathname);
+    return !/\/EnglishZone-?Universe\/[a-z]/i.test(location.pathname);
+  }
+
+  function head() {
+    var root = rootPath();
+    if (!document.querySelector('link[rel="icon"]')) {
+      var icon = document.createElement("link");
+      icon.rel = "icon"; icon.href = root + "assets/logo.png";
+      document.head.appendChild(icon);
+      var apple = document.createElement("link");
+      apple.rel = "apple-touch-icon"; apple.href = root + "assets/logo.png";
+      document.head.appendChild(apple);
+      var man = document.createElement("link");
+      man.rel = "manifest"; man.href = root + "manifest.json";
+      document.head.appendChild(man);
+      var theme = document.createElement("meta");
+      theme.name = "theme-color"; theme.content = "#f5f5f7";
+      document.head.appendChild(theme);
+    }
   }
 
   function ensureStyle() {
@@ -24,25 +42,28 @@
       "border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;font-weight:600;color:#1d1d1f;" +
       "cursor:pointer;transition:.18s;box-shadow:0 1px 2px rgba(0,0,0,.04);white-space:nowrap}" +
       ".ez-back:hover{background:#f7f7f9;transform:translateX(-1px)}" +
-      ".ez-back .ar{font-size:15px;line-height:1}" +
       ".ez-search{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #e8e8ed;" +
       "border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;color:#4b5563;text-decoration:none;" +
       "transition:.18s}" +
       ".ez-search:hover{color:#111;border-color:#d9d9e0}" +
       ".topbar .ez-tools{margin-inline-start:auto;display:flex;gap:8px;align-items:center}" +
-      "@media(max-width:760px){.ez-back span.lbl,.ez-search span.lbl{display:none}" +
-      ".ez-back,.ez-search{padding:8px 11px}}" +
-      "kbd{background:#f3f4f6;border:1px solid #e5e7eb;border-bottom-width:2px;border-radius:6px;" +
-      "padding:1px 6px;font-size:11.5px;font-family:ui-monospace,monospace}";
+      ".ez-hint{position:fixed;inset-inline-start:18px;bottom:18px;background:#1d1d1f;color:#fff;" +
+      "padding:10px 16px;border-radius:999px;font-size:12.5px;box-shadow:0 10px 26px rgba(0,0,0,.22);" +
+      "z-index:60;opacity:0;transform:translateY(8px);transition:.3s;cursor:pointer;max-width:80vw}" +
+      ".ez-hint.show{opacity:1;transform:none}" +
+      "@media(max-width:760px){.ez-back span.lbl,.ez-search span.lbl{display:none}.ez-back,.ez-search{padding:8px 11px}}";
     document.head.appendChild(css);
   }
 
   function build() {
+    head();
     ensureStyle();
     var bar = document.querySelector(".topbar .wrap") || document.querySelector("header .wrap");
     if (!bar) return;
-    if (bar.querySelector(".ez-tools")) return;
-
+    if (bar.querySelector(".ez-tools")) {
+      injectHint();
+      return;
+    }
     var tools = document.createElement("div");
     tools.className = "ez-tools";
 
@@ -66,23 +87,41 @@
     tools.appendChild(search);
 
     var nav = bar.querySelector("nav");
-    if (nav) bar.insertBefore(tools, nav);
-    else bar.appendChild(tools);
+    if (nav) bar.insertBefore(tools, nav); else bar.appendChild(tools);
+    injectHint();
   }
 
-  /* keyboard: 1-6 choose an option, Enter checks, Backspace goes back */
+  function injectHint() {
+    if (document.querySelector(".ez-hint")) return;
+    if (!document.querySelector(".q[data-type=mcq]")) return;
+    if (window.innerWidth < 900) return;
+    if (sessionStorage.getItem("ezHintSeen")) return;
+    var h = document.createElement("div");
+    h.className = "ez-hint";
+    h.textContent = T.hint;
+    document.body.appendChild(h);
+    setTimeout(function () { h.classList.add("show"); }, 900);
+    var hide = function () {
+      h.classList.remove("show");
+      sessionStorage.setItem("ezHintSeen", "1");
+      setTimeout(function () { h.remove(); }, 400);
+    };
+    h.addEventListener("click", hide);
+    setTimeout(hide, 8000);
+  }
+
   function keys() {
     document.addEventListener("keydown", function (e) {
       if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
-      var q = document.querySelector(".q[data-type=mcq]");
-      if (/^[1-6]$/.test(e.key) && q) {
-        var box = q.querySelector(".opts");
+      if (/^[1-6]$/.test(e.key)) {
+        var q = document.querySelector(".q[data-type=mcq]:not(.done)") || document.querySelector(".q[data-type=mcq]");
+        var box = q && q.querySelector(".opts");
         var btn = box && box.children[parseInt(e.key, 10) - 1];
         if (btn) { btn.click(); e.preventDefault(); }
       }
       if (e.key === "Enter") {
-        var check = document.querySelector(".q:not(.done) .check, .q .check");
-        if (check && !check.disabled) { check.click(); e.preventDefault(); }
+        var check = document.querySelector(".q .check:not([disabled])");
+        if (check) { check.click(); e.preventDefault(); }
       }
     });
   }
