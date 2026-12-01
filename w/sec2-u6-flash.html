@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Going Green — Flashcards · Second Secondary · English Zone</title>
+<link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/share.css">
+<style>.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.fc .card{cursor:pointer;min-height:120px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.fc .def{display:none;font-size:13px;color:#6e6e73;line-height:1.5}
+.fc .card.open .def{display:block}
+.fc .w{font-weight:800;font-size:17px;direction:ltr}
+.print-note{font-size:12.5px;color:#6e6e73}</style></head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a href="../index.html"><img src="../assets/logo.png" alt="English Zone"></a>
+  <div class="brandtxt">Mega Goal 2 · Second Secondary · Unit 6 · Cards</div>
+  <nav><a href="../u/sec2-u6.html">Lesson hub</a><a href="../progress.html">My progress</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="crumb">Home › Second Secondary › Term 1 › Unit 6 › Flashcards</div>
+  <section class="hero" style="padding-bottom:8px">
+    <h1>Going Green — Flashcards</h1>
+    <p class="print-note">Tap a card to reveal the definition · print to cut.</p>
+    <span class="pill" id="card-progress">…</span>
+    <a class="pill" href="../u/sec2-u6.html">All unit material</a>
+  </section>
+  <section class="worksheet"><div class="fc"><div class="card"><div class="w">environment</div><div class="def">the air, water and land around us</div></div><div class="card"><div class="w">recycling</div><div class="def">turning waste into something useful again</div></div><div class="card"><div class="w">energy</div><div class="def">power that makes things work, such as electricity</div></div><div class="card"><div class="w">pollution</div><div class="def">damage to air or water from waste</div></div><div class="card"><div class="w">climate</div><div class="def">the usual weather of a place over many years</div></div><div class="card"><div class="w">waste</div><div class="def">material that is thrown away</div></div></div>
+    <p class="print-note" style="margin-top:14px">Definitions are written for this unit and match the book's topic.</p>
+  </section>
+</main>
+<footer class="wrap" style="padding-bottom:16mm">English Zone · flashcards</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('.fc .card').forEach(function (c) {
+    c.addEventListener('click', function () { c.classList.toggle('open'); });
+  });
+});
+</script>
+<script src="../assets/share.js"></script><script src="../assets/brand.js"></script>
+<script src="../assets/nav.js"></script>
+</body></html>
