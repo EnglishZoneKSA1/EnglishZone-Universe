@@ -46,6 +46,21 @@
     toast("🎉 أحسنت! أكملت ورقة العمل");
   }
 
+
+  function saveProgress() {
+    try {
+      var all = JSON.parse(localStorage.getItem("ezProgress") || "{}");
+      var key = location.pathname;
+      all[key] = {
+        title: (document.title || "").split("·")[0].trim(),
+        s: state.score, t: state.total, d: state.done,
+        p: state.total ? Math.round(state.score / state.total * 100) : 0,
+        when: new Date().toISOString()
+      };
+      localStorage.setItem("ezProgress", JSON.stringify(all));
+    } catch (e) { }
+  }
+
   function mark(q, ok, why) {
     if (q.dataset.done) return;
     q.dataset.done = "1";
@@ -59,6 +74,7 @@
     q.classList.add(ok ? "pop" : "shake");
     setTimeout(function () { q.classList.remove("pop", "shake"); }, 420);
     refresh();
+    saveProgress();
   }
 
   /* multiple choice (also used for odd-one-out) */
