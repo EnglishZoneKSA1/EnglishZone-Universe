@@ -120,3 +120,38 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0;color:var
   .topbar,.bar,footer,.sharebar,.brandbar{display:none}
   .worksheet,.q,.card{box-shadow:none;border-color:#ddd}
 }
+
+/* ---------- restored worksheet & game components ---------- */
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair{padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;
+  background:#fff;font-size:14.5px;transition:.18s;text-align:center}
+.pair:hover{border-color:#c9c9cf}
+.pair.sel{border-color:var(--ink);background:#f3f4f6}
+.pair.done{border-color:var(--ok);background:#eef8f1;color:#12602f;opacity:.8;cursor:default}
+.bank{display:flex;flex-wrap:wrap;gap:8px}
+.tok{display:inline-flex;align-items:center;padding:9px 13px;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;font-size:14.5px;cursor:pointer;transition:.15s}
+.tok:hover{border-color:#c9c9cf}
+.tok.used{opacity:.35;pointer-events:none}
+.line{min-height:48px;border:1.5px dashed #d1d5db;border-radius:12px;padding:10px;display:flex;
+  flex-wrap:wrap;gap:8px;margin-top:10px;background:#fcfcfd}
+.check{font-size:13px;padding:8px 14px}
+.passage{direction:ltr;text-align:left;line-height:1.8;font-size:15.5px;color:#333;max-width:78ch}
+.flash-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.flash{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center;cursor:pointer;transition:.2s}
+.flash:hover{box-shadow:var(--shadow)}
+.flash img{height:34mm;width:100%;object-fit:cover;border-radius:10px}
+.flash .word{font-weight:700;margin-top:8px;direction:ltr}
+.flash .reveal{display:none;font-size:13.5px;color:var(--muted);margin-top:6px;direction:ltr}
+.flash.open .reveal{display:block}
+.wsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(60px,1fr));gap:6px}
+.wsgrid .cell{border:1px solid var(--line);border-radius:8px;height:34px;display:grid;place-items:center;
+  font-weight:600;font-size:13px;direction:ltr;background:#fff}
+.talk-card{background:#fff}
+.model{direction:ltr;text-align:left}
+.direction-ltr,.d{direction:ltr;text-align:left}
+.col-a,.col-b{display:flex;flex-direction:column;gap:10px}
+.ex{direction:ltr;text-align:left;color:#333;font-size:14.5px;margin:4px 0}
+.pic-q{display:block;width:100%;max-height:44mm;object-fit:contain;margin:8px 0 10px;border-radius:10px}
+.gap-slot{color:var(--brand);border-bottom:3px solid var(--brand);padding:0 6px}
+@media print{ .pair,.tok,.flash{border-color:#ddd} }
