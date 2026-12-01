@@ -1,0 +1,35 @@
+/* English Zone — games styling (memory · quiz · scramble · builder) */
+.mem-grid{display:grid;grid-template-columns:repeat(4,minmax(0,120px));gap:10px;margin-top:14px;justify-content:center}
+.mem-card{position:relative;aspect-ratio:3/4;max-width:120px;border:1.5px solid var(--line);border-radius:14px;background:#fff;
+  cursor:pointer;padding:0;overflow:hidden;transition:.18s;font:inherit}
+.mem-card:hover{border-color:#bbb}
+.mem-card .face{position:absolute;inset:0;display:grid;place-items:center;padding:6px;font-weight:800;font-size:13px}
+.mem-card .front{background:#111;color:#fff;font-size:22px}
+.mem-card .back{opacity:0;background:#fff}
+.mem-card .back img{max-height:100%;max-width:100%;object-fit:contain}
+.mem-card.flip .front,.mem-card.done .front{opacity:0}
+.mem-card.flip .back,.mem-card.done .back{opacity:1}
+.mem-card.done{border-color:var(--ok);background:#ecfdf5}
+.hud{display:flex;gap:18px;font-size:14px;color:#374151;margin-bottom:6px}
+.hud b{color:#111}
+.quiz-box,.scr-box,.bld-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.quiz-hud{display:flex;gap:16px;font-size:13.5px;color:#374151;align-items:center;flex-wrap:wrap}
+.qtime{flex:1;min-width:120px;height:8px;background:#eee;border-radius:99px;overflow:hidden}
+.qtime>i{display:block;height:100%;width:100%;background:var(--brand);transition:width .1s linear}
+.qstem{font-size:20px;margin:14px 0 12px}
+.qopts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qopts .opt{padding:14px;font-size:16px;text-align:center}
+.quiz-end{text-align:center;padding:16px}
+.quiz-end h3{font-size:22px;margin-bottom:8px}
+.scr-clue{margin:12px 0;min-height:60px;display:grid;place-items:center;font-size:20px;font-weight:800}
+.scr-clue img{max-height:110px}
+.scr-line,.scr-bank,.bld-line,.bld-bank{display:flex;flex-wrap:wrap;gap:8px;min-height:52px;
+  border:1.5px dashed #d1d5db;border-radius:12px;padding:10px;margin:8px 0}
+.scr-bank,.bld-bank{border-style:solid;border-color:#eee;background:#fafafa}
+.tok{font:inherit;font-weight:800;cursor:pointer}
+.scr-tok,.bld-tok{min-width:38px;justify-content:center}
+.row{display:flex;gap:10px;margin-top:6px}
+@media (max-width:640px){
+  .mem-grid{grid-template-columns:repeat(3,1fr)}
+  .qopts{grid-template-columns:1fr}
+}
