@@ -29,9 +29,9 @@ function render() {
  var el = document.createElement('div');
  el.className = 'card';
  el.innerHTML = '<h3>' + (v.title || k) + '</h3>' +
-  '<div class="meta">' + (v.s || 0) + ' / ' + (v.t || 0) + ' · ' + (v.p || 0) + '%</div>' +
-  '<div class="prog" style="margin-top:8px"><i style="width:' + (v.p || 0) + '%"></i></div>' +
-  '<a class="btn ghost" style="margin-top:10px;padding:7px 12px;font-size:13px" href="' + k + '">افتح الورقة</a>';
+ '<div class="meta">' + (v.s || 0) + ' / ' + (v.t || 0) + ' · ' + (v.p || 0) + '%</div>' +
+ '<div class="prog" style="margin-top:8px"><i style="width:' + (v.p || 0) + '%"></i></div>' +
+ '<a class="btn ghost" style="margin-top:10px;padding:7px 12px;font-size:13px" href="' + k + '">افتح الورقة</a>';
  list.appendChild(el);
  });
  document.getElementById('summary').textContent = keys.length
