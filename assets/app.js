@@ -47,12 +47,13 @@
   }
 
   function mark(q, ok, why) {
+    if (q.dataset.done) return;
     q.dataset.done = "1";
     state.done++;
     if (ok) state.score++;
     var fb = q.querySelector(".fb");
     if (fb) {
-      fb.textContent = ok ? "✔ إجابة صحيحة" : ("✘ " + (why || "راجع القاعدة وحاول مرة أخرى"));
+      fb.textContent = ok ? "✔ Correct" : ("✘ " + (why || "Try again after you study the rule"));
       fb.className = "fb " + (ok ? "ok" : "bad");
     }
     q.classList.add(ok ? "pop" : "shake");
@@ -60,14 +61,12 @@
     refresh();
   }
 
-  /* ---------- multiple choice ---------- */
+  /* multiple choice (also used for odd-one-out) */
   function initMcq(root) {
     $$(".q[data-type=mcq]", root).forEach(function (q) {
-      var answered = false;
       $$(".opt", q).forEach(function (opt) {
         opt.addEventListener("click", function () {
-          if (answered) return;
-          answered = true;
+          if (q.dataset.done) return;
           var ok = opt.dataset.ok === "1";
           $$(".opt", q).forEach(function (o) {
             o.classList.remove("sel");
@@ -80,7 +79,24 @@
     });
   }
 
-  /* ---------- gap fill (typing) ---------- */
+  /* true / false */
+  function initTf(root) {
+    $$(".q[data-type=tf]", root).forEach(function (q) {
+      $$(".opt", q).forEach(function (opt) {
+        opt.addEventListener("click", function () {
+          if (q.dataset.done) return;
+          var ok = opt.dataset.val === q.dataset.answer;
+          $$(".opt", q).forEach(function (o) {
+            if (o.dataset.val === q.dataset.answer) o.classList.add("ok");
+          });
+          if (!ok) opt.classList.add("bad");
+          mark(q, ok, "Answer: " + (q.dataset.answer === "T" ? "True" : "False"));
+        });
+      });
+    });
+  }
+
+  /* gap fill (typed) */
   function initGap(root) {
     $$(".q[data-type=gap]", root).forEach(function (q) {
       var input = q.querySelector("input.blank");
@@ -92,14 +108,14 @@
         var val = (input.value || "").trim().toLowerCase().replace(/\s+/g, " ");
         var ok = accept.indexOf(val) !== -1;
         input.style.borderColor = ok ? "#15803d" : "#b91c1c";
-        mark(q, ok, "الصيغة الصحيحة: " + (q.dataset.answer || "").split("|")[0]);
+        mark(q, ok, "Answer: " + (q.dataset.answer || "").split("|")[0]);
       }
       if (check) check.addEventListener("click", verify);
       input.addEventListener("keydown", function (e) { if (e.key === "Enter") verify(); });
     });
   }
 
-  /* ---------- matching (click a word, then its meaning) ---------- */
+  /* matching (click a word, then its picture/meaning) */
   function initMatch(root) {
     $$(".q[data-type=match]", root).forEach(function (q) {
       var items = $$(".pair", q);
@@ -114,25 +130,25 @@
             pickA = p;
             return;
           }
-          if (!pickA) { toast("اختر الكلمة أولًا"); return; }
+          if (!pickA) { toast("Choose a word first"); return; }
           if (p.dataset.k === pickA.dataset.k) {
             p.classList.add("done"); pickA.classList.add("done");
             p.classList.remove("sel"); pickA.classList.remove("sel");
             pickA = null; solved++;
-            toast("✔ زوج صحيح");
-            if (solved === total) mark(q, misses === 0, "راجع الأزواج التي أخطأت فيها");
+            toast("✔ Correct pair");
+            if (solved === total) mark(q, misses === 0, "Review the pairs you missed");
           } else {
             misses++;
             p.classList.add("shake");
             setTimeout(function () { p.classList.remove("shake"); }, 350);
-            toast("✘ ليس الزوج الصحيح");
+            toast("✘ Not the right pair");
           }
         });
       });
     });
   }
 
-  /* ---------- sentence order ---------- */
+  /* sentence building */
   function initOrder(root) {
     $$(".q[data-type=order]", root).forEach(function (q) {
       var bank = q.querySelector(".bank");
@@ -147,13 +163,13 @@
       if (check) check.addEventListener("click", function () {
         if (q.dataset.done) return;
         var val = $$(".tok", line).map(function (t) { return t.textContent; }).join(" ").replace(/\s+/g, " ").trim();
-        var ok = val.toLowerCase() === target.toLowerCase();
-        mark(q, ok, "الجملة: " + target);
+        var ok = val.toLowerCase().replace(/[.!?]$/, "") === target.toLowerCase().replace(/[.!?]$/, "");
+        mark(q, ok, "Answer: " + target);
       });
     });
   }
 
-  /* ---------- spelling ---------- */
+  /* spelling */
   function initSpell(root) {
     $$(".q[data-type=spell]", root).forEach(function (q) {
       var input = q.querySelector("input.blank");
@@ -162,7 +178,7 @@
         if (q.dataset.done) return;
         var ok = (input.value || "").trim().toLowerCase() === (q.dataset.answer || "").toLowerCase();
         input.style.borderColor = ok ? "#15803d" : "#b91c1c";
-        mark(q, ok, "الكتابة الصحيحة: " + q.dataset.answer);
+        mark(q, ok, "Correct spelling: " + q.dataset.answer);
       }
       if (check) check.addEventListener("click", verify);
       input.addEventListener("keydown", function (e) { if (e.key === "Enter") verify(); });
@@ -172,11 +188,15 @@
   function boot() {
     state.total = $$(".q[data-type]").length;
     var cp = $("#card-progress");
-    if (cp) { cp.textContent = state.total + " نشاط تفاعلي"; }
-    initMcq(document); initGap(document); initMatch(document); initOrder(document); initSpell(document);
-    var ta = $("#writing");
-    if (ta) { var wq = ta.closest(".q"); if (wq) { wq.dataset.type = "write"; state.total++; } }
+    if (cp) cp.textContent = state.total + " نشاط تفاعلي";
+    initMcq(document); initTf(document); initGap(document); initMatch(document);
+    initOrder(document); initSpell(document);
     refresh();
+    var ta = $("#writing");
+    if (ta) {
+      var wq = ta.closest(".q");
+      if (wq) { wq.dataset.type = "write"; state.total++; }
+    }
     var reset = $("#reset");
     if (reset) reset.addEventListener("click", function () { location.reload(); });
   }

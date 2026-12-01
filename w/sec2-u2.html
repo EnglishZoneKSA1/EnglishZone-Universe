@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health &amp; Lifestyle · الثاني الثانوي · English Zone</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a href="../index.html"><img src="../assets/logo.png" alt="English Zone"></a>
+  <div class="brandtxt">Mega Goal 2 · Second Secondary · Unit 2</div>
+  <nav><a href="../grade/sec2-s1.html">كل الوحدات</a><a href="#" onclick="window.print();return false;">طباعة</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="crumb">الرئيسية ‹ الثاني الثانوي ‹ الفصل الأول ‹ الوحدة 2</div>
+  <section class="hero" style="padding-bottom:0">
+    <h1>Health &amp; Lifestyle — Interactive Worksheet</h1>
+    <p>نسخة تفاعلية مطابقة لورقة العمل المطبوعة. أجب ثم اضغط «تحقق» — النتيجة تظهر فورًا.</p>
+    <span class="pill" id="card-progress">…</span><span class="pill">تصحيح فوري</span>
+    <a class="pill" href="../pdfs/Mega Goal 2 - Term 1.pdf" target="_blank">النسخة المطبوعة PDF</a>
+  </section>
+  <section class="worksheet">
+<div class="q" data-type="match"><div class="n">1</div><p class="stem">Match each word with its picture / meaning.</p><div class="pairs"><div class="col-a"><div class="pair" data-side="a" data-k="0">streaming</div><div class="pair" data-side="a" data-k="1">download</div><div class="pair" data-side="a" data-k="2">asthma</div><div class="pair" data-side="a" data-k="3">paramedic</div></div><div class="col-b"><div class="pair" data-side="b" data-k="0">بث مباشر</div><div class="pair" data-side="b" data-k="2">ربو</div><div class="pair" data-side="b" data-k="3">مسعف</div><div class="pair" data-side="b" data-k="1">تحميل</div></div></div><div class="fb"></div></div>
+<div class="q" data-type="spell" data-answer="streaming"><div class="n">2</div><p class="stem">Write the word: <b>streaming</b> <button class="btn ghost check" style="padding:6px 12px;font-size:13px">تحقق</button></p><input class="blank" type="text" placeholder="spell the word"><div class="fb"></div></div>
+<div class="q" data-type="spell" data-answer="download"><div class="n">3</div><p class="stem">Write the word: <b>download</b> <button class="btn ghost check" style="padding:6px 12px;font-size:13px">تحقق</button></p><input class="blank" type="text" placeholder="spell the word"><div class="fb"></div></div>
+<div class="q" data-type="spell" data-answer="asthma"><div class="n">4</div><p class="stem">Write the word: <b>asthma</b> <button class="btn ghost check" style="padding:6px 12px;font-size:13px">تحقق</button></p><input class="blank" type="text" placeholder="spell the word"><div class="fb"></div></div>
+<div class="q" data-type="spell" data-answer="paramedic"><div class="n">5</div><p class="stem">Write the word: <b>paramedic</b> <button class="btn ghost check" style="padding:6px 12px;font-size:13px">تحقق</button></p><input class="blank" type="text" placeholder="spell the word"><div class="fb"></div></div>
+<div class="q"><div class="n">6</div><p class="stem">Writing task</p><p class="meta" style="color:#6b7280;font-size:13px">Write a short paragraph using five words from this unit.</p><textarea id="writing" rows="4" style="width:100%;border:1.5px solid #e5e7eb;border-radius:10px;padding:10px;font:inherit"></textarea></div>
+  </section>
+  <div class="bar"><div class="wrap">
+    <div class="prog"><i id="prog"></i></div>
+    <div class="score" dir="ltr">Score: <span id="pct">0%</span> · <span id="score">0 / 0</span></div>
+    <button class="btn ghost" id="reset">إعادة</button>
+  </div></div>
+</main>
+<footer><div class="wrap">English Zone · Interactive Learning Universe</div></footer>
+<script>document.addEventListener('DOMContentLoaded',function(){var t=document.getElementById('writing');if(!t)return;var k='ez-w-sec2-2';t.value=localStorage.getItem(k)||'';t.addEventListener('input',function(){localStorage.setItem(k,t.value);});});</script>
+<script src="../assets/app.js"></script>
+</body></html>
