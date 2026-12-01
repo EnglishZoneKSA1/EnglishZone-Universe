@@ -71,3 +71,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;color:var
 
 .q .fb:empty{display:none}
 .q{overflow:visible}
+
+.picgrid.picgrid3{grid-template-columns:repeat(3,1fr)}
+.picgrid.picgrid3 img{height:30mm}
+.picgrid figcaption{font-size:9pt;color:#333}
