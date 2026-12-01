@@ -1,3 +1,6 @@
+var isEN = (document.documentElement.lang || '').indexOf('en') === 0;
+var LBL = isEN ? {tasks:'interactive tasks', score:'Score', reset:'Reset', check:'Check'}
+               : {tasks:'نشاط تفاعلي', score:'الدرجة', reset:'إعادة', check:'تحقق'};
 /* English Zone Interactive — tiny engine (no libraries) */
 (function () {
   "use strict";
@@ -204,7 +207,7 @@
   function boot() {
     state.total = $$(".q[data-type]").length;
     var cp = $("#card-progress");
-    if (cp) cp.textContent = state.total + " نشاط تفاعلي";
+    if (cp) cp.textContent = state.total + " " + LBL.tasks;
     initMcq(document); initTf(document); initGap(document); initMatch(document);
     initOrder(document); initSpell(document);
     refresh();
