@@ -4,42 +4,42 @@
 </head>
 <body>
 <header class="topbar"><div class="wrap">
-  <a href="index.html"><img src="assets/logo.png" alt="English Zone"></a>
-  <div class="brandtxt">تقدّمي</div>
-  <nav><a href="progress.html">تقدّمي</a><a href="index.html">الرئيسية</a><a href="games.html">الألعاب</a></nav>
+ <a href="index.html"><img src="assets/logo.png" alt="English Zone"></a>
+ <div class="brandtxt">تقدّمي</div>
+ <nav><a href="progress.html">تقدّمي</a><a href="index.html">الرئيسية</a><a href="games.html">الألعاب</a></nav>
 </div></header>
 <main class="wrap">
-  <div class="crumb">الرئيسية ‹ تقدّمي</div>
-  <section class="hero"><h1>تقدّمي في أوراق العمل</h1>
-    <p>كل نتيجة تُحفظ على هذا الجهاز فقط (بدون حساب ولا بيانات شخصية).</p>
-    <div id="summary" class="pill">…</div>
-    <button class="btn ghost" id="clr" style="margin-inline-start:10px">تصفير السجل</button>
-  </section>
-  <section class="section"><div id="list" class="grid g3"></div></section>
+ <div class="crumb">الرئيسية ‹ تقدّمي</div>
+ <section class="hero"><h1>تقدّمي في أوراق العمل</h1>
+ <p>كل نتيجة تُحفظ على هذا الجهاز فقط (بدون حساب ولا بيانات شخصية).</p>
+ <div id="summary" class="pill">…</div>
+ <button class="btn ghost" id="clr" style="margin-inline-start:10px">تصفير السجل</button>
+ </section>
+ <section class="section"><div id="list" class="grid g3"></div></section>
 </main>
 <footer><div class="wrap">English Zone · Interactive Learning Universe</div></footer>
 <script>
 function load() { try { return JSON.parse(localStorage.getItem('ezProgress') || '{}'); } catch (e) { return {}; } }
 function render() {
-  var d = load(), keys = Object.keys(d), total = 0, sc = 0, list = document.getElementById('list');
-  list.innerHTML = '';
-  keys.sort(function (a, b) { return (d[b].when || '').localeCompare(d[a].when || ''); });
-  keys.forEach(function (k) {
-    var v = d[k]; total += v.t || 0; sc += v.s || 0;
-    var el = document.createElement('div');
-    el.className = 'card';
-    el.innerHTML = '<h3>' + (v.title || k) + '</h3>' +
-      '<div class="meta">' + (v.s || 0) + ' / ' + (v.t || 0) + ' · ' + (v.p || 0) + '%</div>' +
-      '<div class="prog" style="margin-top:8px"><i style="width:' + (v.p || 0) + '%"></i></div>' +
-      '<a class="btn ghost" style="margin-top:10px;padding:7px 12px;font-size:13px" href="' + k + '">افتح الورقة</a>';
-    list.appendChild(el);
-  });
-  document.getElementById('summary').textContent = keys.length
-    ? (keys.length + ' ورقة · مجموع النقاط ' + sc + ' / ' + total)
-    : 'لا يوجد سجل بعد — ابدأ بأي ورقة عمل';
+ var d = load(), keys = Object.keys(d), total = 0, sc = 0, list = document.getElementById('list');
+ list.innerHTML = '';
+ keys.sort(function (a, b) { return (d[b].when || '').localeCompare(d[a].when || ''); });
+ keys.forEach(function (k) {
+ var v = d[k]; total += v.t || 0; sc += v.s || 0;
+ var el = document.createElement('div');
+ el.className = 'card';
+ el.innerHTML = '<h3>' + (v.title || k) + '</h3>' +
+  '<div class="meta">' + (v.s || 0) + ' / ' + (v.t || 0) + ' · ' + (v.p || 0) + '%</div>' +
+  '<div class="prog" style="margin-top:8px"><i style="width:' + (v.p || 0) + '%"></i></div>' +
+  '<a class="btn ghost" style="margin-top:10px;padding:7px 12px;font-size:13px" href="' + k + '">افتح الورقة</a>';
+ list.appendChild(el);
+ });
+ document.getElementById('summary').textContent = keys.length
+ ? (keys.length + ' ورقة · مجموع النقاط ' + sc + ' / ' + total)
+ : 'لا يوجد سجل بعد — ابدأ بأي ورقة عمل';
 }
 document.getElementById('clr').addEventListener('click', function () {
-  if (confirm('تصفير السجل على هذا الجهاز؟')) { localStorage.removeItem('ezProgress'); render(); }
+ if (confirm('تصفير السجل على هذا الجهاز؟')) { localStorage.removeItem('ezProgress'); render(); }
 });
 render();
 </script>
