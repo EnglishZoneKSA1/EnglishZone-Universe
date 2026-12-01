@@ -20,3 +20,10 @@
 .arc-toast.good{background:#15803d}
 .arc-toast.bad{background:#b91c1c}
 @media print{.arc{display:none}}
+
+.arc-stem.in{animation:arcIn .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes arcIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.arc-confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:75}
+.arc-confetti i{position:absolute;top:-12px;width:8px;height:12px;border-radius:2px;opacity:.9;
+  animation:arcFall linear forwards}
+@keyframes arcFall{to{transform:translateY(105vh) rotate(520deg)}}

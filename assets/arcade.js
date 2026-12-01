@@ -18,6 +18,20 @@
     clearTimeout(el._t); el._t = setTimeout(function () { el.className = "arc-toast"; }, 1200);
   }
 
+  function confetti() {
+    var wrap = document.createElement("div"); wrap.className = "arc-confetti"; document.body.appendChild(wrap);
+    var colors = ["#0f766e", "#111", "#b45309", "#15803d"];
+    for (var i = 0; i < 40; i++) {
+      var p = document.createElement("i");
+      p.style.left = Math.random() * 100 + "%";
+      p.style.background = colors[i % colors.length];
+      p.style.animationDuration = (1 + Math.random() * 1.2) + "s";
+      p.style.animationDelay = (Math.random() * 0.3) + "s";
+      wrap.appendChild(p);
+    }
+    setTimeout(function () { wrap.remove(); }, 2600);
+  }
+
   /* ---------- shared shell ---------- */
   function shell(root, items, draw, onAnswer) {
     var wrap = document.createElement("div"); wrap.className = "arc";
@@ -40,7 +54,8 @@
       var it = items[state.i];
       wrap.querySelector("#arc-q").textContent = state.i + 1;
       wrap.querySelector("#arc-s").textContent = state.score;
-      wrap.querySelector("#arc-stem").textContent = it.q;
+      var st = wrap.querySelector("#arc-stem"); st.textContent = it.q;
+      st.classList.remove("in"); void st.offsetWidth; st.classList.add("in");
       var box = wrap.querySelector("#arc-opts"); box.innerHTML = "";
       shuffle(it.o.slice()).forEach(function (opt) {
         var b = document.createElement("button"); b.className = "arc-opt"; b.textContent = opt;
@@ -51,7 +66,7 @@
           var ok = b.dataset.ok === "1";
           b.classList.add(ok ? "ok" : "bad");
           Array.prototype.forEach.call(box.children, function (c) { if (c.dataset.ok === "1") c.classList.add("ok"); });
-          if (ok) { state.score += 10; state.fxKind = "good"; toast(T.correct + " " + T.yes, "good"); }
+          if (ok) { state.score += 10; state.fxKind = "good"; toast(T.correct + " " + T.yes, "good"); confetti(); }
           else { state.fxKind = "bad"; toast(T.wrong + " " + it.a, "bad"); }
           state.fx = 1;
           if (onAnswer) onAnswer(ok, it);
