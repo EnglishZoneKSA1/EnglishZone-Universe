@@ -1,3 +1,6 @@
+var EN = (document.documentElement.lang || '').indexOf('en') === 0;
+var T = EN ? {wa:'WhatsApp', tg:'Telegram', cp:'Copy link', done:'Link copied'}
+         : {wa:'واتساب', tg:'تيليجرام', cp:'نسخ الرابط', done:'تم النسخ'};
 /* English Zone — one-click WhatsApp share bar (works on every page) */
 (function () {
   "use strict";
