@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شهادة إنجاز — الثاني المتوسط · English Zone</title>
+<link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/brand.css">
+<style>
+  .cert-wrap{background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:16px;box-shadow:0 8px 24px rgba(17,24,39,.06)}
+  .cert{position:relative;background:#fff;border:14px solid #6D28D9;border-radius:14px;padding:22mm 16mm;text-align:center;color:#111827}
+  .cert:before{content:"";position:absolute;inset:6mm;border:2px solid #e5e7eb;border-radius:10px;pointer-events:none}
+  .cert .brand{display:flex;justify-content:center;gap:14px;align-items:center;margin-bottom:6mm}
+  .cert .brand img{height:16mm;object-fit:contain;background:#fff}
+  .cert h1{font-family:Cairo,Tahoma,sans-serif;font-size:34pt;margin:0 0 2mm;color:#6D28D9;letter-spacing:0}
+  .cert .sub{font-size:13pt;color:#6b7280;margin:0 0 10mm}
+  .cert .name{font-size:30pt;font-weight:800;margin:0 0 2mm;color:#111827}
+  .cert .line{height:1px;background:#d1d5db;margin:2mm auto 8mm;max-width:120mm}
+  .cert .body{font-size:13.5pt;line-height:1.9;color:#374151;max-width:150mm;margin:0 auto 10mm}
+  .cert .score{display:inline-block;background:#6D28D9;color:#fff;font-weight:800;font-size:16pt;border-radius:999px;padding:3mm 10mm;margin:0 0 10mm}
+  .cert .foot{display:flex;justify-content:space-between;gap:10mm;margin-top:12mm;font-size:11pt;color:#374151}
+  .cert .foot div{flex:1;border-top:1px solid #9ca3af;padding-top:2mm}
+  .form{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+  .form input,.form select{padding:10px 12px;border:1.5px solid #e5e7eb;border-radius:10px;font:inherit;min-width:180px}
+  @media print{
+    .topbar,.crumb,.hero,.form,.bar,footer,.noprint{display:none !important}
+    body{background:#fff}
+    main.wrap{padding:0;max-width:none}
+    .cert-wrap{border:0;box-shadow:none;padding:0}
+    .cert{border-width:12px;border-radius:0;min-height:180mm}
+    @page{size:A4 landscape;margin:8mm}
+  }
+</style></head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a href="../index.html"><img src="../assets/logo.png" alt="English Zone"></a>
+  <div class="brandtxt">شهادة إنجاز — الثاني المتوسط</div>
+  <nav><a href="../grade/inter2-s1.html">الفصل</a><a href="inter2-exam.html">الاختبار النهائي</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="crumb">الرئيسية › الرحلة المتوسطة › الثاني المتوسط › شهادة إنجاز</div>
+  <section class="hero" style="padding-bottom:6px"><h1>🏅 شهادة إنجاز</h1>
+    <p>اكتب اسم الطالب — الدرجة تُجلب تلقائيًا من آخر اختبار حلّه على هذا الجهاز، أو اكتبها يدويًا. ثم اطبع أو احفظ PDF.</p>
+  </section>
+
+  <div class="form noprint">
+    <input id="f-name" placeholder="اسم الطالب" />
+    <input id="f-class" placeholder="الصف / الفصل" />
+    <input id="f-score" type="number" min="0" max="100" placeholder="النسبة %%" style="max-width:140px" />
+    <select id="f-exam">
+      <option value="">اختر الاختبار</option>
+      <option>الاختبار النهائي</option>
+      <option>اختبار وحدة</option>
+      <option>ورقة عمل</option>
+    </select>
+    <input id="f-date" type="date" />
+    <button class="btn" id="go">تحديث الشهادة</button>
+    <button class="btn ghost" id="print">🖨 اطبع / احفظ PDF</button>
+  </div>
+
+  <div class="cert-wrap">
+    <div class="cert" id="cert">
+      <div class="brand">
+        <img src="../assets/logo.png" alt="">
+        <img src="../assets/masar.png" alt="">
+        <img src="../assets/riyada.png" alt="">
+      </div>
+      <h1>شهادة إنجاز</h1>
+      <p class="sub">English Zone · Interactive Learning Universe</p>
+      <p class="name" id="c-name">اسم الطالب</p>
+      <div class="line"></div>
+      <p class="body" id="c-body">
+        أتمّ بنجاح متطلبات <b>Super Goal 2 — الثاني المتوسط</b><br>
+        وقد أظهر التزامًا وجهدًا في المفردات والقواعد والقراءة والكتابة.
+      </p>
+      <div class="score" id="c-score">النسبة: —</div>
+      <div class="foot">
+        <div>المعلّم: أنس عبدالرحمن</div>
+        <div id="c-date">التاريخ</div>
+        <div>مدير المركز</div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">English Zone — Al-Jafr, Al-Ahsa · 054 608 8130 · 054 877 5199</div></footer>
+<script>
+(function(){
+  var examPath = "inter2-exam.html";
+  var $ = function(s){ return document.querySelector(s); };
+  function best(){
+    try{
+      var all = JSON.parse(localStorage.getItem("ezProgress")||"{}");
+      var best = null;
+      Object.keys(all).forEach(function(k){
+        var v = all[k];
+        if (!v || typeof v.p !== "number") return;
+        if (k.indexOf("inter2") === -1) return;
+        if (!best || v.p > best.p) best = {p:v.p, title:v.title||"", when:v.when||""};
+      });
+      return best;
+    }catch(e){ return null; }
+  }
+  function render(){
+    var name = $("#f-name").value.trim() || "اسم الطالب";
+    var cls = $("#f-class").value.trim();
+    var score = $("#f-score").value;
+    var date = $("#f-date").value;
+    $("#c-name").textContent = name + (cls ? " — " + cls : "");
+    $("#c-score").textContent = score !== "" ? ("النسبة: " + score + "%") : "النسبة: —";
+    if (date){
+      var d = new Date(date);
+      $("#c-date").textContent = d.toLocaleDateString("ar-SA", {year:"numeric", month:"long", day:"numeric"});
+    }
+  }
+  var b = best();
+  if (b){
+    $("#f-score").value = b.p;
+    var sel = $("#f-exam");
+    if (b.title.indexOf("الاختبار النهائي") >= 0) sel.value = "الاختبار النهائي";
+  }
+  $("#f-date").value = new Date().toISOString().slice(0,10);
+  ["#f-name","#f-class","#f-score","#f-date","#f-exam"].forEach(function(s){
+    var el = $(s); if (el) el.addEventListener("input", render);
+  });
+  $("#go").addEventListener("click", render);
+  $("#print").addEventListener("click", function(){ window.print(); });
+  render();
+})();
+</script>
+<script src="../assets/nav.js"></script><script src="../assets/brand.js"></script>
+</body></html>
