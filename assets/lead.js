@@ -1,0 +1,193 @@
+/* English Zone — first-visit registration gate (lead capture)
+ * - shows once per browser (localStorage flag)
+ * - validates: 4-part name, Saudi mobile, optional email, service consent, guardian consent
+ * - marketing consent is OPTIONAL and never pre-checked (Saudi PDPL friendly)
+ * - sends to window.EZ_LEAD_ENDPOINT when configured; otherwise keeps a local queue
+ *   and lets the teacher export it as CSV (privacy: nothing is committed to the repo)
+ */
+(function () {
+  var KEY = "ez_lead_v1";
+  var PENDING = "ez_lead_queue_v1";
+  var ENDPOINT = (window.EZ_LEAD_ENDPOINT || "").trim();
+
+  function stored() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { return null; }
+  }
+  function mark(d) {
+    try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
+  }
+  function queue(payload) {
+    try {
+      var q = JSON.parse(localStorage.getItem(PENDING) || "[]");
+      q.push(payload);
+      localStorage.setItem(PENDING, JSON.stringify(q));
+    } catch (e) {}
+  }
+  function normPhone(v) {
+    var s = (v || "").replace(/[\s\-()]/g, "");
+    if (/^\+9665\d{8}$/.test(s)) return "0" + s.slice(4);
+    if (/^009665\d{8}$/.test(s)) return "0" + s.slice(5);
+    if (/^05\d{8}$/.test(s)) return s;
+    if (/^5\d{8}$/.test(s)) return "0" + s;
+    return "";
+  }
+
+  function rootPath() {
+    // works from any depth: count "../" occurrences in the script src
+    var s = document.currentScript;
+    var prefix = "";
+    if (s && s.src) {
+      var m = s.src.split("/assets/lead.js")[0];
+      if (m && m.indexOf("/EnglishZone-Universe/") === -1) {
+        var after = s.src.split("/assets/lead.js")[0];
+        prefix = "";
+      } else {
+        prefix = "../";
+      }
+    }
+    return prefix;
+  }
+
+  function build(prefix) {
+    var el = document.createElement("div");
+    el.id = "ez-lead-overlay";
+    el.innerHTML =
+      '<div class="ez-lead-card" role="dialog" aria-modal="true" aria-labelledby="ez-lead-title">' +
+        '<h3 id="ez-lead-title">أهلًا بك في English Zone 👋</h3>' +
+        '<p class="ez-sub">سجّل بياناتك مرة واحدة ليفتح لك الموقع كل الأدوات والمواد — ويصلك جديدنا أولًا.</p>' +
+        '<div class="ez-field"><label>الاسم الرباعي *</label>' +
+          '<input id="ez-name" type="text" placeholder="الاسم الأول - الأب - الجد - العائلة" autocomplete="name"></div>' +
+        '<div class="ez-field"><label>رقم الجوال (السعودية) *</label>' +
+          '<input id="ez-phone" type="tel" inputmode="numeric" placeholder="05XXXXXXXX" autocomplete="tel"></div>' +
+        '<div class="ez-field"><label>البريد الإلكتروني (اختياري)</label>' +
+          '<input id="ez-email" type="email" placeholder="name@example.com" autocomplete="email"></div>' +
+        '<div class="ez-field"><label>الصف (اختياري)</label>' +
+          '<select id="ez-grade"><option value="">— اختر —</option>' +
+            '<option>الأول الابتدائي</option><option>الثاني الابتدائي</option><option>الثالث الابتدائي</option>' +
+            '<option>الرابع الابتدائي</option><option>الخامس الابتدائي</option><option>السادس الابتدائي</option>' +
+            '<option>الأول المتوسط</option><option>الثاني المتوسط</option><option>الثالث المتوسط</option>' +
+            '<option>الأول الثانوي</option><option>الثاني الثانوي</option><option>الثالث الثانوي</option>' +
+            '<option>ولي أمر / معلّم</option></select></div>' +
+        '<label class="ez-check"><input id="ez-terms" type="checkbox">' +
+          '<span>أوافق على <a href="' + prefix + 'privacy.html" target="_blank">سياسة الخصوصية</a> ومعالجة بياناتي لغرض تقديم الخدمة التعليمية. *</span></label>' +
+        '<label class="ez-check"><input id="ez-guardian" type="checkbox">' +
+          '<span>أُقرّ بأنني ولي أمر الطالب، أو أن عمري ١٨ سنة أو أكثر. *</span></label>' +
+        '<label class="ez-check"><input id="ez-ads" type="checkbox">' +
+          '<span>لا مانع لديّ من استقبال رسائل دعائية من <b>English Zone</b> وفق الأنظمة المرعية في المملكة العربية السعودية (اختياري — يمكنك إلغاؤه في أي وقت).</span></label>' +
+        '<div class="ez-actions">' +
+          '<button class="ez-ok" id="ez-send" disabled>ابدأ الآن</button>' +
+          '<button class="ez-later" id="ez-later">تصفّح كزائر</button>' +
+        '</div>' +
+        '<div class="ez-err" id="ez-err"></div>' +
+        '<div class="ez-note">لن نشارك بياناتك مع أي طرف ثالث، ولن نستخدمها إلا للتواصل التعليمي/التسويقي بموافقتك. تحذف بياناتك بطلب واحد.</div>' +
+      '</div>';
+    document.body.appendChild(el);
+    return el;
+  }
+
+  function validate() {
+    var name = (document.getElementById("ez-name").value || "").trim().replace(/\s+/g, " ");
+    var phone = normPhone(document.getElementById("ez-phone").value);
+    var email = (document.getElementById("ez-email").value || "").trim();
+    var err = document.getElementById("ez-err");
+    err.style.display = "none";
+    function bad(msg) { err.textContent = msg; err.style.display = "block"; return null; }
+    if (name.split(" ").length < 4) return bad("اكتب الاسم الرباعي كاملًا (أربع كلمات).");
+    if (!phone) return bad("رقم الجوال غير صحيح — اكتبه بهذه الصورة 05XXXXXXXX.");
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad("البريد الإلكتروني غير صحيح.");
+    if (!document.getElementById("ez-terms").checked) return bad("يجب الموافقة على سياسة الخصوصية.");
+    if (!document.getElementById("ez-guardian").checked) return bad("يجب تأكيد أنك ولي أمر أو أن عمرك ١٨+.");
+    return {
+      name: name,
+      phone: phone,
+      email: email,
+      grade: document.getElementById("ez-grade").value,
+      ads_consent: document.getElementById("ez-ads").checked,
+      guardian_ok: true,
+      terms_ok: true,
+      consent_text_version: "v1",
+      page: location.href,
+      at: new Date().toISOString()
+    };
+  }
+
+  function send(payload, prefix) {
+    var btn = document.getElementById("ez-send");
+    btn.disabled = true;
+    btn.textContent = "جارٍ الحفظ…";
+    function done() {
+      mark(payload);
+      var card = document.querySelector(".ez-lead-card");
+      card.innerHTML = '<div class="ez-done"><div class="ez-big">✅</div>' +
+        '<h3>تم التسجيل — أهلًا ' + payload.name.split(" ")[0] + '</h3>' +
+        '<p class="ez-sub">كل مواد English Zone مفتوحة الآن لك. بالتوفيق!</p>' +
+        '<div class="ez-actions" style="justify-content:center">' +
+        '<button class="ez-ok" id="ez-close">ابدأ التصفح</button></div></div>';
+      document.getElementById("ez-close").onclick = function () {
+        document.getElementById("ez-lead-overlay").classList.remove("on");
+      };
+      setTimeout(function () {
+        document.getElementById("ez-lead-overlay").classList.remove("on");
+      }, 2600);
+    }
+    if (!ENDPOINT) { queue(payload); setTimeout(done, 500); return; }
+    fetch(ENDPOINT, {
+      method: "POST", mode: "cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    }).then(function (r) { return r.ok; }).then(function (ok) {
+      if (!ok) queue(payload);
+      done();
+    }).catch(function () { queue(payload); done(); });
+  }
+
+  function csvExport() {
+    var q = [];
+    try { q = JSON.parse(localStorage.getItem(PENDING) || "[]"); } catch (e) {}
+    if (!q.length) { alert("لا توجد بيانات محفوظة على هذا الجهاز."); return; }
+    var head = "name,phone,email,grade,ads_consent,at,page\n";
+    var body = q.map(function (r) {
+      return [r.name, r.phone, r.email, r.grade, r.ads_consent ? "نعم" : "لا", r.at, r.page]
+        .map(function (v) { return '"' + String(v || "").replace(/"/g, '""') + '"'; }).join(",");
+    }).join("\n");
+    var blob = new Blob(["\ufeff" + head + body], { type: "text/csv;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "englishzone-leads.csv";
+    a.click();
+  }
+
+  function init() {
+    var prefix = document.body.getAttribute("data-ez-root") || "";
+    var el = build(prefix);
+    var sendBtn = document.getElementById("ez-send");
+    function refresh() {
+      var t = document.getElementById("ez-terms").checked;
+      var g = document.getElementById("ez-guardian").checked;
+      sendBtn.disabled = !(t && g);
+    }
+    document.getElementById("ez-terms").onchange = refresh;
+    document.getElementById("ez-guardian").onchange = refresh;
+    document.getElementById("ez-later").onclick = function () {
+      el.classList.remove("on");
+      mark({ skipped: true, at: new Date().toISOString() });
+    };
+    sendBtn.onclick = function () {
+      var payload = validate();
+      if (payload) send(payload, prefix);
+    };
+    var s = stored();
+    var force = /[?&]ezform=1/.test(location.search);
+    if (force || !s) el.classList.add("on");
+    if (/[?&]ezadmin=1/.test(location.search)) {
+      var b = document.createElement("button");
+      b.textContent = "⬇ تصدير بيانات التسجيل (CSV)";
+      b.style.cssText = "position:fixed;bottom:12px;left:12px;z-index:99999;background:#7C4E27;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:800;cursor:pointer";
+      b.onclick = csvExport;
+      document.body.appendChild(b);
+    }
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();

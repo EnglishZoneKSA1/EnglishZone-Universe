@@ -1,0 +1,24 @@
+/* English Zone — first-visit registration (lead gate) */
+#ez-lead-overlay{position:fixed;inset:0;background:rgba(28,22,16,.55);backdrop-filter:blur(3px);z-index:99999;display:none;align-items:center;justify-content:center;padding:14px}
+#ez-lead-overlay.on{display:flex}
+.ez-lead-card{background:#FFFDF8;border:1px solid rgba(201,154,107,.35);border-radius:20px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:22px 20px 18px;box-shadow:0 22px 60px rgba(60,42,28,.28);direction:rtl;font-family:inherit}
+.ez-lead-card h3{margin:0 0 4px;font-size:19px;color:#7C4E27}
+.ez-lead-card p.ez-sub{margin:0 0 14px;font-size:12.5px;color:#6B5B4B;line-height:1.7}
+.ez-field{margin-bottom:10px}
+.ez-field label{display:block;font-size:12.5px;font-weight:700;color:#3F3227;margin-bottom:4px}
+.ez-field input,.ez-field select{width:100%;box-sizing:border-box;border:1px solid #E3D9CB;border-radius:10px;padding:10px 12px;font-size:14px;background:#fff;color:#2B2B2B;font-family:inherit}
+.ez-field input:focus,.ez-field select:focus{outline:2px solid rgba(15,118,110,.35);border-color:#0F766E}
+.ez-field .ez-hint{font-size:11px;color:#8B7B6B;margin-top:3px}
+.ez-check{display:flex;gap:8px;align-items:flex-start;margin:9px 0;font-size:12px;color:#3F3227;line-height:1.65}
+.ez-check input{margin-top:3px;width:16px;height:16px;flex:0 0 auto}
+.ez-check a{color:#0F766E;text-decoration:underline}
+.ez-actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.ez-actions button{border:0;border-radius:999px;padding:11px 18px;font-size:14px;font-weight:800;cursor:pointer;font-family:inherit}
+.ez-ok{background:#0F766E;color:#fff}
+.ez-ok[disabled]{opacity:.55;cursor:not-allowed}
+.ez-later{background:#F3ECE1;color:#6B5B4B}
+.ez-err{color:#B42318;font-size:12px;margin-top:8px;display:none}
+.ez-note{font-size:10.5px;color:#8B7B6B;margin-top:10px;line-height:1.6}
+.ez-done{text-align:center;padding:8px 0 4px}
+.ez-done .ez-big{font-size:40px}
+@media(max-width:420px){.ez-lead-card{padding:16px 14px}.ez-lead-card h3{font-size:17px}}
