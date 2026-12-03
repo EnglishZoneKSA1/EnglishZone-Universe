@@ -3,11 +3,13 @@
 /* 1) share buttons: small vertical pills that stay out of the way */
 @media (max-width: 640px) {
   .sharebar {
-    inset-inline-end: 8px;
-    bottom: 12px;
-    flex-direction: column;
-    align-items: flex-end;
+    inset-inline-start: 8px;
+    inset-inline-end: auto;
+    bottom: 10px;
+    flex-direction: row;
+    align-items: center;
     gap: 6px;
+    max-width: calc(100vw - 16px);
   }
   .sharebar .sb {
     padding: 7px 11px;
