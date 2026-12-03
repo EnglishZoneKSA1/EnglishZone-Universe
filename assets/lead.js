@@ -68,6 +68,12 @@
     el.id = "ez-lead-overlay";
     el.innerHTML =
       '<div class="ez-lead-card" role="dialog" aria-modal="true" aria-labelledby="ez-lead-title">' +
+        '<div class="ez-logos">' +
+          '<img src="' + prefix + 'assets/masar.png" alt="مسار">' +
+          '<img src="' + prefix + 'assets/riyada.png" alt="معهد الريادة للتدريب">' +
+          '<img src="' + prefix + 'assets/logo.png" alt="English Zone">' +
+        '</div>' +
+        '<div class="ez-brand">معهد الريادة للتدريب · English Zone</div>' +
         '<h3 id="ez-lead-title">أهلًا بك في English Zone 👋</h3>' +
         '<p class="ez-sub">سجّل بياناتك مرة واحدة ليفتح لك الموقع كل الأدوات والمواد — ويصلك جديدنا أولًا.</p>' +
         '<div class="ez-field"><label>الاسم الرباعي *</label>' +
@@ -253,8 +259,14 @@
     if (!document.getElementById("ez-preview-bar")) document.body.appendChild(bar);
   }
 
+  function siteRoot() {
+    var tag = document.querySelector('script[src*="assets/lead.js"]');
+    if (!tag || !tag.src) return "";
+    return tag.src.replace(/assets\/lead\.js.*$/, "");
+  }
+
   function init() {
-    var prefix = document.body.getAttribute("data-ez-root") || "";
+    var prefix = document.body.getAttribute("data-ez-root") || siteRoot();
     var el = build(prefix);
     var sendBtn = document.getElementById("ez-send");
     function refresh() {

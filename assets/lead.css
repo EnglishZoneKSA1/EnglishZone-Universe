@@ -22,3 +22,9 @@
 .ez-done{text-align:center;padding:8px 0 4px}
 .ez-done .ez-big{font-size:40px}
 @media(max-width:420px){.ez-lead-card{padding:16px 14px}.ez-lead-card h3{font-size:17px}}
+
+/* brand logos inside the registration card */
+.ez-logos{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 6px;flex-wrap:wrap}
+.ez-logos img{height:34px;width:auto;max-width:31%;object-fit:contain}
+.ez-brand{text-align:center;font-size:11px;color:#8B7B6B;letter-spacing:.2px;margin-bottom:8px}
+@media (max-width:420px){.ez-logos img{height:28px}}
