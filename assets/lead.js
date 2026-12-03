@@ -178,7 +178,12 @@
     };
     var s = stored();
     var force = /[?&]ezform=1/.test(location.search);
-    if (force || !s) el.classList.add("on");
+    var fresh = false;
+    if (s && s.at) {
+      var ageDays = (Date.now() - new Date(s.at).getTime()) / 86400000;
+      fresh = !(s.skipped && ageDays > 7);
+    }
+    if (force || !s || !fresh) el.classList.add("on");
     if (/[?&]ezadmin=1/.test(location.search)) {
       var b = document.createElement("button");
       b.textContent = "⬇ تصدير بيانات التسجيل (CSV)";
