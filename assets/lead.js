@@ -131,10 +131,21 @@
       }, 2600);
     }
     if (!ENDPOINT) { queue(payload); setTimeout(done, 500); return; }
+    var body = JSON.stringify(payload);
+    var isAppsScript = ENDPOINT.indexOf("script.google.com") !== -1;
+    if (isAppsScript) {
+      // Apps Script does not return CORS headers: send as a simple no-cors request
+      // and always keep a local copy so nothing is ever lost.
+      queue(payload);
+      fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: body })
+        .catch(function () {})
+        .then(function () { done(); });
+      return;
+    }
     fetch(ENDPOINT, {
       method: "POST", mode: "cors",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(payload)
+      body: body
     }).then(function (r) { return r.ok; }).then(function (ok) {
       if (!ok) queue(payload);
       done();
