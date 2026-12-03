@@ -70,3 +70,13 @@ body.soft .meta{color:var(--ink-soft)}
 @media (prefers-reduced-motion: reduce){
   body.soft *{transition:none !important}
 }
+
+/* MOBILE_SAFE — prevent horizontal overflow on phones */
+html,body{max-width:100%;overflow-x:hidden}
+@media (max-width:640px){
+  .hero,.wrap,.container,.section,.stats{max-width:100%!important;box-sizing:border-box}
+  img,video,table,pre{max-width:100%!important;height:auto}
+  h1{font-size:clamp(20px,6.2vw,34px)!important}
+  h2{font-size:clamp(17px,5vw,26px)!important}
+  .stats{grid-template-columns:repeat(2,1fr)!important}
+}

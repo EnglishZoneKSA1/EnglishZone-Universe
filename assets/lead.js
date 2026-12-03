@@ -125,6 +125,7 @@
         '<button class="ez-ok" id="ez-close">ابدأ التصفح</button></div></div>';
       document.getElementById("ez-close").onclick = function () {
         document.getElementById("ez-lead-overlay").classList.remove("on");
+        document.documentElement.style.overflow = "";
       };
       setTimeout(function () {
         document.getElementById("ez-lead-overlay").classList.remove("on");
@@ -181,6 +182,7 @@
     document.getElementById("ez-guardian").onchange = refresh;
     document.getElementById("ez-later").onclick = function () {
       el.classList.remove("on");
+      document.documentElement.style.overflow = "";
       mark({ skipped: true, at: new Date().toISOString() });
     };
     sendBtn.onclick = function () {
@@ -194,7 +196,7 @@
       var ageDays = (Date.now() - new Date(s.at).getTime()) / 86400000;
       fresh = !(s.skipped && ageDays > 7);
     }
-    if (force || !s || !fresh) el.classList.add("on");
+    if (force || !s || !fresh) { el.classList.add("on"); document.documentElement.style.overflow = "hidden"; }  /* scrollLock */
     if (/[?&]ezadmin=1/.test(location.search)) {
       var b = document.createElement("button");
       b.textContent = "⬇ تصدير بيانات التسجيل (CSV)";
