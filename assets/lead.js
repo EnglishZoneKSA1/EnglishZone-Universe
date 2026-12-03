@@ -76,7 +76,6 @@
           '<span>لا مانع لديّ من استقبال رسائل دعائية من <b>English Zone</b> وفق الأنظمة المرعية في المملكة العربية السعودية (اختياري — يمكنك إلغاؤه في أي وقت).</span></label>' +
         '<div class="ez-actions">' +
           '<button class="ez-ok" id="ez-send" disabled>ابدأ الآن</button>' +
-          '<button class="ez-later" id="ez-later">تصفّح كزائر</button>' +
         '</div>' +
         '<div class="ez-err" id="ez-err"></div>' +
         '<div class="ez-note">لن نشارك بياناتك مع أي طرف ثالث، ولن نستخدمها إلا للتواصل التعليمي/التسويقي بموافقتك. تحذف بياناتك بطلب واحد.</div>' +
@@ -180,23 +179,14 @@
     }
     document.getElementById("ez-terms").onchange = refresh;
     document.getElementById("ez-guardian").onchange = refresh;
-    document.getElementById("ez-later").onclick = function () {
-      el.classList.remove("on");
-      document.documentElement.style.overflow = "";
-      mark({ skipped: true, at: new Date().toISOString() });
-    };
     sendBtn.onclick = function () {
       var payload = validate();
       if (payload) send(payload, prefix);
     };
     var s = stored();
     var force = /[?&]ezform=1/.test(location.search);
-    var fresh = false;
-    if (s && s.at) {
-      var ageDays = (Date.now() - new Date(s.at).getTime()) / 86400000;
-      fresh = !(s.skipped && ageDays > 7);
-    }
-    if (force || !s || !fresh) { el.classList.add("on"); document.documentElement.style.overflow = "hidden"; }  /* scrollLock */
+    var registered = !!(s && s.name && s.phone);
+    if (force || !registered) { el.classList.add("on"); document.documentElement.style.overflow = "hidden"; }  /* scrollLock */
     if (/[?&]ezadmin=1/.test(location.search)) {
       var b = document.createElement("button");
       b.textContent = "⬇ تصدير بيانات التسجيل (CSV)";
