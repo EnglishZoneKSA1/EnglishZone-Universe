@@ -1,5 +1,6 @@
 /* English Zone — brand logos bar (English Zone · Masar · Riyada) — compact */
-.brandbar{margin-top:20px;border-top:1px solid #e8e8ed;background:#fff;padding:10px 16px 12px}
+/* CREAM_BAR */
+.brandbar{margin-top:20px;border-top:1px solid rgba(201,154,107,.22);background:transparent;padding:10px 16px 12px}
 .brandbar .bb-inner{display:flex;justify-content:center;align-items:center;gap:26px;flex-wrap:wrap}
 .brandbar .bb-inner img{height:22px;width:auto;max-height:22px;max-width:120px;object-fit:contain;opacity:.92}
 @media (max-width:640px){
