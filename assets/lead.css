@@ -1,7 +1,7 @@
 /* English Zone — first-visit registration (lead gate) */
-#ez-lead-overlay{position:fixed;inset:0;background:rgba(28,22,16,.55);backdrop-filter:blur(3px);z-index:99999;display:none;align-items:center;justify-content:center;padding:14px}
+#ez-lead-overlay{position:fixed;inset:0;overflow:auto;background:rgba(28,22,16,.55);backdrop-filter:blur(3px);z-index:99999;display:none;align-items:center;justify-content:center;padding:14px}
 #ez-lead-overlay.on{display:flex}
-.ez-lead-card{background:#FFFDF8;border:1px solid rgba(201,154,107,.35);border-radius:20px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:22px 20px 18px;box-shadow:0 22px 60px rgba(60,42,28,.28);direction:rtl;font-family:inherit}
+.ez-lead-card{background:#FFFDF8;border:1px solid rgba(201,154,107,.35);border-radius:20px;max-width:min(520px,100%);width:100%;box-sizing:border-box;max-height:92vh;overflow:auto;padding:22px 20px 18px;box-shadow:0 22px 60px rgba(60,42,28,.28);direction:rtl;font-family:inherit}
 .ez-lead-card h3{margin:0 0 4px;font-size:19px;color:#7C4E27}
 .ez-lead-card p.ez-sub{margin:0 0 14px;font-size:12.5px;color:#6B5B4B;line-height:1.7}
 .ez-field{margin-bottom:10px}
