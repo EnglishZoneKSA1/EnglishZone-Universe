@@ -17,6 +17,10 @@
     var path = location.pathname.replace(root, "");
     var m;
     if ((m = path.match(/^(w|g)\/([a-z0-9]+)-u(\d+)/))) return root + "u/" + m[2] + "-u" + m[3] + ".html";
+    if ((m = path.match(/^(w|g)\/inter(\d)-u(\d+)/))) return root + "inter" + m[2] + "/inter" + m[2] + "-u" + m[3] + ".html";
+    if ((m = path.match(/^inter(\d)\/inter\d-u(\d+)\.html$/))) return root + "grade/inter" + m[1] + "-s1.html";
+    if ((m = path.match(/^w\/inter(\d)-(exam|certificate)\.html$/))) return root + "grade/inter" + m[1] + "-s1.html";
+    if ((m = path.match(/^plan-inter\d\.html$/))) return root + "index.html";
     if ((m = path.match(/^u\/([a-z0-9]+)-u(\d+)/))) return root + "grade/" + m[1] + "-s1.html";
     if ((m = path.match(/^grade\/([a-z0-9]+)-s1\.html$/))) return root + "index.html";
     if ((m = path.match(/^grade\/([a-z0-9]+)\.html$/))) return root + "index.html";
