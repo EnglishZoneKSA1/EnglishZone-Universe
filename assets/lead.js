@@ -76,12 +76,28 @@
           '<span>لا مانع لديّ من استقبال رسائل دعائية من <b>English Zone</b> وفق الأنظمة المرعية في المملكة العربية السعودية (اختياري — يمكنك إلغاؤه في أي وقت).</span></label>' +
         '<div class="ez-actions">' +
           '<button class="ez-ok" id="ez-send" disabled>ابدأ الآن</button>' +
+          '<button class="ez-later" id="ez-preview">معاينة محدودة</button>' +
         '</div>' +
         '<div class="ez-err" id="ez-err"></div>' +
         '<div class="ez-note">لن نشارك بياناتك مع أي طرف ثالث، ولن نستخدمها إلا للتواصل التعليمي/التسويقي بموافقتك. تحذف بياناتك بطلب واحد.</div>' +
       '</div>';
     document.body.appendChild(el);
     return el;
+  }
+
+  function looksGarbage(token) {
+    // reject keyboard mash: long runs without a vowel (latin) or > 12 letters
+    if (token.length > 14) return true;
+    if (/(.)\1{2,}/.test(token)) return true;            // بببب / aaaa
+    if (/^[\u0621-\u064A]+$/.test(token)) {
+      if (!/[اويى]/.test(token) && token.length > 5) return true;
+      return false;
+    }
+    if (/^[A-Za-z]+$/.test(token)) {
+      if (!/[aeiouyAEIOUY]/.test(token) && token.length > 4) return true;
+      return false;
+    }
+    return true;
   }
 
   function validate() {
@@ -91,22 +107,43 @@
     var err = document.getElementById("ez-err");
     err.style.display = "none";
     function bad(msg) { err.textContent = msg; err.style.display = "block"; return null; }
-    if (name.split(" ").length < 4) return bad("اكتب الاسم الرباعي كاملًا (أربع كلمات).");
+
+    var parts = name.split(" ");
+    if (parts.length < 4) return bad("اكتب الاسم الرباعي كاملًا (أربع كلمات).");
+    if (name.length < 10) return bad("الاسم قصير جدًا — اكتب الاسم الحقيقي كاملًا.");
+    if (!/^[\u0621-\u064A\s'-]+$|^[A-Za-z\s'-]+$/.test(name)) return bad("الاسم يجب أن يكون حروفًا فقط.");
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i].length < 2) return bad("كل جزء من الاسم يجب أن يكون حرفين على الأقل.");
+      if (looksGarbage(parts[i])) return bad("يبدو الاسم غير حقيقي — اكتب اسمك الحقيقي.");
+    }
+    var DUMMY = ["test", "testtest", "admin", "user", "name", "aaa", "bbb", "ccc",
+                 "example", "demo", "طالب", "اسم", "تجربة", "تجريبي", "لا", "أ"];
+    var lower = parts.map(function (x) { return x.toLowerCase(); });
+    for (var d = 0; d < lower.length; d++) {
+      if (DUMMY.indexOf(lower[d]) !== -1) return bad("اكتب اسمك الحقيقي، لا اسمًا تجريبيًا.");
+    }
+    if (new Set(lower).size < 3) return bad("لا تُكرّر نفس الكلمة — اكتب الاسم الرباعي الحقيقي.");
+    if (lower[0] === lower[1] && lower[1] === lower[2] && lower[2] === lower[3])
+      return bad("الاسم مكرّر — اكتب الاسم الرباعي الحقيقي.");
+    var realParts = parts.filter(function (x) { return x.length >= 4; });
+    if (realParts.length < 2) return bad("اكتب الاسم الأول واسم العائلة كاملين.");
+    var suspicious = false;
+    for (var k = 0; k < parts.length; k++) {
+      if (/[^\u0621-\u064A]/.test(parts[k]) && /^[A-Za-z]+$/.test(parts[k]) === false) suspicious = true;
+    }
     if (!phone) return bad("رقم الجوال غير صحيح — اكتبه بهذه الصورة 05XXXXXXXX.");
+    if (/^(\d)\1{7}$/.test(phone.slice(1)) || phone === "0500000000") return bad("أدخل رقم جوالك الحقيقي.");
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad("البريد الإلكتروني غير صحيح.");
     if (!document.getElementById("ez-terms").checked) return bad("يجب الموافقة على سياسة الخصوصية.");
     if (!document.getElementById("ez-guardian").checked) return bad("يجب تأكيد أنك ولي أمر أو أن عمرك ١٨+.");
     return {
-      name: name,
-      phone: phone,
-      email: email,
+      name: name, phone: phone, email: email,
       grade: document.getElementById("ez-grade").value,
       ads_consent: document.getElementById("ez-ads").checked,
-      guardian_ok: true,
-      terms_ok: true,
+      guardian_ok: true, terms_ok: true,
       consent_text_version: "v1",
-      page: location.href,
-      at: new Date().toISOString()
+      needs_review: suspicious,
+      page: location.href, at: new Date().toISOString()
     };
   }
 
@@ -168,6 +205,38 @@
     a.click();
   }
 
+  var PREVIEW_KEY = "ez_preview_v1";
+  var LOCKED = ["/pdfs/", "/print/", "/w/", ".pdf", ".docx"];
+
+  function inPreview() {
+    try { return sessionStorage.getItem(PREVIEW_KEY) === "1"; } catch (e) { return false; }
+  }
+
+  function lockTools() {  /* PREVIEW_MODE */
+    document.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a");
+      if (!a) return;
+      var href = a.getAttribute("href") || "";
+      if (!href || href.charAt(0) === "#") return;
+      if (!inPreview()) return;
+      if (LOCKED.some(function (k) { return href.indexOf(k) !== -1; })) {
+        ev.preventDefault();
+        var ov = document.getElementById("ez-lead-overlay");
+        if (ov) { ov.classList.add("on"); document.documentElement.style.overflow = "hidden"; }
+      }
+    }, true);
+    var bar = document.createElement("div");
+    bar.id = "ez-preview-bar";
+    bar.innerHTML = "وضع المعاينة المحدودة — <b>سجّل</b> لفتح PDF وأوراق العمل والطباعة";
+    bar.style.cssText = "position:fixed;bottom:0;left:0;right:0;z-index:99998;background:#7C4E27;color:#fff;text-align:center;font-size:12.5px;padding:8px 12px;font-weight:700";
+    bar.onclick = function () {
+      var ov = document.getElementById("ez-lead-overlay");
+      if (ov) { ov.classList.add("on"); document.documentElement.style.overflow = "hidden"; }
+    };
+    bar.style.cursor = "pointer";
+    if (!document.getElementById("ez-preview-bar")) document.body.appendChild(bar);
+  }
+
   function init() {
     var prefix = document.body.getAttribute("data-ez-root") || "";
     var el = build(prefix);
@@ -179,6 +248,13 @@
     }
     document.getElementById("ez-terms").onchange = refresh;
     document.getElementById("ez-guardian").onchange = refresh;
+    var pv = document.getElementById("ez-preview");
+    if (pv) pv.onclick = function () {
+      try { sessionStorage.setItem(PREVIEW_KEY, "1"); } catch (e) {}
+      el.classList.remove("on");
+      document.documentElement.style.overflow = "";
+      lockTools();
+    };
     sendBtn.onclick = function () {
       var payload = validate();
       if (payload) send(payload, prefix);
@@ -186,6 +262,8 @@
     var s = stored();
     var force = /[?&]ezform=1/.test(location.search);
     var registered = !!(s && s.name && s.phone);
+    if (registered) { try { sessionStorage.removeItem(PREVIEW_KEY); } catch (e) {} }
+    if (inPreview()) lockTools();
     if (force || !registered) { el.classList.add("on"); document.documentElement.style.overflow = "hidden"; }  /* scrollLock */
     if (/[?&]ezadmin=1/.test(location.search)) {
       var b = document.createElement("button");
