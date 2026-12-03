@@ -1,24 +1,23 @@
 /* English Zone — mobile refinements (phones ≤ 640px) */
 
-/* 1) share buttons: compact circles that never cover the content */
+/* 1) share buttons: small vertical pills that stay out of the way */
 @media (max-width: 640px) {
   .sharebar {
-    inset-inline-end: 10px;
-    bottom: 14px;
+    inset-inline-end: 8px;
+    bottom: 12px;
+    flex-direction: column;
+    align-items: flex-end;
     gap: 6px;
   }
   .sharebar .sb {
-    width: 40px;
-    height: 40px;
-    padding: 0;
-    border-radius: 50%;
-    font-size: 0;
-    justify-content: center;
-    box-shadow: 0 4px 14px rgba(60, 42, 28, .22);
+    padding: 7px 11px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    line-height: 1;
+    box-shadow: 0 4px 12px rgba(60, 42, 28, .18);
+    opacity: .96;
   }
-  .sharebar .sb span, .sharebar .sb svg { font-size: 16px; }
-  .sharebar .cp { font-size: 0; }
-  body { padding-bottom: 62px; }
+  body { padding-bottom: 54px; }
 }
 
 /* 2) stat cards: tight and readable */
@@ -37,7 +36,7 @@
   }
 }
 
-/* 3) hero: calmer spacing so the title never crowds the logos */
+/* 3) hero and section spacing */
 @media (max-width: 640px) {
   .hero { padding: 16px 14px 18px !important; border-radius: 18px !important; }
   .hero h1 { font-size: clamp(22px, 7vw, 30px) !important; line-height: 1.35 !important; }
@@ -49,7 +48,7 @@
   .crumb { font-size: 11.5px !important; }
 }
 
-/* 4) wide tables / PDF buttons stay inside the screen */
+/* 4) wide tables / buttons stay inside the screen */
 @media (max-width: 640px) {
   .btn, .ghost { font-size: 13.5px !important; padding: 10px 14px !important; }
   table { display: block; overflow-x: auto; }
