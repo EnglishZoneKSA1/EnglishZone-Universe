@@ -13,8 +13,23 @@
   function stored() {
     try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { return null; }
   }
+  var EZ_COOKIE = "ez_registered";
+
+  function setCookie() {
+    try {
+      var d = new Date();
+      d.setTime(d.getTime() + 365 * 24 * 3600 * 1000);
+      document.cookie = EZ_COOKIE + "=1; expires=" + d.toUTCString() + "; path=/; SameSite=Lax";
+    } catch (e) {}
+  }
+
+  function hasCookie() {
+    try { return document.cookie.indexOf(EZ_COOKIE + "=1") !== -1; } catch (e) { return false; }
+  }
+
   function mark(d) {
     try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
+    if (d && d.name && d.phone) setCookie();
   }
   function queue(payload) {
     try {
@@ -153,6 +168,7 @@
     btn.textContent = "جارٍ الحفظ…";
     function done() {
       mark(payload);
+      try { sessionStorage.removeItem("ez_preview_v1"); } catch (e) {}
       var card = document.querySelector(".ez-lead-card");
       card.innerHTML = '<div class="ez-done"><div class="ez-big">✅</div>' +
         '<h3>تم التسجيل — أهلًا ' + payload.name.split(" ")[0] + '</h3>' +
@@ -261,7 +277,7 @@
     };
     var s = stored();
     var force = /[?&]ezform=1/.test(location.search);
-    var registered = !!(s && s.name && s.phone);
+    var registered = !!((s && s.name && s.phone) || hasCookie());
     if (registered) { try { sessionStorage.removeItem(PREVIEW_KEY); } catch (e) {} }
     if (inPreview()) lockTools();
     if (force || !registered) { el.classList.add("on"); document.documentElement.style.overflow = "hidden"; }  /* scrollLock */
