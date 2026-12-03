@@ -25,6 +25,6 @@
 
 /* brand logos inside the registration card */
 .ez-logos{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 6px;flex-wrap:wrap}
-.ez-logos img{height:34px;width:auto;max-width:31%;object-fit:contain}
+.ez-logos img{height:54px;width:auto;max-width:31%;object-fit:contain;background:#fff;border:1px solid #EFE6DA;border-radius:10px;padding:4px 6px}
 .ez-brand{text-align:center;font-size:11px;color:#8B7B6B;letter-spacing:.2px;margin-bottom:8px}
-@media (max-width:420px){.ez-logos img{height:28px}}
+@media (max-width:420px){.ez-logos img{height:44px}}
