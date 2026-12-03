@@ -69,9 +69,9 @@
     el.innerHTML =
       '<div class="ez-lead-card" role="dialog" aria-modal="true" aria-labelledby="ez-lead-title">' +
         '<div class="ez-logos">' +
-          '<img src="' + prefix + 'assets/masar.png" alt="مسار">' +
-          '<img src="' + prefix + 'assets/riyada.png" alt="معهد الريادة للتدريب">' +
-          '<img src="' + prefix + 'assets/logo.png" alt="English Zone">' +
+          '<img src="' + prefix + 'assets/masar.png?v=3" alt="مسار">' +
+          '<img src="' + prefix + 'assets/riyada.png?v=3" alt="معهد الريادة للتدريب">' +
+          '<img src="' + prefix + 'assets/logo.png?v=3" alt="English Zone">' +
         '</div>' +
         '<div class="ez-brand">معهد الريادة للتدريب · English Zone</div>' +
         '<h3 id="ez-lead-title">أهلًا بك في English Zone 👋</h3>' +
