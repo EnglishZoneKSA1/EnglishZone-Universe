@@ -135,31 +135,6 @@
   .stat b{font-variant-numeric:tabular-nums;transition:transform .5s cubic-bezier(.22,1,.36,1)}
   .stat.pop b{transform:scale(1.08)}
 </style>
-<script>
-(function(){
-  var els = Array.prototype.slice.call(document.querySelectorAll(".stat b[data-count]"));
-  if (!els.length) return;
-  var fmt = new Intl.NumberFormat("en-US");
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function finish(el){ el.textContent = fmt.format(parseInt(el.dataset.count, 10) || 0); }
-  if (reduce) { els.forEach(finish); return; }
-
-  els.forEach(function(el, idx){
-    var target = parseInt(el.dataset.count, 10) || 0;
-    var dur = 1400 + idx * 120;                 /* staggered */
-    var t0 = Date.now();
-    var card = el.closest(".stat");
-    if (card){ card.classList.add("pop"); setTimeout(function(){ card.classList.remove("pop"); }, 650); }
-    el.textContent = "0";
-    var timer = setInterval(function(){
-      var k = Math.min(1, (Date.now() - t0) / dur);
-      var eased = 1 - Math.pow(1 - k, 3);       /* easeOutCubic */
-      el.textContent = fmt.format(Math.round(target * eased));
-      if (k >= 1){ clearInterval(timer); finish(el); }
-    }, 24);
-    setTimeout(function(){ clearInterval(timer); finish(el); }, dur + 400);
-  });
-})();
-</script>
+<script src="assets/counter.js"></script>
 
 </body></html>
