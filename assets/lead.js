@@ -82,7 +82,7 @@
           '<input id="ez-phone" type="tel" inputmode="numeric" placeholder="05XXXXXXXX" autocomplete="tel"></div>' +
         '<div class="ez-field"><label>البريد الإلكتروني (اختياري)</label>' +
           '<input id="ez-email" type="email" placeholder="name@example.com" autocomplete="email"></div>' +
-        '<div class="ez-field"><label>الصف (اختياري)</label>' +
+        '<div class="ez-field"><label>الصف *</label>' +
           '<select id="ez-grade"><option value="">— اختر —</option>' +
             '<option>الأول الابتدائي</option><option>الثاني الابتدائي</option><option>الثالث الابتدائي</option>' +
             '<option>الرابع الابتدائي</option><option>الخامس الابتدائي</option><option>السادس الابتدائي</option>' +
@@ -155,6 +155,7 @@
     if (!phone) return bad("رقم الجوال غير صحيح — اكتبه بهذه الصورة 05XXXXXXXX.");
     if (/^(\d)\1{7}$/.test(phone.slice(1)) || phone === "0500000000") return bad("أدخل رقم جوالك الحقيقي.");
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad("البريد الإلكتروني غير صحيح.");
+    if (!document.getElementById("ez-grade").value) return bad("اختر صفّك الدراسي.");
     if (!document.getElementById("ez-terms").checked) return bad("يجب الموافقة على سياسة الخصوصية.");
     if (!document.getElementById("ez-guardian").checked) return bad("يجب تأكيد أنك ولي أمر أو أن عمرك ١٨+.");
     return {
