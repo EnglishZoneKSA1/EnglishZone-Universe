@@ -298,8 +298,15 @@
         '<h3>هذا الصف غير مشمول بتسجيلك</h3>' +
         '<p>أنت مسجّل في <b>' + label + '</b>، ومواد الصفوف الأخرى لا تُفتح من حسابك.</p>' +
         '<a class="ez-gb-btn" href="' + (siteRoot() || "") + '">اذهب إلى صفّي</a>' +
+        '<button class="ez-gb-change" id="ez-gb-change">تغيير صفي</button>' +
       '</div>';
     document.body.appendChild(box);
+    var chg = document.getElementById("ez-gb-change");
+    if (chg) chg.onclick = function () {
+      try { localStorage.removeItem(KEY); sessionStorage.clear(); } catch (e) {}
+      document.cookie = EZ_COOKIE + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+      location.href = (siteRoot() || "") + "?ezform=1";
+    };
   }
 
   function scopeHome() {
@@ -336,7 +343,10 @@
       return;
     }
     var hidden = 0;
-    if (!here) hidden = scopeHome();   /* home / plan pages: hide the other grades */
+    if (!here) {
+      hidden = scopeHome();   /* home / plan pages: hide the other grades */
+      myGradeBanner(mine);
+    }
     window.__ezScope = { mine: mine, here: here, hidden: hidden };
   }
 

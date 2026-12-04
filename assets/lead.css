@@ -36,3 +36,9 @@
 .ez-gb-card h3{margin:0 0 8px;font-size:18px;color:#7C4E27}
 .ez-gb-card p{margin:0 0 16px;font-size:13.5px;color:#5B4B3C;line-height:1.8}
 .ez-gb-btn{display:inline-block;background:#0F766E;color:#fff;text-decoration:none;border-radius:999px;padding:11px 22px;font-weight:800;font-size:14px}
+
+/* my-grade banner + change button */
+#ez-grade-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#0F766E;color:#fff;padding:10px 18px;font-size:12.5px;font-weight:700;position:relative;z-index:60}
+#ez-grade-banner b{color:#FFE9C7}
+#ez-grade-banner a{background:#fff;color:#0F766E;text-decoration:none;border-radius:999px;padding:7px 14px;font-weight:800;font-size:12px}
+.ez-gb-change{display:block;margin:12px auto 0;background:transparent;border:1px solid rgba(201,154,107,.6);color:#7C4E27;border-radius:999px;padding:9px 18px;font-weight:800;font-size:13px;cursor:pointer;font-family:inherit}
