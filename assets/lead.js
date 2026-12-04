@@ -335,7 +335,9 @@
   }
 
   function applyGradeScope() {
+    try {
     var mine = myGradeKey();
+    window.__ezScopeStep = "start:" + mine;
     if (!mine) return;
     var here = pageGradeKey();
     if (here && here !== mine) {
@@ -348,6 +350,10 @@
       myGradeBanner(mine);
     }
     window.__ezScope = { mine: mine, here: here, hidden: hidden };
+    window.__ezScopeStep = "done";
+    } catch (e) {
+      window.__ezErr = String(e && e.message || e);
+    }
   }
 
   function init() {
