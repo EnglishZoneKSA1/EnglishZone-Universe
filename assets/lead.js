@@ -334,6 +334,17 @@
     return hidden;
   }
 
+  function myGradeBanner(key) {
+    if (document.getElementById("ez-grade-banner")) return;
+    var label = GRADE_LABEL[key] || "";
+    var bar = document.createElement("div");
+    bar.id = "ez-grade-banner";
+    bar.innerHTML = '<span>🎯 أنت مسجّل في <b>' + label + '</b> — تُعرض لك مواد صفك فقط</span>' +
+      '<a href="' + (siteRoot() || "") + 'pack-' + key + '.html">افتح حزمة صفي</a>';
+    if (document.body.firstChild) document.body.insertBefore(bar, document.body.firstChild);
+    else document.body.appendChild(bar);
+  }
+
   function applyGradeScope() {
     try {
     var mine = myGradeKey();
