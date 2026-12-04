@@ -265,6 +265,83 @@
     return tag.src.replace(/assets\/lead\.js.*$/, "");
   }
 
+
+  /* ---------- GRADE SCOPE: registered students only see their own grade ---------- */
+  var GRADE_MAP = {
+    "الأول الابتدائي": "grade1", "الثاني الابتدائي": "grade2", "الثالث الابتدائي": "grade3",
+    "الرابع الابتدائي": "grade4", "الخامس الابتدائي": "grade5", "السادس الابتدائي": "grade6",
+    "الأول المتوسط": "inter1", "الثاني المتوسط": "inter2", "الثالث المتوسط": "inter3",
+    "الأول الثانوي": "sec1", "الثاني الثانوي": "sec2", "الثالث الثانوي": "sec3"
+  };
+  var GRADE_LABEL = {};
+  Object.keys(GRADE_MAP).forEach(function (k) { GRADE_LABEL[GRADE_MAP[k]] = k; });
+
+  function myGradeKey() {
+    var r = stored();
+    if (!r || !r.grade) return "";
+    return GRADE_MAP[r.grade] || "";
+  }
+
+  function pageGradeKey() {
+    var p = location.pathname;
+    var keys = Object.keys(GRADE_LABEL);
+    for (var i = 0; i < keys.length; i++) {
+      if (p.indexOf("/" + keys[i] + "-") !== -1 || p.indexOf("/" + keys[i] + "/") !== -1 ||
+          p.indexOf("/" + keys[i] + ".html") !== -1) return keys[i];
+    }
+    return "";
+  }
+
+  function blockedScreen(gradeKey) {
+    var label = GRADE_LABEL[gradeKey] || "صفّك";
+    var box = document.createElement("div");
+    box.id = "ez-grade-block";
+    box.innerHTML =
+      '<div class="ez-gb-card">' +
+        '<div class="ez-gb-icon">🔒</div>' +
+        '<h3>هذا الصف غير مشمول بتسجيلك</h3>' +
+        '<p>أنت مسجّل في <b>' + label + '</b>، ومواد الصفوف الأخرى لا تُفتح من حسابك.</p>' +
+        '<a class="ez-gb-btn" href="' + (siteRoot() || "") + '">اذهب إلى صفّي</a>' +
+      '</div>';
+    document.body.appendChild(box);
+  }
+
+  function scopeHome() {
+    var mine = myGradeKey();
+    if (!mine) return;
+    var cards = document.querySelectorAll('a[href]');
+    var hidden = 0;
+    Array.prototype.forEach.call(cards, function (a) {
+      var href = a.getAttribute("href") || "";
+      var keys = Object.keys(GRADE_LABEL);
+      for (var i = 0; i < keys.length; i++) {
+        var k = keys[i];
+        if (k !== mine && href.indexOf(k) !== -1 &&
+            (href.indexOf("grade/") !== -1 || href.indexOf("pack-") !== -1 ||
+             href.indexOf("/" + k + "/") !== -1 || href.indexOf(k + "-") !== -1)) {
+          var holder = a.closest(".card, .grade-card, li, .tile") || a;
+          if (holder && holder.style.display !== "none") {
+            holder.style.display = "none";
+            hidden++;
+          }
+          break;
+        }
+      }
+    });
+    return hidden;
+  }
+
+  function applyGradeScope() {
+    var mine = myGradeKey();
+    if (!mine) return;
+    var here = pageGradeKey();
+    if (here && here !== mine) {
+      blockedScreen(mine);
+      return;
+    }
+    if (!here) scopeHome();   /* home / plan pages: hide the other grades */
+  }
+
   function init() {
     var prefix = document.body.getAttribute("data-ez-root") || siteRoot();
     var el = build(prefix);
@@ -292,6 +369,7 @@
     var registered = !!((s && s.name && s.phone) || hasCookie());
     if (registered) { try { sessionStorage.removeItem(PREVIEW_KEY); } catch (e) {} }
     if (inPreview()) lockTools();
+    applyGradeScope();
     if (force || !registered) { el.classList.add("on"); document.documentElement.style.overflow = "hidden"; }  /* scrollLock */
     if (/[?&]ezadmin=1/.test(location.search)) {
       var b = document.createElement("button");
