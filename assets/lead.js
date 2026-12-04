@@ -341,8 +341,14 @@
     bar.id = "ez-grade-banner";
     bar.innerHTML = '<span>🎯 أنت مسجّل في <b>' + label + '</b> — تُعرض لك مواد صفك فقط</span>' +
       '<a href="' + (siteRoot() || "") + 'pack-' + key + '.html">افتح حزمة صفي</a>';
-    if (document.body.firstChild) document.body.insertBefore(bar, document.body.firstChild);
-    else document.body.appendChild(bar);
+    var main = document.querySelector("main");
+    if (main) {
+      main.insertBefore(bar, main.firstChild || null);
+    } else {
+      var hdr = document.querySelector("header, .topbar, .bar");
+      if (hdr && hdr.parentNode) hdr.parentNode.insertBefore(bar, hdr.nextSibling);
+      else document.body.insertBefore(bar, document.body.firstChild || null);
+    }
   }
 
   function applyGradeScope() {
@@ -358,7 +364,6 @@
     var hidden = 0;
     if (!here) {
       hidden = scopeHome();   /* home / plan pages: hide the other grades */
-      myGradeBanner(mine);
     }
     window.__ezScope = { mine: mine, here: here, hidden: hidden };
     window.__ezScopeStep = "done";
