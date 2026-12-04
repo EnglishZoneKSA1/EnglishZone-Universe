@@ -284,12 +284,8 @@
 
   function pageGradeKey() {
     var p = location.pathname;
-    var keys = Object.keys(GRADE_LABEL);
-    for (var i = 0; i < keys.length; i++) {
-      if (p.indexOf("/" + keys[i] + "-") !== -1 || p.indexOf("/" + keys[i] + "/") !== -1 ||
-          p.indexOf("/" + keys[i] + ".html") !== -1) return keys[i];
-    }
-    return "";
+    var m = p.match(/(grade[1-6]|inter[1-3]|sec[1-3])(?=[-./]|$)/);
+    return m ? m[1] : "";
   }
 
   function blockedScreen(gradeKey) {
@@ -339,7 +335,9 @@
       blockedScreen(mine);
       return;
     }
-    if (!here) scopeHome();   /* home / plan pages: hide the other grades */
+    var hidden = 0;
+    if (!here) hidden = scopeHome();   /* home / plan pages: hide the other grades */
+    window.__ezScope = { mine: mine, here: here, hidden: hidden };
   }
 
   function init() {
