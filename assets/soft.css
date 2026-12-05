@@ -80,3 +80,9 @@ html,body{max-width:100%;overflow-x:hidden}
   h2{font-size:clamp(17px,5vw,26px)!important}
   .stats{grid-template-columns:repeat(2,1fr)!important}
 }
+
+/* BIDI_PLAINTEXT — each paragraph takes its direction from its first strong character */
+.soft h1, .soft h2, .soft h3, .soft h4, .soft p, .soft li, .soft td, .soft th,
+.soft .q, .soft .item, .soft .ex, .soft .crumb, .soft .meta, .soft .rule, .soft .day h3 {
+  unicode-bidi: plaintext;
+}

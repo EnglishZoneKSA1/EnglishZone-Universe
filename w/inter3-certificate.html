@@ -40,7 +40,7 @@
 <main class="wrap">
   <div class="crumb">الرئيسية › المرحلة المتوسطة › الثالث المتوسط › شهادة إنجاز</div>
   <section class="hero" style="padding-bottom:6px"><h1>🏅 شهادة إنجاز</h1>
-    <p>اكتب اسم الطالب — الدرجة تُجلب تلقائيًا من آخر اختبار حلّه على هذا الجهاز، أو اكتبها يدويًا. ثم اطبع أو احفظ PDF.</p>
+    <p>اكتب اسم الطالب — الدرجة تُجلب تلقائيًا من آخر اختبار حلّه على هذا الجهاز، أو اكتبها يدويًا. ثم اطبع أو احفظ <bdi dir="ltr">PDF.</bdi></p>
   </section>
 
   <div class="form noprint">
@@ -55,7 +55,7 @@
     </select>
     <input id="f-date" type="date" />
     <button class="btn" id="go">تحديث الشهادة</button>
-    <button class="btn ghost" id="print">🖨 اطبع / احفظ PDF</button>
+    <button class="btn ghost" id="print">🖨 اطبع / احفظ <bdi dir="ltr">PDF</bdi></button>
   </div>
 
   <div class="cert-wrap">
@@ -66,11 +66,11 @@
         <img src="../assets/riyada.png" alt="">
       </div>
       <h1>شهادة إنجاز</h1>
-      <p class="sub">English Zone · Interactive Learning Universe</p>
+      <p class="sub"><bdi dir="ltr">English Zone</bdi> · <bdi dir="ltr">Interactive Learning Universe</bdi></p>
       <p class="name" id="c-name">اسم الطالب</p>
       <div class="line"></div>
       <p class="body" id="c-body">
-        أتمّ بنجاح متطلبات <b>Super Goal 3 — الثالث المتوسط</b><br>
+        أتمّ بنجاح متطلبات <b><bdi dir="ltr">Super Goal 3</bdi> — الثالث المتوسط</b><br>
         وقد أظهر التزامًا وجهدًا في المفردات والقواعد والقراءة والكتابة.
       </p>
       <div class="score" id="c-score">النسبة: —</div>
@@ -82,49 +82,49 @@
     </div>
   </div>
 </main>
-<footer><div class="wrap">English Zone — Al-Jafr, Al-Ahsa · 054 608 8130 · 054 877 5199</div></footer>
+<footer><div class="wrap"><bdi dir="ltr">English Zone</bdi> — <bdi dir="ltr">Al-Jafr, Al-Ahsa</bdi> · 054 608 8130 · 054 877 5199</div></footer>
 <script>
-(function(){
-  var examPath = "inter3-exam.html";
-  var $ = function(s){ return document.querySelector(s); };
-  function best(){
-    try{
-      var all = JSON.parse(localStorage.getItem("ezProgress")||"{}");
-      var best = null;
-      Object.keys(all).forEach(function(k){
-        var v = all[k];
-        if (!v || typeof v.p !== "number") return;
-        if (k.indexOf("inter3") === -1) return;
-        if (!best || v.p > best.p) best = {p:v.p, title:v.title||"", when:v.when||""};
+(<bdi dir="ltr">function()</bdi>{
+  <bdi dir="ltr">var examPath</bdi> = "<bdi dir="ltr">inter3-exam.html</bdi>";
+  <bdi dir="ltr">var</bdi> $ = <bdi dir="ltr">function(s)</bdi>{ <bdi dir="ltr">return document.querySelector(s);</bdi> };
+  <bdi dir="ltr">function best()</bdi>{
+    <bdi dir="ltr">try</bdi>{
+      <bdi dir="ltr">var all</bdi> = <bdi dir="ltr">JSON.parse(localStorage.getItem(</bdi>"<bdi dir="ltr">ezProgress</bdi>")||"{}");
+      <bdi dir="ltr">var best</bdi> = <bdi dir="ltr">null;
+      Object.keys(all).forEach(function(k)</bdi>{
+        <bdi dir="ltr">var v</bdi> = <bdi dir="ltr">all</bdi>[k];
+        <bdi dir="ltr">if (!v</bdi> || <bdi dir="ltr">typeof v.p !</bdi>== "<bdi dir="ltr">number</bdi>") <bdi dir="ltr">return;
+        if (k.indexOf(</bdi>"<bdi dir="ltr">inter3</bdi>") === -1) <bdi dir="ltr">return;
+        if (!best</bdi> || <bdi dir="ltr">v.p</bdi> > <bdi dir="ltr">best.p) best</bdi> = {<bdi dir="ltr">p:v.p, title:v.title</bdi>||"", <bdi dir="ltr">when:v.when</bdi>||""};
       });
-      return best;
-    }catch(e){ return null; }
+      <bdi dir="ltr">return best;</bdi>
+    }<bdi dir="ltr">catch(e)</bdi>{ <bdi dir="ltr">return null;</bdi> }
   }
-  function render(){
-    var name = $("#f-name").value.trim() || "اسم الطالب";
-    var cls = $("#f-class").value.trim();
-    var score = $("#f-score").value;
-    var date = $("#f-date").value;
-    $("#c-name").textContent = name + (cls ? " — " + cls : "");
-    $("#c-score").textContent = score !== "" ? ("النسبة: " + score + "%") : "النسبة: —";
-    if (date){
-      var d = new Date(date);
-      $("#c-date").textContent = d.toLocaleDateString("ar-SA", {year:"numeric", month:"long", day:"numeric"});
+  <bdi dir="ltr">function render()</bdi>{
+    <bdi dir="ltr">var name</bdi> = $("#<bdi dir="ltr">f-name</bdi>").<bdi dir="ltr">value.trim()</bdi> || "اسم الطالب";
+    <bdi dir="ltr">var cls</bdi> = $("#<bdi dir="ltr">f-class</bdi>").<bdi dir="ltr">value.trim();
+    var score</bdi> = $("#<bdi dir="ltr">f-score</bdi>").<bdi dir="ltr">value;
+    var date</bdi> = $("#<bdi dir="ltr">f-date</bdi>").<bdi dir="ltr">value;</bdi>
+    $("#<bdi dir="ltr">c-name</bdi>").<bdi dir="ltr">textContent</bdi> = <bdi dir="ltr">name</bdi> + (<bdi dir="ltr">cls ?</bdi> " — " + <bdi dir="ltr">cls :</bdi> "");
+    $("#<bdi dir="ltr">c-score</bdi>").<bdi dir="ltr">textContent</bdi> = <bdi dir="ltr">score !</bdi>== "" ? ("النسبة: " + <bdi dir="ltr">score</bdi> + "%") : "النسبة: —";
+    <bdi dir="ltr">if (date)</bdi>{
+      <bdi dir="ltr">var d</bdi> = <bdi dir="ltr">new Date(date);</bdi>
+      $("#<bdi dir="ltr">c-date</bdi>").<bdi dir="ltr">textContent</bdi> = <bdi dir="ltr">d.toLocaleDateString(</bdi>"<bdi dir="ltr">ar-SA</bdi>", {<bdi dir="ltr">year:</bdi>"<bdi dir="ltr">numeric</bdi>", <bdi dir="ltr">month:</bdi>"<bdi dir="ltr">long</bdi>", <bdi dir="ltr">day:</bdi>"<bdi dir="ltr">numeric</bdi>"});
     }
   }
-  var b = best();
-  if (b){
-    $("#f-score").value = b.p;
-    var sel = $("#f-exam");
-    if (b.title.indexOf("الاختبار النهائي") >= 0) sel.value = "الاختبار النهائي";
+  <bdi dir="ltr">var b</bdi> = <bdi dir="ltr">best();
+  if (b)</bdi>{
+    $("#<bdi dir="ltr">f-score</bdi>").<bdi dir="ltr">value</bdi> = <bdi dir="ltr">b.p;
+    var sel</bdi> = $("#<bdi dir="ltr">f-exam</bdi>");
+    <bdi dir="ltr">if (b.title.indexOf(</bdi>"الاختبار النهائي") >= 0) <bdi dir="ltr">sel.value</bdi> = "الاختبار النهائي";
   }
-  $("#f-date").value = new Date().toISOString().slice(0,10);
-  ["#f-name","#f-class","#f-score","#f-date","#f-exam"].forEach(function(s){
-    var el = $(s); if (el) el.addEventListener("input", render);
+  $("#<bdi dir="ltr">f-date</bdi>").<bdi dir="ltr">value</bdi> = <bdi dir="ltr">new Date().toISOString().slice(0,10);</bdi>
+  ["#<bdi dir="ltr">f-name</bdi>","#<bdi dir="ltr">f-class</bdi>","#<bdi dir="ltr">f-score</bdi>","#<bdi dir="ltr">f-date</bdi>","#<bdi dir="ltr">f-exam</bdi>"].<bdi dir="ltr">forEach(function(s)</bdi>{
+    <bdi dir="ltr">var el</bdi> = $(<bdi dir="ltr">s); if (el) el.addEventListener(</bdi>"<bdi dir="ltr">input</bdi>", <bdi dir="ltr">render);</bdi>
   });
-  $("#go").addEventListener("click", render);
-  $("#print").addEventListener("click", function(){ window.print(); });
-  render();
+  $("#<bdi dir="ltr">go</bdi>").<bdi dir="ltr">addEventListener(</bdi>"<bdi dir="ltr">click</bdi>", <bdi dir="ltr">render);</bdi>
+  $("#<bdi dir="ltr">print</bdi>").<bdi dir="ltr">addEventListener(</bdi>"<bdi dir="ltr">click</bdi>", <bdi dir="ltr">function()</bdi>{ <bdi dir="ltr">window.print();</bdi> });
+  <bdi dir="ltr">render();</bdi>
 })();
 </script>
 <script src="../assets/nav.js"></script><script src="../assets/brand.js"></script>

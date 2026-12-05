@@ -20,7 +20,7 @@
  </section>
  <section class="section"><div id="list" class="grid g3"></div></section>
 </main>
-<footer><div class="wrap">English Zone · Interactive Learning Universe</div></footer>
+<footer><div class="wrap"><bdi dir="ltr">English Zone</bdi> · <bdi dir="ltr">Interactive Learning Universe</bdi></div></footer>
 <script>
 function load() { try { return JSON.parse(localStorage.getItem('ezProgress') || '{}'); } catch (e) { return {}; } }
 function render() {
@@ -35,16 +35,16 @@ function render() {
  '<div class="meta">' + (v.s || 0) + ' / ' + (v.t || 0) + ' · ' + (v.p || 0) + '%</div>' +
  '<div class="prog" style="margin-top:8px"><i style="width:' + (v.p || 0) + '%"></i></div>' +
  '<a class="btn ghost" style="margin-top:10px;padding:7px 12px;font-size:13px" href="' + k + '">افتح الورقة</a>';
- list.appendChild(el);
+ <bdi dir="ltr">list.appendChild(el);</bdi>
  });
- document.getElementById('summary').textContent = keys.length
- ? (keys.length + ' ورقة · مجموع النقاط ' + sc + ' / ' + total)
- : 'لا يوجد سجل بعد — ابدأ بأي ورقة عمل';
+ <bdi dir="ltr">document.getElementById('summary').textContent</bdi> = <bdi dir="ltr">keys.length
+ ? (keys.length</bdi> + ' ورقة · مجموع النقاط ' + <bdi dir="ltr">sc</bdi> + ' / ' + <bdi dir="ltr">total)
+ : '</bdi>لا يوجد سجل بعد — ابدأ بأي ورقة عمل';
 }
-document.getElementById('clr').addEventListener('click', function () {
- if (confirm('تصفير السجل على هذا الجهاز؟')) { localStorage.removeItem('ezProgress'); render(); }
+<bdi dir="ltr">document.getElementById('clr').addEventListener('click', function ()</bdi> {
+ <bdi dir="ltr">if (confirm('</bdi>تصفير السجل على هذا الجهاز؟')) { <bdi dir="ltr">localStorage.removeItem('ezProgress'); render();</bdi> }
 });
-render();
+<bdi dir="ltr">render();</bdi>
 </script>
 <script src="assets/brand.js"></script>
 <script src="assets/nav.js"></script>

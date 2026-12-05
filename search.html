@@ -30,7 +30,7 @@ kbd{background:#f3f4f6;border:1px solid #e5e7eb;border-radius:6px;padding:1px 6p
 <body class="soft">
 <header class="topbar"><div class="wrap">
   <a href="index.html"><img src="assets/logo.png" alt="English Zone"></a>
-  <div class="brandtxt">English Zone · بحث</div>
+  <div class="brandtxt"><bdi dir="ltr">English Zone</bdi> · بحث</div>
   <nav><a href="index.html">الرئيسية</a><a href="games.html">الألعاب</a><a href="progress.html">تقدّمي</a></nav>
 </div></header>
 <main class="wrap">
@@ -47,63 +47,63 @@ kbd{background:#f3f4f6;border:1px solid #e5e7eb;border-radius:6px;padding:1px 6p
   <div class="count" id="count"></div>
   <div class="res" id="res"></div>
 </main>
-<footer><div class="wrap">English Zone — Al-Jafr, Al-Ahsa · 054 608 8130 · 054 877 5199</div></footer>
+<footer><div class="wrap"><bdi dir="ltr">English Zone</bdi> — <bdi dir="ltr">Al-Jafr, Al-Ahsa</bdi> · 054 608 8130 · 054 877 5199</div></footer>
 <script src="assets/nav.js"></script><script src="assets/brand.js"></script>
 <script>
-(function(){
-  var all = [], kinds = [], active = "all";
-  var box = document.getElementById("res"), chips = document.getElementById("chips"),
-      q = document.getElementById("q");
-  fetch("search.json").then(function(r){ return r.json(); }).then(function(data){
-    all = data;
-    kinds = Array.from(new Set(all.map(function(x){ return x.k; })));
-    ["all"].concat(kinds).forEach(function(k){
-      var b = document.createElement("button");
-      b.className = "chipbtn" + (k === "all" ? " on" : "");
-      b.textContent = k === "all" ? "الكل" : k;
-      b.onclick = function(){
-        active = k;
-        Array.from(chips.children).forEach(function(c){ c.classList.remove("on"); });
-        b.classList.add("on"); render();
+(<bdi dir="ltr">function()</bdi>{
+  <bdi dir="ltr">var all</bdi> = [], <bdi dir="ltr">kinds</bdi> = [], <bdi dir="ltr">active</bdi> = "<bdi dir="ltr">all</bdi>";
+  <bdi dir="ltr">var box</bdi> = <bdi dir="ltr">document.getElementById(</bdi>"<bdi dir="ltr">res</bdi>"), <bdi dir="ltr">chips</bdi> = <bdi dir="ltr">document.getElementById(</bdi>"<bdi dir="ltr">chips</bdi>"),
+      q = <bdi dir="ltr">document.getElementById(</bdi>"q");
+  <bdi dir="ltr">fetch(</bdi>"<bdi dir="ltr">search.json</bdi>").<bdi dir="ltr">then(function(r)</bdi>{ <bdi dir="ltr">return r.json();</bdi> }).<bdi dir="ltr">then(function(data)</bdi>{
+    <bdi dir="ltr">all</bdi> = <bdi dir="ltr">data;
+    kinds</bdi> = <bdi dir="ltr">Array.from(new Set(all.map(function(x)</bdi>{ <bdi dir="ltr">return x.k;</bdi> })));
+    ["<bdi dir="ltr">all</bdi>"].<bdi dir="ltr">concat(kinds).forEach(function(k)</bdi>{
+      <bdi dir="ltr">var b</bdi> = <bdi dir="ltr">document.createElement(</bdi>"<bdi dir="ltr">button</bdi>");
+      <bdi dir="ltr">b.className</bdi> = "<bdi dir="ltr">chipbtn</bdi>" + (k === "<bdi dir="ltr">all</bdi>" ? " <bdi dir="ltr">on</bdi>" : "");
+      <bdi dir="ltr">b.textContent</bdi> = k === "<bdi dir="ltr">all</bdi>" ? "الكل" : <bdi dir="ltr">k;
+      b.onclick</bdi> = <bdi dir="ltr">function()</bdi>{
+        <bdi dir="ltr">active</bdi> = <bdi dir="ltr">k;
+        Array.from(chips.children).forEach(function(c)</bdi>{ <bdi dir="ltr">c.classList.remove(</bdi>"<bdi dir="ltr">on</bdi>"); });
+        <bdi dir="ltr">b.classList.add(</bdi>"<bdi dir="ltr">on</bdi>"); <bdi dir="ltr">render();</bdi>
       };
-      chips.appendChild(b);
+      <bdi dir="ltr">chips.appendChild(b);</bdi>
     });
-    render();
+    <bdi dir="ltr">render();</bdi>
   });
 
-  function norm(s){ return (s || "").toString().toLowerCase(); }
-  var GRADES = [["grade1","الأول"],["grade2","الثاني"],["grade3","الثالث"],["grade4","الرابع"],
-                ["grade5","الخامس"],["grade6","السادس"],["sec1","أول ثانوي"],["sec2","ثاني ثانوي"],["sec3","ثالث ثانوي"]];
-  var quick = document.getElementById("quick"), countEl = document.getElementById("count");
-  GRADES.forEach(function(g){
-    var b = document.createElement("button");
-    b.className = "chipbtn"; b.textContent = g[1];
-    b.onclick = function(){ q.value = g[1]; render(); q.focus(); };
-    quick.appendChild(b);
+  <bdi dir="ltr">function norm(s)</bdi>{ <bdi dir="ltr">return (s</bdi> || "").<bdi dir="ltr">toString().toLowerCase();</bdi> }
+  <bdi dir="ltr">var GRADES</bdi> = [["<bdi dir="ltr">grade1</bdi>","الأول"],["<bdi dir="ltr">grade2</bdi>","الثاني"],["<bdi dir="ltr">grade3</bdi>","الثالث"],["<bdi dir="ltr">grade4</bdi>","الرابع"],
+                ["<bdi dir="ltr">grade5</bdi>","الخامس"],["<bdi dir="ltr">grade6</bdi>","السادس"],["<bdi dir="ltr">sec1</bdi>","أول ثانوي"],["<bdi dir="ltr">sec2</bdi>","ثاني ثانوي"],["<bdi dir="ltr">sec3</bdi>","ثالث ثانوي"]];
+  <bdi dir="ltr">var quick</bdi> = <bdi dir="ltr">document.getElementById(</bdi>"<bdi dir="ltr">quick</bdi>"), <bdi dir="ltr">countEl</bdi> = <bdi dir="ltr">document.getElementById(</bdi>"<bdi dir="ltr">count</bdi>");
+  <bdi dir="ltr">GRADES.forEach(function(g)</bdi>{
+    <bdi dir="ltr">var b</bdi> = <bdi dir="ltr">document.createElement(</bdi>"<bdi dir="ltr">button</bdi>");
+    <bdi dir="ltr">b.className</bdi> = "<bdi dir="ltr">chipbtn</bdi>"; <bdi dir="ltr">b.textContent</bdi> = g[1];
+    <bdi dir="ltr">b.onclick</bdi> = <bdi dir="ltr">function()</bdi>{ <bdi dir="ltr">q.value</bdi> = g[1]; <bdi dir="ltr">render(); q.focus();</bdi> };
+    <bdi dir="ltr">quick.appendChild(b);</bdi>
   });
-  document.addEventListener("keydown", function(e){
-    if (e.key === "/" && document.activeElement !== q) { e.preventDefault(); q.focus(); }
+  <bdi dir="ltr">document.addEventListener(</bdi>"<bdi dir="ltr">keydown</bdi>", <bdi dir="ltr">function(e)</bdi>{
+    <bdi dir="ltr">if (e.key</bdi> === "/" && <bdi dir="ltr">document.activeElement !</bdi>== q) { <bdi dir="ltr">e.preventDefault(); q.focus();</bdi> }
   });
 
-  function render(){
-    var term = norm(q.value).trim();
-    if (!term && active === "all"){
-      countEl.textContent = "";
-      box.innerHTML = '<div class="empty">اكتب كلمة أو اختر صفًا من الأعلى — ' + all.length + ' صفحة في الموقع.</div>';
-      return;
+  <bdi dir="ltr">function render()</bdi>{
+    <bdi dir="ltr">var term</bdi> = <bdi dir="ltr">norm(q.value).trim();
+    if (!term && active</bdi> === "<bdi dir="ltr">all</bdi>"){
+      <bdi dir="ltr">countEl.textContent</bdi> = "";
+      <bdi dir="ltr">box.innerHTML</bdi> = '<div class="empty">اكتب كلمة أو اختر صفًا من الأعلى — ' + <bdi dir="ltr">all.length</bdi> + ' صفحة في الموقع.</div>';
+      <bdi dir="ltr">return;</bdi>
     }
-    var out = all.filter(function(x){
-      if (active !== "all" && x.k !== active) return false;
+    <bdi dir="ltr">var out</bdi> = <bdi dir="ltr">all.filter(function(x)</bdi>{
+      <bdi dir="ltr">if (active !</bdi>== "<bdi dir="ltr">all</bdi>" && <bdi dir="ltr">x.k !</bdi>== <bdi dir="ltr">active) return false;
       if (!term) return true;
-      return norm(x.t).indexOf(term) >= 0 || norm(x.g).indexOf(term) >= 0;
+      return norm(x.t).indexOf(term)</bdi> >= 0 || <bdi dir="ltr">norm(x.g).indexOf(term)</bdi> >= 0;
     });
-    countEl.textContent = out.length + " نتيجة" + (out.length > 80 ? " — أظهرنا أول 80" : "");
-    out = out.slice(0, 80);
-    if (!out.length){ box.innerHTML = '<div class="empty">لا نتائج — جرّب كلمة أقصر.</div>'; return; }
+    <bdi dir="ltr">countEl.textContent</bdi> = <bdi dir="ltr">out.length</bdi> + " نتيجة" + (<bdi dir="ltr">out.length</bdi> > 80 ? " — أظهرنا أول 80" : "");
+    <bdi dir="ltr">out</bdi> = <bdi dir="ltr">out.slice(0, 80);
+    if (!out.length)</bdi>{ <bdi dir="ltr">box.innerHTML</bdi> = '<div class="empty">لا نتائج — جرّب كلمة أقصر.</div>'; return; }
     box.innerHTML = out.map(function(x){
       return '<a href="' + x.u + '"><div class="t">' + x.t + '</div><div class="m">' +
         '<span class="badge">' + x.k + '</span><span>' + x.g + '</span>' +
-        (x.n ? '<span>وحدة ' + x.n + '</span>' : '') + '</div></a>';
+        (x.n ? '<span>وحدة ' + <bdi dir="ltr">x.n</bdi> + '</span>' : '') + '</div></a>';
     }).join("");
   }
   q.addEventListener("input", render);
