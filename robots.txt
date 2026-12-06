@@ -1,0 +1,4 @@
+
+
+Disallow: /teacher.html
+Disallow: /vocab-
