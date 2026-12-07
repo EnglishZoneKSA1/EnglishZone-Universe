@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مولّد بطاقات البينغو — أداة المعلم</title>
+<style>
+  :root{
+    --bg:#f5f3ee; --card:#ffffff; --ink:#1f2430; --muted:#5b6472;
+    --brand:#0e7c66; --brand-d:#0a5c4c; --accent:#f0a500; --accent-d:#c98a00;
+    --line:#d9d4c8; --danger:#b3261e; --ok:#1e6f43; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Arial",sans-serif;
+    background:var(--bg); color:var(--ink); font-size:16px; line-height:1.55;
+    -webkit-text-size-adjust:100%;
+  }
+  header{background:var(--brand); color:#fff; padding:18px 14px 20px}
+  header h1{margin:0; font-size:1.3rem; letter-spacing:.2px}
+  header .sub{margin:6px 0 0; font-size:.92rem; opacity:.92; max-width:70ch}
+  .wrap{max-width:1120px; margin:0 auto; padding:14px}
+  .panel[hidden]{display:none !important}
+
+  .tabs{display:flex; gap:8px; margin:14px 0 4px; flex-wrap:wrap}
+  .tab{
+    flex:1 1 150px; min-height:48px; padding:10px 12px; cursor:pointer;
+    background:#fff; border:2px solid var(--line); border-radius:12px;
+    font-family:inherit; font-size:1rem; font-weight:700; color:var(--muted);
+  }
+  .tab[aria-selected="true"]{background:var(--brand); border-color:var(--brand-d); color:#fff}
+
+  .box{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px}
+  label{display:block; font-weight:700; margin:0 0 6px}
+  textarea{
+    width:100%; min-height:170px; padding:12px; border:2px solid var(--line);
+    border-radius:12px; font-family:inherit; font-size:1rem; line-height:1.7;
+    resize:vertical; background:#fffdf8; color:var(--ink); direction:ltr; text-align:left;
+  }
+  textarea:focus, .btn:focus-visible, .tab:focus-visible{outline:3px solid var(--accent); outline-offset:2px}
+  .hint{color:var(--muted); font-size:.9rem; margin:8px 0 0}
+  .hint b{color:var(--ink)}
+
+  .btns{display:flex; flex-wrap:wrap; gap:10px; margin-top:12px}
+  .btn{
+    min-height:50px; padding:12px 20px; border-radius:12px; border:1px solid var(--line);
+    background:#fff; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:700;
+    cursor:pointer; flex:1 1 auto;
+  }
+  .btn.primary{background:var(--accent); border-color:var(--accent-d); color:#241a00}
+  .btn.ghost{background:transparent}
+  .btn:disabled{opacity:.5; cursor:not-allowed}
+  .btn:active{transform:translateY(1px)}
+
+  .msg{margin-top:12px; padding:12px 14px; border-radius:12px; font-weight:700; display:none}
+  .msg.show{display:block}
+  .msg.err{background:#fdecea; border:1px solid #f2b8b5; color:var(--danger)}
+  .msg.ok{background:#e8f6ee; border:1px solid #b9e2c9; color:var(--ok)}
+  .msg.info{background:#fff6dd; border:1px solid #f1d79a; color:#6b4d00}
+
+  /* ===== printable cards ===== */
+  .cards{display:grid; grid-template-columns:1fr; gap:16px; margin-top:16px}
+  .card{
+    background:#fff; border:2px solid #141414; border-radius:10px; padding:10px;
+    display:flex; flex-direction:column; gap:6px;
+  }
+  .card-top{display:flex; justify-content:space-between; align-items:baseline; gap:8px; font-size:.74rem; border-bottom:1.5px dashed #9a9a9a; padding-bottom:5px}
+  .card-title{font-size:.82rem; font-weight:800; margin:0; text-align:center}
+  .line-gap{color:#666}
+  .grid{display:grid; grid-template-columns:repeat(5,1fr); gap:4px}
+  .cell{
+    border:1.5px solid #141414; border-radius:5px; min-height:46px; padding:2px;
+    display:flex; align-items:center; justify-content:center; text-align:center;
+    font-size:.72rem; font-weight:800; direction:ltr; word-break:break-word;
+    background:#fff;
+  }
+  .cell.free{background:#fbeec4; font-weight:800}
+  .foot-note{color:var(--muted); font-size:.85rem; margin:10px 0 0}
+  .no-cards{display:block; padding:20px; text-align:center; color:var(--muted); font-weight:700}
+
+  /* ===== caller screen ===== */
+  .caller{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px; margin-top:14px; text-align:center}
+  .bigword{
+    direction:ltr; font-weight:900; font-size:clamp(2.2rem,13vw,6rem); line-height:1.15;
+    min-height:1.6em; display:flex; align-items:center; justify-content:center;
+    letter-spacing:1px; word-break:break-word; padding:8px 4px;
+    border:3px dashed var(--line); border-radius:16px; background:#fffdf5; margin:10px 0;
+  }
+  .bigword.empty{color:#9aa1ad; font-size:1.1rem; direction:rtl; font-weight:700}
+  .progress{font-weight:800; color:var(--brand-d); margin-top:4px}
+  .history-wrap{margin-top:16px; text-align:right}
+  .history-wrap h2{font-size:.95rem; margin:0 0 8px; color:var(--muted)}
+  .history{display:flex; flex-wrap:wrap; gap:6px; min-height:42px; background:#faf8f2; border:1px solid var(--line); border-radius:10px; padding:8px}
+  .hchip{
+    background:#eef6f3; border:1px solid #b8d8cd; border-radius:999px;
+    padding:5px 11px; font-size:.85rem; font-weight:700; direction:ltr;
+  }
+  .hchip.last{background:var(--brand); color:#fff; border-color:var(--brand-d)}
+  .hist-empty{color:var(--muted); font-size:.9rem; font-weight:600; padding:4px}
+
+  footer{margin:26px auto 30px; text-align:center; color:var(--muted); font-size:.82rem; padding:0 14px}
+  footer .ver{font-weight:700; color:var(--brand-d)}
+
+  @media (min-width:700px){
+    .wrap{padding:20px}
+    .cards{grid-template-columns:1fr 1fr}
+    .cell{min-height:56px; font-size:.8rem}
+    header h1{font-size:1.55rem}
+  }
+  @media (min-width:1040px){
+    .cards{grid-template-columns:1fr 1fr 1fr}
+  }
+
+  /* ===== print: cards only, one per page ===== */
+  @page{size:A4 portrait; margin:10mm}
+  @media print{
+    body{background:#fff}
+    header, .tabs, #setupPanel, #callerPanel, .btns, footer, .noprint{display:none !important}
+    .wrap{max-width:none; padding:0}
+    .cards{display:block; margin:0}
+    .card{
+      width:180mm; max-width:100%; margin:0 auto 0; padding:6mm;
+      break-inside:avoid; page-break-inside:avoid;
+      break-after:page; page-break-after:always;
+      border:2px solid #000;
+    }
+    .card:last-child{break-after:auto; page-break-after:auto}
+    .card-title{font-size:14pt}
+    .card-top{font-size:9pt}
+    .cell{min-height:26mm; font-size:11pt; border:1.5px solid #000}
+    .no-cards{display:none !important}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>مولّد بطاقات البينغو</h1>
+  <p class="sub">الصق كلمات الدرس ← اضغط «توليد البطاقات» ← اطبع 6 بطاقات مختلفة (بطاقة في كل صفحة). ثم افتح تبويب «سحب الكلمات» لعرض الكلمات على الشاشة أو البروجكتور.</p>
+</header>
+
+<div class="wrap">
+
+  <div class="tabs" role="tablist" aria-label="أقسام الأداة">
+    <button class="tab" id="tabCards" role="tab" aria-selected="true" aria-controls="cardsPanel">١. بطاقات اللعب</button>
+    <button class="tab" id="tabCaller" role="tab" aria-selected="false" aria-controls="callerPanel">٢. سحب الكلمات (المُعلِّم)</button>
+  </div>
+
+  <!-- ===== setup ===== -->
+  <section class="panel box" id="setupPanel">
+    <label for="wordsInput">كلمات الدرس (كلمة في كل سطر، أو مفصولة بفاصلة)</label>
+    <textarea id="wordsInput" spellcheck="false" placeholder="apple&#10;banana&#10;teacher&#10;school&#10;..."></textarea>
+    <p class="hint">تحتاج <b>24 كلمة مختلفة على الأقل</b> لتوليد البطاقات. يمكنك لصق حتى 60 كلمة. البطاقات تُبنى من الكلمات نفسها فقط (بدون إضافة كلمات من عندي).</p>
+    <div class="btns">
+      <button class="btn primary" id="genBtn">توليد البطاقات</button>
+      <button class="btn ghost" id="clearBtn">تفريغ</button>
+    </div>
+    <div class="msg" id="msg" role="status" aria-live="polite"></div>
+  </section>
+
+  <!-- ===== cards ===== -->
+  <section class="panel" id="cardsPanel" role="tabpanel" aria-labelledby="tabCards">
+    <div class="btns noprint" style="margin-top:16px">
+      <button class="btn primary" id="printBtn" disabled>طباعة البطاقات (PDF)</button>
+      <span class="hint" style="flex:1 1 200px; align-self:center; margin:0">عند الطباعة اختر حجم A4، وضع رأسي، وهوامش افتراضية.</span>
+    </div>
+    <p class="foot-note noprint">عدد البطاقات: 6 · كل بطاقة مختلفة عن الأخرى بترتيب الكلمات · خانة الوسط «مجاني».</p>
+    <div class="cards" id="cards"></div>
+    <div class="no-cards" id="noCards">لا توجد بطاقات بعد — الصق الكلمات ثم اضغط «توليد البطاقات».</div>
+  </section>
+
+  <!-- ===== caller ===== -->
+  <section class="panel" id="callerPanel" role="tabpanel" aria-labelledby="tabCaller" hidden>
+    <div class="caller">
+      <div class="progress" id="progress">٠ / ٠</div>
+      <div class="bigword empty" id="bigWord">اضغط «الكلمة التالية» للبدء</div>
+      <div class="btns">
+        <button class="btn primary" id="nextBtn" disabled>الكلمة التالية</button>
+        <button class="btn ghost" id="resetBtn" disabled>إعادة التعيين</button>
+      </div>
+      <div class="history-wrap">
+        <h2>الكلمات المسحوبة (بلا تكرار):</h2>
+        <div class="history" id="history"><span class="hist-empty">لم تُسحب أي كلمة بعد.</span></div>
+      </div>
+      <p class="hint">اسحب الكلمات بالترتيب، وليعلّم الطلاب الكلمة على بطاقاتهم. السحب ينتهي عند نهاية القائمة، ثم اضغط «إعادة التعيين» للحصة التالية.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <span class="ver">الإصدار 1.0</span> · أداة تعمل بدون إنترنت · لا ترسل أي شيء خارج جهازك.
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  var MIN_WORDS = 24;      // 25 خانة - خانة الوسط المجانية
+  var MAX_WORDS = 60;
+  var CARD_COUNT = 6;
+  var SIZE = 5;
+
+  var $ = function(id){ return document.getElementById(id); };
+  var wordsInput = $("wordsInput");
+  var msgEl = $("msg");
+  var cardsEl = $("cards");
+  var noCardsEl = $("noCards");
+  var printBtn = $("printBtn");
+  var genBtn = $("genBtn");
+  var clearBtn = $("clearBtn");
+  var bigWord = $("bigWord");
+  var progressEl = $("progress");
+  var historyEl = $("history");
+  var nextBtn = $("nextBtn");
+  var resetBtn = $("resetBtn");
+
+  var state = {
+    words: [],        // unique words in original order
+    cards: [],        // array of card objects
+    queue: [],        // shuffled remaining words for caller
+    drawn: []         // drawn words
+  };
+
+  function showMsg(kind, text){
+    msgEl.className = "msg show " + kind;
+    msgEl.textContent = text;
+  }
+  function hideMsg(){
+    msgEl.className = "msg";
+    msgEl.textContent = "";
+  }
+  var AR_DIGITS = ["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+  function arabicNum(n){
+    return String(n).replace(/[0-9]/g, function(d){ return AR_DIGITS[+d]; });
+  }
+
+  function shuffle(arr){
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  // Split on new lines, commas, semicolons, tabs. Normalize spaces.
+  function parseWords(raw){
+    var parts = String(raw || "").split(/[\n\r,;،；\t]+/);
+    var out = [];
+    for (var i = 0; i < parts.length; i++){
+      var w = parts[i].replace(/\s+/g, " ").trim();
+      if (w) out.push(w);
+    }
+    return out;
+  }
+
+  function dedupe(list){
+    var seen = {}, unique = [], duplicates = 0;
+    for (var i = 0; i < list.length; i++){
+      var key = list[i].toLowerCase();
+      if (seen[key]) { duplicates++; continue; }
+      seen[key] = true;
+      unique.push(list[i]);
+    }
+    return { unique: unique, duplicates: duplicates };
+  }
+
+  function makeCard(pool){
+    var picked = shuffle(pool).slice(0, SIZE * SIZE - 1); // 24 words + free center
+    var cells = [];
+    var idx = 0;
+    for (var r = 0; r < SIZE; r++){
+      var row = [];
+      for (var c = 0; c < SIZE; c++){
+        if (r === 2 && c === 2) row.push(null);       // FREE center
+        else row.push(picked[idx++]);
+      }
+      cells.push(row);
+    }
+    return cells;
+  }
+
+  // Unique arrangement signature: word order matters.
+  function cardKey(cells){
+    var flat = [];
+    for (var r = 0; r < SIZE; r++){
+      for (var c = 0; c < SIZE; c++){
+        flat.push(cells[r][c] === null ? "@free" : cells[r][c].toLowerCase());
+      }
+    }
+    return flat.join("\u0001");
+  }
+
+  function generateCards(pool){
+    var made = [], keys = {}, guard = 0;
+    while (made.length < CARD_COUNT){
+      var cards = makeCard(pool);
+      var k = cardKey(cards);
+      guard++;
+      if (keys[k] && guard < 800) continue;         // retry on duplicate arrangement
+      keys[k] = true;
+      made.push(cards);
+    }
+    return made;
+  }
+
+  function renderCards(cards){
+    cardsEl.innerHTML = "";
+    for (var i = 0; i < cards.length; i++){
+      var card = document.createElement("div");
+      card.className = "card";
+
+      var top = document.createElement("div");
+      top.className = "card-top";
+      var left = document.createElement("span");
+      left.textContent = "الاسم: ____________";
+      var right = document.createElement("span");
+      right.textContent = "الصف: ______";
+      top.appendChild(left);
+      top.appendChild(right);
+
+      var title = document.createElement("h3");
+      title.className = "card-title";
+      title.textContent = "بطاقة بينغو " + arabicNum(i + 1) + " من " + arabicNum(CARD_COUNT);
+
+      var grid = document.createElement("div");
+      grid.className = "grid";
+      for (var r = 0; r < SIZE; r++){
+        for (var c = 0; c < SIZE; c++){
+          var cell = document.createElement("div");
+          cell.className = "cell";
+          var w = cards[i][r][c];
+          if (w === null){
+            cell.className = "cell free";
+            cell.textContent = "مجاني";
+            cell.setAttribute("dir", "rtl");
+          } else {
+            cell.textContent = w;
+            cell.setAttribute("dir", "ltr");
+          }
+          grid.appendChild(cell);
+        }
+      }
+
+      card.appendChild(top);
+      card.appendChild(title);
+      card.appendChild(grid);
+      cardsEl.appendChild(card);
+    }
+    noCardsEl.style.display = "none";
+  }
+
+  function buildCaller(words){
+    state.queue = shuffle(words);
+    state.drawn = [];
+    progressEl.textContent = "٠ / " + arabicNum(state.queue.length);
+    bigWord.className = "bigword empty";
+    bigWord.textContent = "اضغط «الكلمة التالية» للبدء";
+    renderHistory();
+    nextBtn.disabled = state.queue.length === 0;
+    resetBtn.disabled = state.queue.length === 0;
+  }
+
+  function renderHistory(){
+    historyEl.innerHTML = "";
+    if (!state.drawn.length){
+      var empty = document.createElement("span");
+      empty.className = "hist-empty";
+      empty.textContent = "لم تُسحب أي كلمة بعد.";
+      historyEl.appendChild(empty);
+      return;
+    }
+    for (var i = 0; i < state.drawn.length; i++){
+      var chip = document.createElement("span");
+      chip.className = "hchip" + (i === state.drawn.length - 1 ? " last" : "");
+      chip.setAttribute("dir", "ltr");
+      chip.textContent = state.drawn[i];
+      historyEl.appendChild(chip);
+    }
+  }
+
+  function nextWord(){
+    if (!state.queue.length){
+      bigWord.textContent = "انتهت الكلمات — اضغط «إعادة التعيين».";
+      bigWord.className = "bigword empty";
+      return;
+    }
+    var w = state.queue.shift();
+    state.drawn.push(w);
+    bigWord.className = "bigword";
+    bigWord.setAttribute("dir", "ltr");
+    bigWord.textContent = w;
+    progressEl.textContent = arabicNum(state.drawn.length) + " / " + arabicNum(state.drawn.length + state.queue.length);
+    renderHistory();
+    if (!state.queue.length){
+      bigWord.title = "آخر كلمة";
+    }
+    nextBtn.disabled = false;
+  }
+
+  function resetCaller(){
+    state.queue = shuffle(state.words);
+    state.drawn = [];
+    progressEl.textContent = "٠ / " + arabicNum(state.queue.length);
+    bigWord.className = "bigword empty";
+    bigWord.textContent = "اضغط «الكلمة التالية» للبدء";
+    renderHistory();
+    nextBtn.disabled = false;
+    resetBtn.disabled = false;
+  }
+
+  function generate(){
+    hideMsg();
+    var raw = parseWords(wordsInput.value);
+    if (!raw.length){
+      showMsg("err", "لم تُدخل أي كلمة. اكتب كلمة في كل سطر ثم أعد المحاولة.");
+      return;
+    }
+    var d = dedupe(raw);
+    var unique = d.unique;
+
+    if (unique.length < MIN_WORDS){
+      var need = MIN_WORDS - unique.length;
+      var extra = d.duplicates ? " (وتم تجاهل " + arabicNum(d.duplicates) + " كلمة مكرّرة)" : "";
+      showMsg("err",
+        "تحذير: كلماتك قليلة — لديك " + arabicNum(unique.length) + " كلمة مختلفة" + extra +
+        ". تحتاج " + arabicNum(MIN_WORDS) + " كلمة على الأقل — أي " + arabicNum(need) + " كلمة إضافية. " +
+        "السبب: البطاقة فيها ٢٥ خانة (٢٤ كلمة + خانة وسط مجانية). أضف كلمات من الدرس أو من المراجعة السابقة.");
+      return;
+    }
+    if (unique.length > MAX_WORDS){
+      showMsg("info", "عدد الكلمات كبير (" + arabicNum(unique.length) + ")؛ سأستخدم أول " + arabicNum(MAX_WORDS) + " كلمة فقط.");
+      unique = unique.slice(0, MAX_WORDS);
+    } else if (d.duplicates){
+      showMsg("info", "تم تجاهل " + arabicNum(d.duplicates) + " كلمة مكرّرة. الكلمات المستخدمة: " + arabicNum(unique.length) + ".");
+    }
+
+    state.words = unique;
+    state.cards = generateCards(unique);
+    renderCards(state.cards);
+    buildCaller(unique);
+    printBtn.disabled = false;
+
+    if (!msgEl.classList.contains("show")){
+      showMsg("ok", "تم توليد " + arabicNum(CARD_COUNT) + " بطاقات مختلفة من " + arabicNum(unique.length) + " كلمة. اضغط «طباعة البطاقات».");
+    }
+  }
+
+  var cardsPanel = $("cardsPanel");
+  var callerPanel = $("callerPanel");
+
+  function setTab(which){
+    var cards = which === "cards";
+    $("tabCards").setAttribute("aria-selected", cards ? "true" : "false");
+    $("tabCaller").setAttribute("aria-selected", cards ? "false" : "true");
+    cardsPanel.hidden = !cards;
+    callerPanel.hidden = cards;
+  }
+
+  $("tabCards").addEventListener("click", function(){ setTab("cards"); });
+  $("tabCaller").addEventListener("click", function(){ setTab("caller"); });
+  genBtn.addEventListener("click", generate);
+  clearBtn.addEventListener("click", function(){
+    wordsInput.value = "";
+    hideMsg();
+    cardsEl.innerHTML = "";
+    noCardsEl.style.display = "block";
+    printBtn.disabled = true;
+    state.words = []; state.cards = []; state.queue = []; state.drawn = [];
+    bigWord.className = "bigword empty";
+    bigWord.textContent = "اضغط «الكلمة التالية» للبدء";
+    progressEl.textContent = "٠ / ٠";
+    renderHistory();
+    nextBtn.disabled = true;
+    resetBtn.disabled = true;
+    wordsInput.focus();
+  });
+  printBtn.addEventListener("click", function(){
+    setTab("cards");
+    window.print();
+  });
+  nextBtn.addEventListener("click", nextWord);
+  resetBtn.addEventListener("click", resetCaller);
+
+  document.addEventListener("keydown", function(e){
+    var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
+    if (tag === "textarea" || tag === "input" || tag === "button") return;
+    if (e.code === "Enter" || e.code === "Space"){
+      if (!callerPanel.hidden && !nextBtn.disabled){ e.preventDefault(); nextWord(); }
+    }
+  });
+
+  // starter sample so the teacher sees the format (24+ words, easy to replace)
+  wordsInput.value = "apple\nbanana\norange\ngrape\nwater\nmilk\nbread\nrice\nteacher\nstudent\nschool\nbook\npen\npencil\nchair\ntable\nwindow\ndoor\nhappy\nsad\nrun\nwalk\nread\nwrite";
+
+  noCardsEl.style.display = "block";
+})();
+</script>
+</body>
+</html>

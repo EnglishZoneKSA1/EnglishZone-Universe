@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>اختبار القواعد — لعبة صفية أوفلاين</title>
+<style>
+  :root{
+    --bg:#f4f6fb; --card:#ffffff; --ink:#14213d; --muted:#5b6b8c;
+    --brand:#1e5eff; --brand-dark:#0f3fbf; --line:#dfe5f2;
+    --ok:#0b7b45; --ok-bg:#e4f7ec; --bad:#b42318; --bad-bg:#fde8e6;
+    --gold:#b8860b; --radius:16px; --shadow:0 2px 10px rgba(20,33,61,.08);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:0 0 8px; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans Arabic","Tahoma",sans-serif;
+    font-size:16px; line-height:1.55; -webkit-text-size-adjust:100%;
+  }
+  .top{background:var(--card); border-bottom:1px solid var(--line); padding:14px 14px 12px; text-align:center}
+  h1{margin:0; font-size:1.3rem; letter-spacing:0}
+  .sub{margin:4px 0 0; color:var(--muted); font-size:.86rem}
+  main{max-width:900px; margin:0 auto; padding:12px}
+  .panel{background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); padding:12px; margin-bottom:12px}
+  .levels{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+  .level{
+    min-height:48px; border:2px solid var(--line); background:#fff; color:var(--ink);
+    border-radius:12px; font:inherit; font-weight:700; font-size:.92rem; cursor:pointer;
+    transition:background .18s,border-color .18s,transform .12s;
+  }
+  .level small{display:block; font-weight:400; font-size:.72rem; color:var(--muted)}
+  .level:active{transform:scale(.98)}
+  .level.on{background:var(--brand); border-color:var(--brand); color:#fff}
+  .level.on small{color:#dce6ff}
+  .hud{display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:12px}
+  .stat{background:#f7f9ff; border:1px solid var(--line); border-radius:12px; padding:6px 4px; text-align:center}
+  .stat-label{display:block; font-size:.7rem; color:var(--muted)}
+  .stat strong{font-size:1.02rem; font-variant-numeric:tabular-nums}
+  .progress{height:10px; background:#e8edf9; border-radius:99px; margin-top:12px; overflow:hidden}
+  #bar{height:100%; width:0; background:linear-gradient(90deg,#1e5eff,#12b886); border-radius:99px; transition:width .3s}
+  .msg{min-height:24px; margin:8px 2px 0; text-align:center; font-weight:600; font-size:.9rem; color:var(--muted)}
+  .qhead{display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px}
+  .qhead span{font-size:.78rem; color:var(--muted); font-weight:700}
+  .question{
+    margin:0 0 10px; padding:10px; border-radius:12px; background:#f7f9ff; border:1px solid var(--line);
+    direction:ltr; text-align:left; font-size:1.05rem; font-weight:600; line-height:1.45; color:var(--ink);
+  }
+  .options{display:flex; flex-direction:column; gap:10px}
+  .option{
+    display:flex; align-items:center; gap:10px; width:100%; min-height:56px; padding:8px 10px;
+    border:2px solid var(--line); background:#fff; color:var(--ink); border-radius:12px;
+    font:inherit; font-size:1rem; font-weight:600; cursor:pointer; text-align:right;
+    transition:background .15s,border-color .15s,transform .1s;
+  }
+  .option:active{transform:scale(.99)}
+  .option .num{
+    flex:0 0 26px; height:26px; display:grid; place-items:center; border-radius:8px;
+    background:#eef2ff; color:var(--brand-dark); font-size:.85rem; font-weight:700;
+  }
+  .option .txt{direction:ltr; text-align:left; flex:1; word-break:break-word}
+  .option.ok{background:var(--ok-bg); border-color:var(--ok); color:var(--ok)}
+  .option.ok .num{background:#c7efda; color:var(--ok)}
+  .option.no{background:var(--bad-bg); border-color:var(--bad); color:var(--bad); animation:shake .3s}
+  .option.no .num{background:#f9d5d1; color:var(--bad)}
+  .option:disabled{cursor:default; opacity:.95}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+  .feedback{
+    min-height:24px; margin:12px 0 0; padding:0 2px; font-weight:600; font-size:.92rem;
+    line-height:1.6; color:var(--ink);
+  }
+  .feedback.ok{color:var(--ok)}
+  .feedback.no{color:var(--bad)}
+  .btn{
+    width:100%; min-height:50px; border-radius:12px; border:2px solid var(--line);
+    background:#fff; color:var(--ink); font:inherit; font-weight:700; font-size:.98rem; cursor:pointer;
+    transition:background .18s,border-color .18s;
+  }
+  .btn:active{transform:scale(.99)}
+  .btn.primary{background:var(--brand); border-color:var(--brand); color:#fff}
+  .btn.primary:active{background:var(--brand-dark)}
+  .btn:disabled{opacity:.5; cursor:default}
+  #next{margin-top:12px}
+  .result{text-align:center}
+  .result h2{margin:0; font-size:1.1rem}
+  .percent{margin:8px 0 0; font-size:2.6rem; font-weight:800; color:var(--brand-dark); line-height:1.1; font-variant-numeric:tabular-nums}
+  .rstars{margin:4px 0 0; font-size:1.5rem; color:var(--gold); letter-spacing:2px}
+  .rline{margin:4px 0 0; color:var(--muted); font-size:.92rem}
+  .rh{margin:18px 0 8px; font-size:.95rem; color:var(--muted)}
+  .review{list-style:none; margin:0 0 12px; padding:0; display:flex; flex-direction:column; gap:10px; text-align:right}
+  .review li{background:#f7f9ff; border:1px solid var(--line); border-right:4px solid var(--bad); border-radius:12px; padding:8px 10px}
+  .review .rq{display:block; direction:ltr; text-align:left; font-weight:600; font-size:.95rem; margin-bottom:4px; color:var(--ink)}
+  .review .ra{display:block; font-size:.86rem; color:var(--ok); font-weight:700}
+  .review .rw{display:block; font-size:.84rem; color:var(--bad)}
+  .review .rx{display:block; font-size:.84rem; color:var(--muted)}
+  #restart{margin-top:4px}
+  footer{text-align:center; color:var(--muted); font-size:.78rem; padding:14px 10px 6px}
+  @media (min-width:560px){
+    h1{font-size:1.5rem}
+    .question{font-size:1.15rem}
+    .option{font-size:1.05rem}
+    .stat strong{font-size:1.15rem}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>اختبار القواعد</h1>
+  <p class="sub">اختر المستوى — 20 سؤالاً لكل مستوى — تغذية راجعة فورية وشرح عربي قصير</p>
+</header>
+
+<main class="app">
+  <section class="panel">
+    <div class="levels" role="group" aria-label="اختيار مستوى القواعد">
+      <button type="button" class="level on" data-level="a1">A1<small>مبتدئ</small></button>
+      <button type="button" class="level" data-level="a2">A2<small>ما قبل المتوسط</small></button>
+      <button type="button" class="level" data-level="b1">B1<small>متوسط</small></button>
+    </div>
+    <div class="hud">
+      <div class="stat"><span class="stat-label">النقاط</span><strong id="score">0</strong></div>
+      <div class="stat"><span class="stat-label">السؤال</span><strong id="counter">1 / 20</strong></div>
+      <div class="stat"><span class="stat-label">التقييم</span><strong id="stars" aria-label="التقييم">☆☆☆</strong></div>
+    </div>
+    <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+    <p id="status" class="msg" role="status" aria-live="polite">سؤال 1 من 20</p>
+  </section>
+
+  <section class="panel" id="quizPanel" aria-label="السؤال الحالي">
+    <div class="qhead"><span id="qnum">سؤال 1 من 20</span><span id="levelTag">A1 — مبتدئ</span></div>
+    <p class="question" id="question" dir="ltr" lang="en">Loading</p>
+    <div class="options" id="options" role="group" aria-label="خيارات الإجابة" lang="en" dir="ltr"></div>
+    <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    <button type="button" class="btn primary" id="next" disabled>السؤال التالي</button>
+  </section>
+
+  <section class="panel result" id="result" aria-label="النتيجة النهائية" hidden>
+    <h2>النتيجة النهائية</h2>
+    <p class="percent" id="percent">0%</p>
+    <p class="rstars" id="rstars" aria-label="التقييم">☆☆☆</p>
+    <p class="rline" id="rline">أجبت بشكل صحيح على 0 من 20.</p>
+    <h3 class="rh">مراجعة الأخطاء</h3>
+    <ol class="review" id="review"></ol>
+    <p id="allGood" class="msg" hidden>لا توجد أخطاء — نتيجة كاملة، أحسنت!</p>
+    <button type="button" class="btn primary" id="restart">إعادة الاختبار</button>
+  </section>
+
+  <p class="msg" id="hint">يمكنك استخدام مفاتيح 1–4 لاختيار الإجابة، ومفتاح Enter للسؤال التالي.</p>
+</main>
+
+<footer>لعبة اختبار القواعد — الإصدار 1.0</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var DATA = {
+    a1: [
+      { q: "She ___ a teacher.", o: ["is", "are", "am", "be"], a: 0, e: "مع she نستخدم is: She is a teacher." },
+      { q: "I ___ from Saudi Arabia.", o: ["am", "is", "are", "be"], a: 0, e: "مع I نستخدم am: I am from Saudi Arabia." },
+      { q: "They ___ football every Friday.", o: ["play", "plays", "playing", "played"], a: 0, e: "مع they نستخدم الفعل في صيغة المصدر دون إضافة s." },
+      { q: "This is my brother. ___ name is Omar.", o: ["His", "Her", "Its", "Their"], a: 0, e: "كلمة brother مذكر، لذلك نستخدم His." },
+      { q: "There ___ two books on the desk.", o: ["are", "is", "be", "am"], a: 0, e: "مع الجمع two books نستخدم are." },
+      { q: "I have ___ apple in my bag.", o: ["an", "a", "the", "of"], a: 0, e: "قبل الكلمات التي تبدأ بحرف متحرك (a, e, i, o, u) نستخدم an." },
+      { q: "We ___ to school by bus.", o: ["go", "goes", "going", "gone"], a: 0, e: "مع we نستخدم الفعل في صيغة المصدر." },
+      { q: "___ you like coffee?", o: ["Do", "Does", "Are", "Is"], a: 0, e: "مع you في السؤال نستخدم Do." },
+      { q: "He ___ not like fish.", o: ["does", "do", "is", "are"], a: 0, e: "مع he في النفي نستخدم does not." },
+      { q: "The cat is ___ the table.", o: ["under", "to", "with", "of"], a: 0, e: "under تعني «تحت»، وهي المكان المناسب في هذه الجملة." },
+      { q: "How old ___ you?", o: ["are", "is", "am", "be"], a: 0, e: "مع you نستخدم are: How old are you?" },
+      { q: "My sister ___ TV now.", o: ["is watching", "watch", "watches", "watching"], a: 0, e: "كلمة now تدل على المضارع المستمر: is + watching." },
+      { q: "I ___ a new phone last week.", o: ["bought", "buy", "buys", "buying"], a: 0, e: "last week تدل على الماضي، لذا نستخدم bought." },
+      { q: "Look! It ___ outside.", o: ["is raining", "rains", "rain", "raining"], a: 0, e: "كلمة Look! تدل على المضارع المستمر: is raining." },
+      { q: "Can you ___ English?", o: ["speak", "speaks", "speaking", "spoke"], a: 0, e: "بعد can يأتي الفعل في صيغة المصدر دون إضافة." },
+      { q: "There isn't ___ milk in the fridge.", o: ["any", "some", "many", "a"], a: 0, e: "في النفي نستخدم any مع الأسماء غير المعدودة." },
+      { q: "We go to school ___ bus.", o: ["by", "in", "on", "with"], a: 0, e: "عبارة by bus صحيحة للتعبير عن وسيلة المواصلات." },
+      { q: "This book is ___ than that one.", o: ["cheaper", "cheap", "cheapest", "more cheap"], a: 0, e: "مع than نستخدم صيغة المقارنة: cheaper." },
+      { q: "We ___ dinner at 8 o'clock every day.", o: ["have", "has", "having", "had"], a: 0, e: "مع we نستخدم have، و every day تدل على المضارع البسيط." },
+      { q: "Where ___ your parents live?", o: ["do", "does", "are", "is"], a: 0, e: "your parents فاعل جمع، لذلك نستخدم do." }
+    ],
+    a2: [
+      { q: "I have lived here ___ 2015.", o: ["since", "for", "from", "during"], a: 0, e: "نستخدم since مع نقطة زمنية محددة مثل سنة 2015." },
+      { q: "If it rains tomorrow, we ___ at home.", o: ["will stay", "stayed", "would stay", "stay"], a: 0, e: "الشرط الأول: if + مضارع بسيط، ثم will + مصدر." },
+      { q: "I haven't finished my homework ___.", o: ["yet", "already", "still", "ever"], a: 0, e: "في النفي نضع yet في نهاية الجملة." },
+      { q: "He is the ___ student in the class.", o: ["tallest", "taller", "tall", "most tall"], a: 0, e: "مع in the class نستخدم صيغة التفضيل: the tallest." },
+      { q: "You ___ see a doctor if you feel sick.", o: ["should", "should to", "ought", "must to"], a: 0, e: "بعد should يأتي الفعل مجرداً دون to." },
+      { q: "The film was boring, ___?", o: ["wasn't it", "was it", "didn't it", "isn't it"], a: 0, e: "السؤال الذيل يأخذ الفعل المساعد المعاكس: wasn't it." },
+      { q: "I'm looking forward to ___ you.", o: ["seeing", "see", "saw", "seen"], a: 0, e: "بعد to في تعبير look forward to يأتي الفعل + ing." },
+      { q: "She asked me where I ___.", o: ["lived", "live", "do live", "living"], a: 0, e: "في الكلام المنقول نرجع الزمن خطوة للخلف: live → lived." },
+      { q: "This is the man ___ helped me.", o: ["who", "which", "whom", "whose"], a: 0, e: "who تُستخدم للعاقل: the man who helped me." },
+      { q: "By the time we arrived, the film ___.", o: ["had started", "has started", "starts", "was starting"], a: 0, e: "حدث سابق لحدث ماضٍ آخر، لذا نستخدم الماضي التام had started." },
+      { q: "I'd rather ___ at home tonight.", o: ["stay", "to stay", "staying", "stayed"], a: 0, e: "بعد would rather يأتي الفعل مجرداً دون to." },
+      { q: "The report ___ by the manager yesterday.", o: ["was written", "wrote", "is written", "has written"], a: 0, e: "المبني للمجهول في الماضي: was + التصريف الثالث written." },
+      { q: "We need to ___ a decision soon.", o: ["make", "do", "take", "have"], a: 0, e: "التعبير الصحيح هو make a decision." },
+      { q: "I don't like spicy food, and my brother doesn't ___.", o: ["either", "too", "also", "neither"], a: 0, e: "في النفي نستخدم either في نهاية الجملة." },
+      { q: "Do you know how ___ this machine?", o: ["to use", "use", "using", "used"], a: 0, e: "بعد how يأتي to + مصدر: how to use." },
+      { q: "It's the first time I ___ that movie.", o: ["have seen", "saw", "see", "had seen"], a: 0, e: "بعد It's the first time نستخدم المضارع التام: have seen." },
+      { q: "Unless you hurry, you ___ the bus.", o: ["will miss", "miss", "missed", "would miss"], a: 0, e: "unless تعني if not، والنتيجة تكون بـ will." },
+      { q: "She is used to ___ up early.", o: ["getting", "get", "got", "gets"], a: 0, e: "التعبير be used to يأتي بعده الفعل + ing." },
+      { q: "There are ___ people here than yesterday.", o: ["fewer", "less", "fewest", "little"], a: 0, e: "مع الأسماء القابلة للعدّ نستخدم fewer." },
+      { q: "I would have called you if I ___ your number.", o: ["had had", "have", "had", "would have"], a: 0, e: "الشرط الثالث: if + الماضي التام (had had)." }
+    ],
+    b1: [
+      { q: "Had I known earlier, I ___ differently.", o: ["would have acted", "would act", "acted", "have acted"], a: 0, e: "شرط افتراضي مقلوب في الماضي: had + I + p.p. … would have + p.p." },
+      { q: "The project, ___ was delayed, will start next month.", o: ["which", "who", "that", "where"], a: 0, e: "في الجملة غير المحددة نستخدم which للأشياء." },
+      { q: "She denied ___ the document.", o: ["having signed", "to sign", "sign", "signed"], a: 0, e: "بعد deny يأتي الفعل + ing أو having + التصريف الثالث." },
+      { q: "Despite ___ hard, he didn't pass the exam.", o: ["working", "he worked", "work", "to work"], a: 0, e: "بعد despite يأتي اسم أو فعل + ing، وليس جملة كاملة." },
+      { q: "Only after the meeting ___ the news.", o: ["did we hear", "we heard", "we did hear", "heard we"], a: 0, e: "بعد Only after يحدث قلب: did + الفاعل + المصدر." },
+      { q: "The new policy is expected to ___ a positive effect.", o: ["have", "make", "do", "give"], a: 0, e: "التعبير الصحيح هو have an effect." },
+      { q: "He is credited ___ inventing the device.", o: ["with", "for", "of", "to"], a: 0, e: "التعبير الصحيح هو be credited with something." },
+      { q: "I wish I ___ more time to prepare.", o: ["had", "have", "will have", "would have"], a: 0, e: "بعد I wish نستخدم الماضي البسيط للتعبير عن أمنية في الحاضر." },
+      { q: "No sooner ___ than the phone rang.", o: ["had I sat down", "I had sat down", "did I sit", "I sat"], a: 0, e: "بعد No sooner يحدث قلب: had + الفاعل + التصريف الثالث." },
+      { q: "The results were ___ disappointing than we had feared.", o: ["less", "lesser", "least", "little"], a: 0, e: "صيغة المقارنة تكون less + صفة، مع than." },
+      { q: "It's high time we ___ this issue seriously.", o: ["took", "take", "will take", "have taken"], a: 0, e: "بعد It's high time نستخدم الماضي البسيط: took." },
+      { q: "She is the kind of person ___ you can rely.", o: ["on whom", "whom", "who", "that"], a: 0, e: "الفعل rely يحتاج on، فيأتي حرف الجر قبل whom: on whom." },
+      { q: "It is ___ that the plan will succeed.", o: ["doubtful", "doubt", "doubted", "doubting"], a: 0, e: "بعد is نحتاج صفة تصف الوضع: doubtful." },
+      { q: "___ the heavy traffic, we arrived on time.", o: ["Despite", "Although", "However", "Whereas"], a: 0, e: "Despite يأتي بعده اسم أو عبارة اسمية، وليس جملة." },
+      { q: "The company aims ___ reduce waste by 30 percent.", o: ["to", "for", "at", "on"], a: 0, e: "التعبير الصحيح هو aim to + مصدر." },
+      { q: "The manager, ___ team performed best, received an award.", o: ["whose", "who", "which", "whom"], a: 0, e: "للتعبير عن الملكية نستخدم whose: whose team." },
+      { q: "We had our car ___ yesterday.", o: ["repaired", "repair", "to repair", "repairing"], a: 0, e: "تركيب have something done: have + الشيء + التصريف الثالث." },
+      { q: "He would rather ___ the truth than hide it.", o: ["tell", "to tell", "telling", "told"], a: 0, e: "بعد would rather يأتي الفعل مجرداً دون to." },
+      { q: "Scarcely ___ the door when the alarm went off.", o: ["had he opened", "he had opened", "he opened", "did he open"], a: 0, e: "بعد Scarcely يحدث قلب: had + الفاعل + التصريف الثالث." },
+      { q: "The current data ___ that sales are improving.", o: ["suggest", "suggests", "suggesting", "to suggest"], a: 0, e: "كلمة data جمع، لذا يأتي الفعل suggest دون s." }
+    ]
+  };
+
+  var LEVEL_NAMES = { a1: "A1 — مبتدئ", a2: "A2 — ما قبل المتوسط", b1: "B1 — متوسط" };
+
+  var els = {
+    score: document.getElementById("score"),
+    counter: document.getElementById("counter"),
+    stars: document.getElementById("stars"),
+    bar: document.getElementById("bar"),
+    status: document.getElementById("status"),
+    qnum: document.getElementById("qnum"),
+    levelTag: document.getElementById("levelTag"),
+    question: document.getElementById("question"),
+    options: document.getElementById("options"),
+    feedback: document.getElementById("feedback"),
+    next: document.getElementById("next"),
+    result: document.getElementById("result"),
+    percent: document.getElementById("percent"),
+    rstars: document.getElementById("rstars"),
+    rline: document.getElementById("rline"),
+    review: document.getElementById("review"),
+    allGood: document.getElementById("allGood"),
+    restart: document.getElementById("restart"),
+    hint: document.getElementById("hint")
+  };
+
+  var state = { level: "a1", order: [], idx: 0, score: 0, answered: false, wrong: [] };
+
+  function shuffle(list) {
+    var a = list.slice(), i, j, t;
+    for (i = a.length - 1; i > 0; i--) {
+      j = Math.floor(Math.random() * (i + 1));
+      t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function starRow(n) {
+    return (n >= 1 ? "★" : "☆") + (n >= 2 ? "★" : "☆") + (n >= 3 ? "★" : "☆");
+  }
+
+  function correctText(item) {
+    return item.o[item.a];
+  }
+
+  function total() {
+    return state.order.length || 20;
+  }
+
+  function paintHud() {
+    var done = state.idx + (state.answered ? 1 : 0);
+    els.score.textContent = state.score;
+    els.counter.textContent = (state.idx + 1) + " / " + total();
+    els.bar.style.width = (done / total() * 100) + "%";
+    els.status.textContent = "سؤال " + (state.idx + 1) + " من " + total() + " — النقاط: " + state.score;
+    els.qnum.textContent = "سؤال " + (state.idx + 1) + " من " + total();
+  }
+
+  function renderQuestion() {
+    var item = DATA[state.level][state.order[state.idx]];
+    state.answered = false;
+    els.question.textContent = item.q;
+    els.feedback.textContent = "";
+    els.feedback.className = "feedback";
+    els.next.disabled = true;
+    els.next.textContent = state.idx === total() - 1 ? "عرض النتيجة" : "السؤال التالي";
+    els.options.innerHTML = "";
+    var opts = shuffle(item.o.map(function (text, i) {
+      return { text: text, correct: i === item.a };
+    }));
+    opts.forEach(function (opt, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "option";
+      b.dataset.correct = opt.correct ? "1" : "0";
+      var num = document.createElement("span");
+      num.className = "num";
+      num.textContent = String(i + 1);
+      var txt = document.createElement("span");
+      txt.className = "txt";
+      txt.setAttribute("dir", "ltr");
+      txt.setAttribute("lang", "en");
+      txt.textContent = opt.text;
+      b.appendChild(num);
+      b.appendChild(txt);
+      b.addEventListener("click", function () { answer(b, opt, item); });
+      els.options.appendChild(b);
+    });
+    paintHud();
+  }
+
+  function answer(btn, opt, item) {
+    if (state.answered) { return; }
+    state.answered = true;
+    Array.prototype.forEach.call(els.options.querySelectorAll(".option"), function (b) {
+      b.disabled = true;
+      if (b.dataset.correct === "1") { b.classList.add("ok"); }
+    });
+    if (opt.correct) {
+      state.score += 1;
+      els.feedback.className = "feedback ok";
+      els.feedback.textContent = "إجابة صحيحة — " + item.e;
+    } else {
+      btn.classList.add("no");
+      state.wrong.push({ q: item.q, correct: correctText(item), chose: opt.text, e: item.e });
+      els.feedback.className = "feedback no";
+      els.feedback.textContent = "إجابة غير صحيحة — الصواب: " + correctText(item) + ". " + item.e;
+    }
+    els.next.disabled = false;
+    paintHud();
+  }
+
+  function showResult() {
+    var pct = Math.round(state.score / total() * 100);
+    var stars = pct >= 90 ? 3 : (pct >= 70 ? 2 : (pct >= 50 ? 1 : 0));
+    els.result.hidden = false;
+    els.percent.textContent = pct + "%";
+    els.rstars.textContent = starRow(stars);
+    els.stars.textContent = starRow(stars);
+    els.rline.textContent = "أجبت بشكل صحيح على " + state.score + " من " + total() + " — " + LEVEL_NAMES[state.level] + ".";
+    els.review.innerHTML = "";
+    state.wrong.forEach(function (w) {
+      var li = document.createElement("li");
+      var q = document.createElement("span");
+      q.className = "rq";
+      q.setAttribute("dir", "ltr");
+      q.setAttribute("lang", "en");
+      q.textContent = w.q;
+      var ra = document.createElement("span");
+      ra.className = "ra";
+      ra.textContent = "الصواب: " + w.correct;
+      var rw = document.createElement("span");
+      rw.className = "rw";
+      rw.textContent = "اخترت: " + w.chose;
+      var rx = document.createElement("span");
+      rx.className = "rx";
+      rx.textContent = w.e;
+      li.appendChild(q);
+      li.appendChild(ra);
+      li.appendChild(rw);
+      li.appendChild(rx);
+      els.review.appendChild(li);
+    });
+    els.allGood.hidden = state.wrong.length > 0;
+    els.result.scrollIntoView({ block: "start" });
+  }
+
+  function start(level) {
+    state = {
+      level: level,
+      order: shuffle(DATA[level].map(function (_, i) { return i; })),
+      idx: 0,
+      score: 0,
+      answered: false,
+      wrong: []
+    };
+    els.result.hidden = true;
+    els.stars.textContent = "☆☆☆";
+    els.levelTag.textContent = LEVEL_NAMES[level];
+    renderQuestion();
+  }
+
+  document.querySelectorAll(".level").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll(".level").forEach(function (b) { b.classList.remove("on"); });
+      btn.classList.add("on");
+      start(btn.dataset.level);
+    });
+  });
+
+  els.next.addEventListener("click", function () {
+    if (!state.answered) { return; }
+    if (state.idx >= total() - 1) { showResult(); return; }
+    state.idx += 1;
+    renderQuestion();
+  });
+
+  els.restart.addEventListener("click", function () { start(state.level); });
+
+  document.addEventListener("keydown", function (e) {
+    if (!els.result.hidden) { return; }
+    var n = parseInt(e.key, 10);
+    if (n >= 1 && n <= 4) {
+      var b = els.options.querySelectorAll(".option")[n - 1];
+      if (b && !b.disabled) { b.click(); }
+      return;
+    }
+    if (e.key === "Enter" && !els.next.disabled) {
+      e.preventDefault();
+      els.next.click();
+    }
+  });
+
+  start("a1");
+})();
+</script>
+</body>
+</html>

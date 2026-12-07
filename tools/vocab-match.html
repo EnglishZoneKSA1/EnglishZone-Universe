@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>مطابقة المفردات — لعبة صفية أوفلاين</title>
+<style>
+  :root{
+    --bg:#f4f6fb; --card:#ffffff; --ink:#14213d; --muted:#5b6b8c;
+    --brand:#1e5eff; --brand-dark:#0f3fbf; --line:#dfe5f2;
+    --ok:#0b7b45; --ok-bg:#e4f7ec; --bad:#b42318; --bad-bg:#fde8e6;
+    --gold:#b8860b; --radius:16px; --shadow:0 2px 10px rgba(20,33,61,.08);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:0 0 8px; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans Arabic","Tahoma",sans-serif;
+    font-size:16px; line-height:1.55; -webkit-text-size-adjust:100%;
+  }
+  .top{background:var(--card); border-bottom:1px solid var(--line); padding:14px 14px 12px; text-align:center}
+  h1{margin:0; font-size:1.3rem; letter-spacing:0}
+  .sub{margin:4px 0 0; color:var(--muted); font-size:.86rem}
+  main{max-width:900px; margin:0 auto; padding:12px}
+  .panel{background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); padding:12px; margin-bottom:12px}
+  .levels{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+  .level{
+    min-height:48px; border:2px solid var(--line); background:#fff; color:var(--ink);
+    border-radius:12px; font:inherit; font-weight:700; font-size:.92rem; cursor:pointer;
+    transition:background .18s,border-color .18s,transform .12s;
+  }
+  .level small{display:block; font-weight:400; font-size:.72rem; color:var(--muted)}
+  .level:active{transform:scale(.98)}
+  .level.on{background:var(--brand); border-color:var(--brand); color:#fff}
+  .level.on small{color:#dce6ff}
+  .hud{display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin-top:12px}
+  .stat{background:#f7f9ff; border:1px solid var(--line); border-radius:12px; padding:6px 4px; text-align:center}
+  .stat-label{display:block; font-size:.7rem; color:var(--muted)}
+  .stat strong{font-size:1.02rem; font-variant-numeric:tabular-nums}
+  .progress{height:10px; background:#e8edf9; border-radius:99px; margin-top:12px; overflow:hidden}
+  #bar{height:100%; width:0; background:linear-gradient(90deg,#1e5eff,#12b886); border-radius:99px; transition:width .3s}
+  .msg{min-height:24px; margin:8px 2px 0; text-align:center; font-weight:600; font-size:.9rem; color:var(--muted)}
+  .board{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+  .col{background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); padding:10px}
+  .col h2{margin:0 0 8px; font-size:.9rem; color:var(--muted); text-align:center; font-weight:700}
+  .col-head{display:flex; justify-content:space-between; align-items:center; margin:0 2px 6px}
+  .col-head span{font-size:.72rem; color:var(--muted)}
+  .cards{display:flex; flex-direction:column; gap:8px}
+  .card{
+    min-height:52px; width:100%; padding:8px 6px; border:2px solid var(--line);
+    background:#fff; color:var(--ink); border-radius:12px; font:inherit;
+    font-size:.98rem; font-weight:600; cursor:pointer; word-break:break-word;
+    transition:background .15s,border-color .15s,transform .1s,color .15s;
+  }
+  .card:active{transform:scale(.98)}
+  .card[dir="ltr"]{direction:ltr; text-align:center}
+  .card.sel{background:#e9efff; border-color:var(--brand); color:var(--brand-dark)}
+  .card.matched{background:var(--ok-bg); border-color:var(--ok); color:var(--ok); cursor:default}
+  .card.wrong{background:var(--bad-bg); border-color:var(--bad); color:var(--bad); animation:shake .3s}
+  .card:disabled{opacity:.92}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+  .actions{display:flex; gap:10px; margin-top:12px}
+  .btn{
+    flex:1; min-height:50px; border-radius:12px; border:2px solid var(--line);
+    background:#fff; color:var(--ink); font:inherit; font-weight:700; font-size:.98rem; cursor:pointer;
+    transition:background .18s,border-color .18s;
+  }
+  .btn:active{transform:scale(.99)}
+  .btn.primary{background:var(--brand); border-color:var(--brand); color:#fff}
+  .btn.primary:active{background:var(--brand-dark)}
+  footer{text-align:center; color:var(--muted); font-size:.78rem; padding:14px 10px 6px}
+  .print-sheet{display:none}
+  .print-sheet h3{font-size:1rem; margin:14px 0 6px}
+  .print-sheet table{width:100%; border-collapse:collapse; font-size:.86rem}
+  .print-sheet th,.print-sheet td{border:1px solid #999; padding:3px 6px; text-align:right}
+  .print-sheet td[dir="ltr"]{text-align:center; direction:ltr}
+  @media print{
+    @page{size:A4; margin:12mm}
+    body{background:#fff; color:#000; font-size:11pt}
+    .top,.app,footer{display:none !important}
+    .print-sheet{display:block !important; page-break-inside:auto}
+    .print-sheet h3{page-break-after:avoid}
+    .print-sheet table{page-break-inside:auto}
+    .print-sheet tr{page-break-inside:avoid}
+  }
+  @media (min-width:560px){
+    h1{font-size:1.5rem}
+    .col{padding:14px}
+    .card{font-size:1.05rem; min-height:56px}
+    .stat strong{font-size:1.15rem}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>مطابقة المفردات</h1>
+  <p class="sub">اضغط على الكلمة الإنجليزية ثم على معناها العربي — ثلاث حزم: A1 / A2 / B1</p>
+</header>
+
+<main class="app">
+  <section class="panel">
+    <div class="levels" role="group" aria-label="اختيار مستوى المفردات">
+      <button type="button" class="level on" data-pack="a1">A1<small>مبتدئ</small></button>
+      <button type="button" class="level" data-pack="a2">A2<small>ما قبل المتوسط</small></button>
+      <button type="button" class="level" data-pack="b1">B1<small>متوسط</small></button>
+    </div>
+    <div class="hud">
+      <div class="stat"><span class="stat-label">النقاط</span><strong id="score">0</strong></div>
+      <div class="stat"><span class="stat-label">الوقت</span><strong id="timer">00:00</strong></div>
+      <div class="stat"><span class="stat-label">الأخطاء</span><strong id="mistakes">0</strong></div>
+      <div class="stat"><span class="stat-label">التقييم</span><strong id="stars" aria-label="التقييم">☆☆☆</strong></div>
+    </div>
+    <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+    <p id="msg" class="msg" role="status" aria-live="polite">اختر كلمة من اليمين ومعناها من اليسار.</p>
+  </section>
+
+  <section class="board" aria-label="لوحة المطابقة">
+    <div class="col">
+      <div class="col-head"><h2>English</h2><span id="count-en">0 / 12</span></div>
+      <div class="cards" id="words"></div>
+    </div>
+    <div class="col">
+      <div class="col-head"><h2>المعاني العربية</h2><span id="count-ar">0 / 12</span></div>
+      <div class="cards" id="meanings"></div>
+    </div>
+  </section>
+
+  <div class="actions">
+    <button type="button" class="btn primary" id="reset">إعادة اللعب</button>
+  </div>
+
+  <section class="print-sheet" id="printSheet" aria-label="نسخة للطباعة">
+    <h2 style="font-size:1.1rem;margin:0 0 4px">مطابقة المفردات — قائمة الكلمات</h2>
+    <p style="font-size:.8rem;margin:0 0 6px">نسخة ورقية: قصّ البطاقات أو استخدم الجدول كمرجع. لعبة مطابقة المفردات — الإصدار 1.0</p>
+  </section>
+</main>
+
+<footer>لعبة مطابقة المفردات — الإصدار 1.0</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var PACKS = {
+    a1: [
+      ["apple", "تفاحة"],
+      ["water", "ماء"],
+      ["book", "كتاب"],
+      ["house", "منزل"],
+      ["friend", "صديق"],
+      ["school", "مدرسة"],
+      ["happy", "سعيد"],
+      ["bread", "خبز"],
+      ["family", "عائلة"],
+      ["morning", "صباح"],
+      ["teacher", "مُعلِّم"],
+      ["window", "نافذة"]
+    ],
+    a2: [
+      ["borrow", "يستعير"],
+      ["comfortable", "مريح"],
+      ["dangerous", "خطير"],
+      ["decide", "يقرر"],
+      ["expensive", "غالٍ"],
+      ["explain", "يشرح"],
+      ["improve", "يحسّن"],
+      ["journey", "رحلة"],
+      ["polite", "مؤدب"],
+      ["quiet", "هادئ"],
+      ["recently", "مؤخراً"],
+      ["suggest", "يقترح"]
+    ],
+    b1: [
+      ["achieve", "يُحقّق"],
+      ["affordable", "مُيسّر التكلفة"],
+      ["consequence", "نتيجة / عاقبة"],
+      ["efficient", "فعّال"],
+      ["experience", "خبرة"],
+      ["influence", "تأثير"],
+      ["opportunity", "فرصة"],
+      ["persuade", "يُقنع"],
+      ["reliable", "موثوق"],
+      ["significant", "مهم"],
+      ["struggle", "يُكافح"],
+      ["sustainable", "مستدام"]
+    ]
+  };
+
+  var els = {
+    words: document.getElementById("words"),
+    meanings: document.getElementById("meanings"),
+    score: document.getElementById("score"),
+    timer: document.getElementById("timer"),
+    mistakes: document.getElementById("mistakes"),
+    stars: document.getElementById("stars"),
+    bar: document.getElementById("bar"),
+    msg: document.getElementById("msg"),
+    countEn: document.getElementById("count-en"),
+    countAr: document.getElementById("count-ar"),
+    reset: document.getElementById("reset"),
+    printSheet: document.getElementById("printSheet")
+  };
+
+  var state = { pack: "a1", matched: 0, score: 0, mistakes: 0, seconds: 0, tick: null, selWord: null, selMeaning: null, lock: false, done: false };
+
+  function shuffle(list) {
+    var a = list.slice(), i, j, t;
+    for (i = a.length - 1; i > 0; i--) {
+      j = Math.floor(Math.random() * (i + 1));
+      t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+
+  function fmt(sec) { return pad(Math.floor(sec / 60)) + ":" + pad(sec % 60); }
+
+  function stopTimer() { if (state.tick) { clearInterval(state.tick); state.tick = null; } }
+
+  function updateStars() {
+    var m = state.mistakes, n = 0;
+    if (state.done) {
+      n = m <= 1 ? 3 : (m <= 3 ? 2 : (m <= 6 ? 1 : 0));
+    }
+    els.stars.textContent = (n >= 1 ? "★" : "☆") + (n >= 2 ? "★" : "☆") + (n >= 3 ? "★" : "☆");
+  }
+
+  function paintHud() {
+    els.score.textContent = state.score;
+    els.mistakes.textContent = state.mistakes;
+    els.timer.textContent = fmt(state.seconds);
+    els.bar.style.width = (state.matched / 12 * 100) + "%";
+    els.countEn.textContent = state.matched + " / 12";
+    els.countAr.textContent = state.matched + " / 12";
+    updateStars();
+  }
+
+  function makeCard(text, pairId, isEnglish) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "card";
+    b.textContent = text;
+    b.dataset.pair = pairId;
+    b.dataset.kind = isEnglish ? "en" : "ar";
+    if (isEnglish) { b.setAttribute("lang", "en"); b.setAttribute("dir", "ltr"); }
+    return b;
+  }
+
+  function clearSel() {
+    if (state.selWord) { state.selWord.classList.remove("sel"); state.selWord = null; }
+    if (state.selMeaning) { state.selMeaning.classList.remove("sel"); state.selMeaning = null; }
+  }
+
+  function select(card) {
+    if (state.done || state.lock || card.disabled) { return; }
+    var kind = card.dataset.kind;
+    if (kind === "en") {
+      if (state.selWord === card) { card.classList.remove("sel"); state.selWord = null; return; }
+      if (state.selWord) { state.selWord.classList.remove("sel"); }
+      state.selWord = card;
+    } else {
+      if (state.selMeaning === card) { card.classList.remove("sel"); state.selMeaning = null; return; }
+      if (state.selMeaning) { state.selMeaning.classList.remove("sel"); }
+      state.selMeaning = card;
+    }
+    card.classList.add("sel");
+    if (state.selWord && state.selMeaning) { check(); }
+  }
+
+  function check() {
+    var w = state.selWord, m = state.selMeaning;
+    state.lock = true;
+    if (w.dataset.pair === m.dataset.pair) {
+      w.classList.remove("sel"); m.classList.remove("sel");
+      w.classList.add("matched"); m.classList.add("matched");
+      w.disabled = true; m.disabled = true;
+      state.selWord = null; state.selMeaning = null;
+      state.matched += 1;
+      state.score += 10;
+      if (state.matched === 12) { finish(); }
+      else { els.msg.textContent = "أحسنت! زوج صحيح (" + state.matched + " من 12)."; }
+      state.lock = false;
+      paintHud();
+    } else {
+      w.classList.add("wrong"); m.classList.add("wrong");
+      state.mistakes += 1;
+      state.score = Math.max(0, state.score - 2);
+      els.msg.textContent = "ليست مطابقة — حاول مرة أخرى.";
+      paintHud();
+      window.setTimeout(function () {
+        w.classList.remove("wrong", "sel");
+        m.classList.remove("wrong", "sel");
+        state.selWord = null; state.selMeaning = null;
+        state.lock = false;
+      }, 550);
+    }
+  }
+
+  function finish() {
+    state.done = true;
+    stopTimer();
+    updateStars();
+    var stars = els.stars.textContent;
+    els.msg.textContent = "أكملت جميع الأزواج في " + fmt(state.seconds) + " — " + stars + " — النقاط: " + state.score;
+  }
+
+  function buildPrint() {
+    var names = { a1: "المستوى A1 — مبتدئ", a2: "المستوى A2 — ما قبل المتوسط", b1: "المستوى B1 — متوسط" };
+    var html = "";
+    ["a1", "a2", "b1"].forEach(function (key) {
+      html += '<h3>' + names[key] + '</h3><table><thead><tr><th style="width:45%">English</th><th>المعنى بالعربية</th></tr></thead><tbody>';
+      PACKS[key].forEach(function (pair) {
+        html += '<tr><td dir="ltr" lang="en">' + pair[0] + '</td><td>' + pair[1] + "</td></tr>";
+      });
+      html += "</tbody></table>";
+    });
+    els.printSheet.insertAdjacentHTML("beforeend", html);
+  }
+
+  function render() {
+    var pairs = PACKS[state.pack];
+    els.words.innerHTML = "";
+    els.meanings.innerHTML = "";
+    var enOrder = shuffle(pairs.map(function (p, i) { return { text: p[0], id: i }; }));
+    var arOrder = shuffle(pairs.map(function (p, i) { return { text: p[1], id: i }; }));
+    enOrder.forEach(function (item) {
+      els.words.appendChild(makeCard(item.text, item.id, true));
+    });
+    arOrder.forEach(function (item) {
+      els.meanings.appendChild(makeCard(item.text, item.id, false));
+    });
+  }
+
+  function start() {
+    stopTimer();
+    state = { pack: state.pack, matched: 0, score: 0, mistakes: 0, seconds: 0, tick: null, selWord: null, selMeaning: null, lock: false, done: false };
+    render();
+    paintHud();
+    els.msg.textContent = "اختر كلمة من اليمين ومعناها من اليسار.";
+    state.tick = window.setInterval(function () {
+      state.seconds += 1;
+      els.timer.textContent = fmt(state.seconds);
+    }, 1000);
+  }
+
+  document.querySelectorAll(".level").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll(".level").forEach(function (b) { b.classList.remove("on"); });
+      btn.classList.add("on");
+      state.pack = btn.dataset.pack;
+      start();
+    });
+  });
+
+  els.words.addEventListener("click", function (e) {
+    var card = e.target.closest(".card");
+    if (card) { select(card); }
+  });
+  els.meanings.addEventListener("click", function (e) {
+    var card = e.target.closest(".card");
+    if (card) { select(card); }
+  });
+  els.reset.addEventListener("click", start);
+
+  buildPrint();
+  start();
+})();
+</script>
+</body>
+</html>
