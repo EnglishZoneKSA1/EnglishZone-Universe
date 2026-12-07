@@ -10,7 +10,7 @@
      Enabled by the master portal (?t=1) or by the stored teacher flag. */
   /* Default: NO gate anywhere. The form opens only when the link is explicit:
      ...?ezform=1 (or a stored flag was set by the master portal). */
-  var EXPLICIT = /[?&]ezform=1/.test(location.search);
+  var EXPLICIT = /[?&]ezform=1/.test(location.search) || !!window.EZ_FORCE_GATE;
   var TEACHER = !EXPLICIT;
   if (TEACHER) {
     try {
