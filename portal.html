@@ -66,26 +66,26 @@ footer{text-align:center;color:#8b9a96;font-size:13px;padding:26px}
 
     <h2>🏫 الفصول والمذكرات</h2>
     <div class="grid">
-      <a class="tile" href="revise/student.html"><span class="ic">👨‍🎓</span><b>بوابة الطالب</b><small>كل صف يفتح مذكرته فقط (بدون إجابات)</small></a>
-      <a class="tile" href="revise/teacher.html"><span class="ic">👨‍🏫</span><b>بوابة المعلم</b><small>كل الصفوف + نسخة المعلم بالإجابات</small></a>
-      <a class="tile" href="grade/grade6.html"><span class="ic">📘</span><b>صفحات الصفوف</b><small>١٢ صفحة صف: وحدات · أوراق · خطط</small></a>
-      <a class="tile" href="plan.html"><span class="ic">🗓</span><b>الخطط</b><small>خطة ٥ أيام وحزم الفصل والبيت</small></a>
+      <a class="tile" href="revise/student.html?t=1"><span class="ic">👨‍🎓</span><b>بوابة الطالب</b><small>كل صف يفتح مذكرته فقط (بدون إجابات)</small></a>
+      <a class="tile" href="revise/teacher.html?t=1"><span class="ic">👨‍🏫</span><b>بوابة المعلم</b><small>كل الصفوف + نسخة المعلم بالإجابات</small></a>
+      <a class="tile" href="grades.html?t=1"><span class="ic">📘</span><b>صفحات الصفوف</b><small>١٢ صفحة صف: وحدات · أوراق · خطط</small></a>
+      <a class="tile" href="plan.html?t=1"><span class="ic">🗓</span><b>الخطط</b><small>خطة ٥ أيام وحزم الفصل والبيت</small></a>
     </div>
 
     <h2>🎮 الألعاب (٥٠٩ لعبة)</h2>
     <div class="grid">
-      <a class="tile" href="games.html"><span class="ic">🎲</span><b>مركز الألعاب</b><small>كل الألعاب التفاعلية حسب الصف والوحدة</small></a>
-      <a class="tile" href="books.html"><span class="ic">📚</span><b>الكتب</b><small>الكتب الأصلية وكتب المراجعة</small></a>
-      <a class="tile" href="search.html"><span class="ic">🔍</span><b>البحث</b><small>ابحث عن وحدة أو لعبة أو ورقة</small></a>
+      <a class="tile" href="games.html?t=1"><span class="ic">🎲</span><b>مركز الألعاب</b><small>كل الألعاب التفاعلية حسب الصف والوحدة</small></a>
+      <a class="tile" href="books.html?t=1"><span class="ic">📚</span><b>الكتب</b><small>الكتب الأصلية وكتب المراجعة</small></a>
+      <a class="tile" href="search.html?t=1"><span class="ic">🔍</span><b>البحث</b><small>ابحث عن وحدة أو لعبة أو ورقة</small></a>
     </div>
 
     <h2>🧰 أدوات السبورة الذكية</h2>
     <div class="grid">
-      <a class="tile" href="tools/bingo.html" target="_blank"><span class="ic">🎯</span><b>Bingo Maker</b><small>توليد بطاقات بينغو من أي قائمة كلمات</small></a>
-<a class="tile" href="tools/grammar-quiz.html" target="_blank"><span class="ic">✏️</span><b>Grammar Quiz</b><small>مسابقة قواعد تفاعلية بنقاط</small></a>
-<a class="tile" href="tools/speaking-cards.html" target="_blank"><span class="ic">🗣️</span><b>Speaking Cards</b><small>بطاقات تحدّث عشوائية للصف</small></a>
-<a class="tile" href="tools/vocab-match.html" target="_blank"><span class="ic">🔗</span><b>Vocabulary Match</b><small>مطابقة كلمة ↔ صورة/معنى</small></a>
-<a class="tile" href="tools/worksheet-maker.html" target="_blank"><span class="ic">📝</span><b>Worksheet Maker</b><small>توليد ورقة عمل جاهزة للطباعة</small></a>
+      <a class="tile" href="tools/bingo.html?t=1" target="_blank"><span class="ic">🎯</span><b>Bingo Maker</b><small>توليد بطاقات بينغو من أي قائمة كلمات</small></a>
+<a class="tile" href="tools/grammar-quiz.html?t=1" target="_blank"><span class="ic">✏️</span><b>Grammar Quiz</b><small>مسابقة قواعد تفاعلية بنقاط</small></a>
+<a class="tile" href="tools/speaking-cards.html?t=1" target="_blank"><span class="ic">🗣️</span><b>Speaking Cards</b><small>بطاقات تحدّث عشوائية للصف</small></a>
+<a class="tile" href="tools/vocab-match.html?t=1" target="_blank"><span class="ic">🔗</span><b>Vocabulary Match</b><small>مطابقة كلمة ↔ صورة/معنى</small></a>
+<a class="tile" href="tools/worksheet-maker.html?t=1" target="_blank"><span class="ic">📝</span><b>Worksheet Maker</b><small>توليد ورقة عمل جاهزة للطباعة</small></a>
     </div>
   </div>
 </div>
@@ -111,6 +111,7 @@ footer{text-align:center;color:#8b9a96;font-size:13px;padding:26px}
     if (n.length < 2) { e.textContent = "اكتب اسمك أولًا."; return; }
     if (c !== CODE) { e.textContent = "الرمز غير صحيح — ٦ أرقام."; return; }
     localStorage.setItem(KEY, n);
+    try { localStorage.setItem("ez_teacher","1"); localStorage.removeItem("ez_lead_v1"); } catch(e){}
     open(n);
   });
   document.getElementById("out").addEventListener("click", function(){

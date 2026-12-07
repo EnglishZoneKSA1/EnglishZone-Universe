@@ -6,6 +6,21 @@
  *   and lets the teacher export it as CSV (privacy: nothing is committed to the repo)
  */
 (function () {
+  /* TEACHER MODE — no gate, no grade lockdown.
+     Enabled by the master portal (?t=1) or by the stored teacher flag. */
+  var TEACHER = /[?&]t=1/.test(location.search) ||
+                (function () { try { return localStorage.getItem("ez_teacher") === "1"; } catch (e) { return false; } })();
+  if (TEACHER) {
+    try {
+      localStorage.removeItem("ez_lead_v1");
+      document.cookie = "ez_registered=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+    } catch (e) {}
+    var st = document.createElement("style");
+    st.textContent = "#ez-grade-block,#ez-lead-gate,#ez-lead-modal{display:none!important}";
+    document.head.appendChild(st);
+    return;
+  }
+
   var KEY = "ez_lead_v1";
   var PENDING = "ez_lead_queue_v1";
   var ENDPOINT = (window.EZ_LEAD_ENDPOINT || "").trim();
