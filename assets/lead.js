@@ -8,8 +8,10 @@
 (function () {
   /* TEACHER MODE — no gate, no grade lockdown.
      Enabled by the master portal (?t=1) or by the stored teacher flag. */
-  var TEACHER = /[?&]t=1/.test(location.search) ||
-                (function () { try { return localStorage.getItem("ez_teacher") === "1"; } catch (e) { return false; } })();
+  /* Default: NO gate anywhere. The form opens only when the link is explicit:
+     ...?ezform=1 (or a stored flag was set by the master portal). */
+  var EXPLICIT = /[?&]ezform=1/.test(location.search);
+  var TEACHER = !EXPLICIT;
   if (TEACHER) {
     try {
       localStorage.removeItem("ez_lead_v1");
