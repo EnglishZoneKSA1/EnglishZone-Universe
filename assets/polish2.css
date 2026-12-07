@@ -1,0 +1,138 @@
+/* English Zone — polish layer, part 2
+   Targets the registration gate (student link) and the tile icons. */
+
+/* ---------- gate card ---------- */
+#ez-lead-overlay {
+  backdrop-filter: blur(6px) saturate(1.05);
+  background: rgba(18, 40, 36, .42) !important;
+  animation: ez-fade .35s ease both;
+}
+
+@keyframes ez-fade { from { opacity: 0 } to { opacity: 1 } }
+
+.ez-lead-card {
+  border: 1.5px solid transparent !important;
+  border-radius: 24px !important;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(140deg, rgba(34, 211, 238, .55), rgba(124, 92, 255, .45), rgba(15, 139, 125, .55)) border-box !important;
+  box-shadow: 0 26px 60px rgba(10, 40, 36, .28), 0 2px 0 rgba(255, 255, 255, .8) inset !important;
+  animation: ez-rise .45s cubic-bezier(.2, .8, .2, 1) both;
+  overflow: hidden;
+}
+
+@keyframes ez-rise {
+  from { transform: translateY(18px) scale(.985); opacity: 0 }
+  to   { transform: none; opacity: 1 }
+}
+
+.ez-lead-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: linear-gradient(90deg, #0f8b7d, #22d3ee 35%, #7c5cff 70%, #0f8b7d);
+  background-size: 220% 100%;
+  animation: ez-holo 8s linear infinite;
+}
+
+.ez-brand, .ez-big { letter-spacing: -.2px }
+
+/* ---------- gate inputs ---------- */
+.ez-lead-card input[type="text"],
+.ez-lead-card input[type="tel"],
+.ez-lead-card input[type="email"],
+.ez-lead-card input[type="password"],
+.ez-lead-card select {
+  border-radius: 13px !important;
+  border: 1px solid rgba(18, 75, 69, .18) !important;
+  background: #fffdf8 !important;
+  padding: 12px 14px !important;
+  font-size: 15px !important;
+  transition: border-color .25s ease, box-shadow .25s ease, transform .2s ease;
+}
+
+.ez-lead-card input:focus,
+.ez-lead-card select:focus {
+  outline: 0 !important;
+  border-color: rgba(34, 211, 238, .85) !important;
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, .18) !important;
+  transform: translateY(-1px);
+}
+
+/* ---------- gate buttons: holographic ---------- */
+.ez-ok {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 0 !important;
+  border-radius: 14px !important;
+  padding: 13px 20px !important;
+  font-weight: 800 !important;
+  font-size: 15.5px !important;
+  color: #fff !important; text-shadow: 0 1px 2px rgba(0,0,0,.28);
+  background: linear-gradient(120deg, #0a5f55, #0e8f9c 26%, #5b3fb8 58%, #0e8f9c 80%, #0a5f55) !important;
+  background-size: 260% 260% !important;
+  box-shadow: 0 12px 28px rgba(18, 75, 69, .30), 0 1px 0 rgba(255, 255, 255, .45) inset !important;
+  cursor: pointer;
+  transition: transform .28s cubic-bezier(.2, .8, .2, 1), box-shadow .28s ease, filter .3s ease;
+  animation: ez-holo 9s ease-in-out infinite;
+}
+
+.ez-ok::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, .6) 50%, transparent 65%);
+  transform: translateX(-130%);
+  transition: transform .8s cubic-bezier(.2, .8, .2, 1);
+  pointer-events: none;
+}
+
+.ez-ok:hover { transform: translateY(-2px) scale(1.01); box-shadow: 0 18px 40px rgba(18, 75, 69, .38) !important; filter: saturate(1.15) }
+.ez-ok:hover::after { transform: translateX(130%) }
+.ez-ok:active { transform: translateY(0) scale(.995) }
+
+.ez-later {
+  border-radius: 14px !important;
+  border: 1px solid rgba(18, 75, 69, .22) !important;
+  background: rgba(255, 255, 255, .9) !important;
+  color: #124b45 !important;
+  font-weight: 700 !important;
+  padding: 12px 18px !important;
+  transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+}
+.ez-later:hover { border-color: rgba(18, 75, 69, .45) !important; box-shadow: 0 10px 24px rgba(18, 75, 69, .14); transform: translateY(-1px) }
+
+/* ---------- tile icons as gradient chips ---------- */
+.tile .ic {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  font-size: 22px !important;
+  line-height: 1;
+  background: linear-gradient(150deg, rgba(34, 211, 238, .16), rgba(124, 92, 255, .16));
+  box-shadow: 0 4px 12px rgba(18, 75, 69, .10), 0 1px 0 #fff inset;
+  transition: transform .35s cubic-bezier(.2, .8, .2, 1), background .35s ease;
+}
+
+.tile:hover .ic {
+  transform: translateY(-2px) rotate(-4deg) scale(1.06);
+  background: linear-gradient(150deg, rgba(34, 211, 238, .3), rgba(124, 92, 255, .3));
+}
+
+/* section headings get a subtle marker */
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+h2::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(34, 211, 238, .45), rgba(124, 92, 255, .25), transparent);
+}
