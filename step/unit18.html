@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STEP MASTER — Unit 18 — Learning Styles</title><style>
+:root{--teal:#0f766e;--ink:#0f2b26;--bg:#faf6ee;--card:#fffdf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo','Segoe UI',Tahoma,sans-serif;background:var(--bg);color:#1d2226;line-height:1.6}
+header{background:var(--ink);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header b{font-size:20px} header b span{color:#2dd4bf}
+.wrap{max-width:1100px;margin:20px auto;padding:0 16px}
+h1{color:var(--ink);font-size:26px;margin:10px 0}
+h2{color:var(--teal);font-size:19px;margin:16px 0 6px;border-right:4px solid var(--teal);padding-right:8px}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:14px;align-items:start}
+.card{background:var(--card);border:1px solid #e6ddc9;border-radius:14px;padding:16px}
+.passage p{text-align:left;direction:ltr;margin-bottom:8px;font-size:16px;line-height:1.55}
+.passage img{max-width:100%;display:block;margin:8px auto;border-radius:8px}
+.gloss .row{display:flex;justify-content:space-between;gap:16px;padding:5px 0;border-bottom:1px dashed #cfe6e2;font-size:15px}
+.gloss .row span:first-child{direction:ltr}
+.q{margin:10px 0;padding:10px;border:1px solid #e6ddc9;border-radius:10px;background:#fff}
+.q .stem{direction:ltr;text-align:left;font-weight:700;font-size:16px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;margin-top:6px;direction:ltr;text-align:left}
+.opt{cursor:pointer;padding:6px 8px;border-radius:8px;border:1px solid transparent}
+.opt:hover{background:#f2f8f7}
+.opt.correct{background:#dcfce7;border-color:#22c55e;font-weight:700}
+.opt.wrong{background:#fee2e2;border-color:#ef4444}
+.pop{background:linear-gradient(135deg,#ecfdf5,#eef2ff);border:2px solid #7c5cff;border-radius:14px;padding:12px;margin:12px 0}
+.pop h3{color:var(--teal);margin-bottom:6px}
+.pop .en{direction:ltr;text-align:left}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:700;color:#7c5cff}
+.audio audio{width:100%}
+a.nav{color:#2dd4bf;text-decoration:none}
+</style></head><body>
+<header><b>STEP MASTER <span>| English Zone</span></b><a class="nav" href="index.html">← كل الوحدات</a></header>
+<div class="wrap">
+<h1>Unit 18 — Learning Styles</h1>
+<div class="grid">
+  <div class="card passage"><h2>Reading</h2><p>Every student learns in a different way. Some students understand better when they see pictures and diagrams. Others prefer to listen to explanations, and some learn best by touching and doing.</p><p>The chart shows the preferred learning styles among students. Visual learners are the largest group (40%), followed by auditory learners (25%) and kinesthetic learners (20%). Reading learners make up the smallest group (15%).</p><p>Visual learners benefit from charts, videos, and colorful notes. Auditory learners remember more when they listen to recordings or discuss ideas aloud. Kinesthetic learners need movement and hands-on activities.</p><p>Teachers can help all students by using different methods in the same lesson. A good lesson may include a picture, a short audio, and a practical activity.</p><p>However, learning styles are not fixed. Students can develop new skills with practice. The most important thing is to be active and to review regularly.</p><p>In short, knowing your learning style can help you study smarter, but no single style is better than another.</p><img src="img/chart_unit18.png"></div>
+  <div class="card gloss"><h2>Glossary — المعاني</h2><div class="row"><span>prefer</span><span>يفضل</span></div><div class="row"><span>diagram</span><span>مخطط</span></div><div class="row"><span>explanation</span><span>شرح</span></div><div class="row"><span>kinesthetic</span><span>حركي</span></div><div class="row"><span>benefit</span><span>يستفيد</span></div><div class="row"><span>recording</span><span>تسجيل</span></div><div class="row"><span>discuss</span><span>يناقش</span></div><div class="row"><span>practical</span><span>عملي</span></div><div class="row"><span>fixed</span><span>ثابت</span></div><div class="row"><span>develop</span><span>يطور</span></div><div class="row"><span>active</span><span>نشط</span></div><div class="row"><span>smarter</span><span>أذكى</span></div></div>
+</div>
+<div class="card"><h2>Questions — الأسئلة (اختر إجابة)</h2><div class="q"><div class="stem">1. According to the chart, which style is the most common?</div><div class="opts"><span class="opt" data-correct="1" onclick="pick(this,1,0)"><b>A</b> Visual</span><span class="opt" data-correct="0" onclick="pick(this,1,0)"><b>B</b> Auditory</span><span class="opt" data-correct="0" onclick="pick(this,1,0)"><b>C</b> Kinesthetic</span><span class="opt" data-correct="0" onclick="pick(this,1,0)"><b>D</b> Reading</span></div></div><div class="q"><div class="stem">2. Kinesthetic learners learn best by …</div><div class="opts"><span class="opt" data-correct="0" onclick="pick(this,2,1)"><b>A</b> watching</span><span class="opt" data-correct="1" onclick="pick(this,2,1)"><b>B</b> doing and moving</span><span class="opt" data-correct="0" onclick="pick(this,2,1)"><b>C</b> reading silently</span><span class="opt" data-correct="0" onclick="pick(this,2,1)"><b>D</b> sleeping</span></div></div><div class="q"><div class="stem">3. The word “fixed” is closest in meaning to …</div><div class="opts"><span class="opt" data-correct="0" onclick="pick(this,3,1)"><b>A</b> changeable</span><span class="opt" data-correct="1" onclick="pick(this,3,1)"><b>B</b> unchangeable</span><span class="opt" data-correct="0" onclick="pick(this,3,1)"><b>C</b> new</span><span class="opt" data-correct="0" onclick="pick(this,3,1)"><b>D</b> easy</span></div></div><div class="q"><div class="stem">4. How can teachers help all students?</div><div class="opts"><span class="opt" data-correct="0" onclick="pick(this,4,1)"><b>A</b> Use one method</span><span class="opt" data-correct="1" onclick="pick(this,4,1)"><b>B</b> Use different methods</span><span class="opt" data-correct="0" onclick="pick(this,4,1)"><b>C</b> Ignore learning styles</span><span class="opt" data-correct="0" onclick="pick(this,4,1)"><b>D</b> Give more homework</span></div></div><div class="q"><div class="stem">5. Which is TRUE according to the passage?</div><div class="opts"><span class="opt" data-correct="0" onclick="pick(this,5,2)"><b>A</b> Learning styles never change</span><span class="opt" data-correct="0" onclick="pick(this,5,2)"><b>B</b> Visual learners are the smallest group</span><span class="opt" data-correct="1" onclick="pick(this,5,2)"><b>C</b> Students can develop new skills</span><span class="opt" data-correct="0" onclick="pick(this,5,2)"><b>D</b> One style is better than others</span></div></div><div class="q"><div class="stem">6. The word “they” in Paragraph (3) refers to …</div><div class="opts"><span class="opt" data-correct="1" onclick="pick(this,6,0)"><b>A</b> auditory learners</span><span class="opt" data-correct="0" onclick="pick(this,6,0)"><b>B</b> visual learners</span><span class="opt" data-correct="0" onclick="pick(this,6,0)"><b>C</b> kinesthetic learners</span><span class="opt" data-correct="0" onclick="pick(this,6,0)"><b>D</b> teachers</span></div></div><div class="q"><div class="stem">7. What is the passage mainly about?</div><div class="opts"><span class="opt" data-correct="1" onclick="pick(this,7,0)"><b>A</b> Learning styles and how teachers help</span><span class="opt" data-correct="0" onclick="pick(this,7,0)"><b>B</b> School buildings</span><span class="opt" data-correct="0" onclick="pick(this,7,0)"><b>C</b> Exam rules</span><span class="opt" data-correct="0" onclick="pick(this,7,0)"><b>D</b> Sports</span></div></div><div class="card" style="border:2px solid #fbbf24;background:#fefce8"><h2>Punctuation Sketch — Comma in dates</h2><div style="font-size:40px;color:#b45309;text-align:center">,</div><div dir="ltr" style="text-align:left;background:#fff;border:1px dashed #fbbf24;border-radius:8px;padding:6px 10px">May 5, 2026</div><p>Use a comma between the day and the year.</p><p style="direction:rtl">فاصلة بين اليوم والسنة.</p><div class="q"><div class="stem">8. Which is correct?</div><div class="opts"><span class="opt" data-correct="0" onclick="pick(this,8,1)"><b>A</b> May 5 2026</span><span class="opt" data-correct="1" onclick="pick(this,8,1)"><b>B</b> May 5, 2026</span></div></div><div class="q"><div class="stem">9. The comma is between …</div><div class="opts"><span class="opt" data-correct="1" onclick="pick(this,9,0)"><b>A</b> day and year</span><span class="opt" data-correct="0" onclick="pick(this,9,0)"><b>B</b> month and day</span><span class="opt" data-correct="0" onclick="pick(this,9,0)"><b>C</b> two names</span></div></div></div></div>
+<div class="audio card"><h2>Listening — الاستماع</h2><audio controls src="audio/unit18.mp3"></audio><div class="q"><div class="stem">101. What is the son's problem?</div><div class="opts"><span class="opt" data-correct="1" onclick="pick(this,101,0)"><b>A</b> He studies a lot but marks are low</span><span class="opt" data-correct="0" onclick="pick(this,101,0)"><b>B</b> He does not study</span><span class="opt" data-correct="0" onclick="pick(this,101,0)"><b>C</b> He is sick</span><span class="opt" data-correct="0" onclick="pick(this,101,0)"><b>D</b> He is lazy</span></div></div><div class="q"><div class="stem">102. What type of learner may he be?</div><div class="opts"><span class="opt" data-correct="1" onclick="pick(this,102,0)"><b>A</b> Kinesthetic</span><span class="opt" data-correct="0" onclick="pick(this,102,0)"><b>B</b> Visual</span><span class="opt" data-correct="0" onclick="pick(this,102,0)"><b>C</b> Auditory</span><span class="opt" data-correct="0" onclick="pick(this,102,0)"><b>D</b> Reading</span></div></div><div class="q"><div class="stem">103. What does the teacher advise the parent to do?</div><div class="opts"><span class="opt" data-correct="1" onclick="pick(this,103,0)"><b>A</b> Use pictures, videos, and practice questions</span><span class="opt" data-correct="0" onclick="pick(this,103,0)"><b>B</b> Make him read more</span><span class="opt" data-correct="0" onclick="pick(this,103,0)"><b>C</b> Stop homework</span><span class="opt" data-correct="0" onclick="pick(this,103,0)"><b>D</b> Hire a tutor</span></div></div></div>
+<div class="pop"><h3>📌 القاعدة — Grammar Rule</h3>
+<details open><summary>القاعدة بالعربي والإنجليزي</summary>
+<div class="en"><b>Rule:</b> Gerund (verb-ing) as noun: Learning is fun. Infinitive (to + verb): I want to learn.</div><p><b>القاعدة:</b> المصدر gerund (فعل + ing) كاسم، والمصدر to + فعل بعد بعض الأفعال.</p>
+<table style="width:100%;border-collapse:collapse;font-size:14pt"><tr><td>Gerund</td></tr><tr><td>Learning is fun.</td></tr><tr><td>enjoy learning</td></tr><tr><td>Infinitive</td></tr><tr><td>I want to learn.</td></tr><tr><td>decide to learn</td></tr></table>
+<p class="en"><b>Trick:</b> After want/decide → to + verb; after enjoy/finish → verb-ing.</p><p>بعد want/decide → to + فعل؛ بعد enjoy/finish → فعل + ing.</p></details></div>
+</div>
+<script>
+function pick(el, qi, correct){
+  var box = el.parentElement; 
+  var opts = box.querySelectorAll('.opt');
+  opts.forEach(function(o){o.classList.remove('correct','wrong');});
+  if(el.dataset.correct === '1'){el.classList.add('correct');}
+  else {el.classList.add('wrong'); opts[correct].classList.add('correct');}
+}
+</script>
+</body></html>
