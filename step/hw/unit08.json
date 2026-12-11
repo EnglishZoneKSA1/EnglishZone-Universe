@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit08",
+  "unit": "unit08",
+  "title": "Knowledge & Technology",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "\"I like tea,\" she said. → She said she …… tea.",
+      "options": [
+        "likes",
+        "like",
+        "liking",
+        "liked"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "He told me that he …… to Makkah the previous year.",
+      "options": [
+        "has gone",
+        "had gone",
+        "went",
+        "goes"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "\"I am leaving now,\" he said. → He said he …… then.",
+      "options": [
+        "leaves",
+        "left",
+        "was leaving",
+        "is leaving"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'mislead' means ...",
+      "options": [
+        "to give wrong information",
+        "to teach",
+        "to help",
+        "to guide correctly"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'dependent' means ...",
+      "options": [
+        "independent",
+        "free",
+        "strong",
+        "needing something"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "……, plan. Next, write.",
+      "options": [
+        "None of the above",
+        "First",
+        "Finally",
+        "However"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "“Finally” introduces …",
+      "options": [
+        "a contrast",
+        "None of the above",
+        "the last step",
+        "the first step"
+      ],
+      "correct": 2,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "He said, \"I am ready.\"",
+        "He said \"I am ready.\"",
+        "None of the above",
+        "He said, I am ready."
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "Quotation marks are for …",
+      "options": [
+        "None of the above",
+        "direct speech",
+        "a list",
+        "a question"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "He said he …… tired.",
+      "options": [
+        "being",
+        "was",
+        "is",
+        "be"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    }
+  ]
+}

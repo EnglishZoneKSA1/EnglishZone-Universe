@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit03",
+  "unit": "unit03",
+  "title": "Canada",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "We …… the trip if the weather is bad.",
+      "options": [
+        "cancelled",
+        "cancelling",
+        "will cancel",
+        "cancel"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "If the train …… on time, we will arrive before noon.",
+      "options": [
+        "will come",
+        "came",
+        "coming",
+        "comes"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "He will not come unless you …… him.",
+      "options": [
+        "invited",
+        "inviting",
+        "invite",
+        "will invite"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'diversity' means ...",
+      "options": [
+        "population",
+        "language",
+        "sameness",
+        "variety"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'independent' means ...",
+      "options": [
+        "ruled by another country",
+        "free and self-governing",
+        "bilingual",
+        "crowded"
+      ],
+      "correct": 1,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The topic sentence is usually …",
+      "options": [
+        "at the beginning",
+        "at the end",
+        "in the middle",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "It states …",
+      "options": [
+        "an example",
+        "a price",
+        "None of the above",
+        "the main idea"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "She bought three things …… bread, milk, and eggs.",
+      "options": [
+        ",",
+        "None of the above",
+        ":",
+        ";"
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "A colon introduces …",
+      "options": [
+        "None of the above",
+        "a list or explanation",
+        "a question",
+        "a title"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "If it rains tomorrow, we …… at home.",
+      "options": [
+        "will stay",
+        "stayed",
+        "stay",
+        "staying"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    }
+  ]
+}

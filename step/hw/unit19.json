@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit19",
+  "unit": "unit19",
+  "title": "The Human Brain",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "Rarely …… such heavy rain in this area.",
+      "options": [
+        "we saw",
+        "see we",
+        "do we see",
+        "we see"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "Not until yesterday …… I realize the truth.",
+      "options": [
+        "have",
+        "was",
+        "did",
+        "do"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "Never …… I heard a better song.",
+      "options": [
+        "did",
+        "am",
+        "have",
+        "has"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'remarkable' means ...",
+      "options": [
+        "small",
+        "ordinary",
+        "extraordinary",
+        "boring"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'coordinate' means ...",
+      "options": [
+        "to stop",
+        "to break",
+        "to forget",
+        "to organise parts to work together"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "A summary includes …",
+      "options": [
+        "None of the above",
+        "main ideas only",
+        "every detail",
+        "the title"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Summary means …",
+      "options": [
+        "full copy",
+        "translation",
+        "None of the above",
+        "brief restatement"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "She is a doctor, isn't she",
+        "None of the above",
+        "She is a doctor isn't she?",
+        "She is a doctor, isn't she?"
+      ],
+      "correct": 3,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "The comma comes before …",
+      "options": [
+        "the question tag",
+        "the subject",
+        "the verb",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "Never …… such a beautiful view.",
+      "options": [
+        "I saw",
+        "saw I",
+        "have I seen",
+        "I have seen"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    }
+  ]
+}

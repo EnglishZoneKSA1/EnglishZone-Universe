@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit10",
+  "unit": "unit10",
+  "title": "Violence & Aggression",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "We plan …… to Jeddah next month.",
+      "options": [
+        "travel",
+        "travelled",
+        "to travel",
+        "travelling"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "Do you mind …… the window?",
+      "options": [
+        "opening",
+        "to open",
+        "open",
+        "opened"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "She stopped …… when the phone rang.",
+      "options": [
+        "read",
+        "reads",
+        "reading",
+        "to read"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'sensitive' means ...",
+      "options": [
+        "easily affected",
+        "strong",
+        "cold",
+        "loud"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'inherited' means ...",
+      "options": [
+        "bought",
+        "copied",
+        "learned",
+        "passed through genes"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "I like the red shirt better than the blue ……",
+      "options": [
+        "None of the above",
+        "one",
+        "ones",
+        "it"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "“One” replaces …",
+      "options": [
+        "a noun",
+        "a verb",
+        "an adjective",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "A dash adds …",
+      "options": [
+        "a question",
+        "a list only",
+        "None of the above",
+        "extra information"
+      ],
+      "correct": 3,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "Which is a dash?",
+      "options": [
+        "—",
+        "-",
+        ":",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "I enjoy …… English.",
+      "options": [
+        "learned",
+        "learning",
+        "to learn",
+        "learn"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    }
+  ]
+}

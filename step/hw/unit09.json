@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit09",
+  "unit": "unit09",
+  "title": "Software Ownership",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "This is the school …… I studied.",
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "who"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The film, …… we watched last night, was excellent.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "where"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "She has a friend …… father works in Qatar.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "where"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'modify' means ...",
+      "options": [
+        "to buy",
+        "to copy",
+        "to change",
+        "to delete"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'licence' means ...",
+      "options": [
+        "a computer",
+        "a law",
+        "a permission to use",
+        "a type of software"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The city is crowded. …… causes stress.",
+      "options": [
+        "None of the above",
+        "This",
+        "These",
+        "Those"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "“This” refers to …",
+      "options": [
+        "a previous idea",
+        "a future idea",
+        "a name",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "a well-known writer",
+        "a well-known writer,",
+        "None of the above",
+        "a well known writer"
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "A hyphen …",
+      "options": [
+        "None of the above",
+        "joins words",
+        "ends a sentence",
+        "asks a question"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "The man …… lives next door is a doctor.",
+      "options": [
+        "whose",
+        "where",
+        "who",
+        "which"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    }
+  ]
+}

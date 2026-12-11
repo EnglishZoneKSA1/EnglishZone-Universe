@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit06",
+  "unit": "unit06",
+  "title": "Smell & Taste",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "Before you ……, please turn off the lights.",
+      "options": [
+        "left",
+        "leaving",
+        "leave",
+        "will leave"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "We will not start until everyone …… ready.",
+      "options": [
+        "will be",
+        "was",
+        "being",
+        "is"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "I will send it after I …… the document.",
+      "options": [
+        "will review",
+        "reviewed",
+        "reviewing",
+        "review"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'distinguish' means ...",
+      "options": [
+        "to smell",
+        "to mix",
+        "to tell apart",
+        "to forget"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'spoiled' (food) means ...",
+      "options": [
+        "delicious",
+        "frozen",
+        "fresh",
+        "gone bad"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "He was tired, …… he kept working.",
+      "options": [
+        "but",
+        "so",
+        "because",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "“However” shows …",
+      "options": [
+        "None of the above",
+        "contrast",
+        "addition",
+        "sequence"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which sentence needs ?",
+      "options": [
+        "None of the above",
+        "She lives here.",
+        "Where do you live.",
+        "Where do you live"
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "? ends a …",
+      "options": [
+        "list",
+        "None of the above",
+        "question",
+        "statement"
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "When I …… home, I will call you.",
+      "options": [
+        "arrived",
+        "arriving",
+        "arrive",
+        "will arrive"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    }
+  ]
+}

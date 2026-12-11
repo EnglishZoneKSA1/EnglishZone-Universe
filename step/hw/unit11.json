@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit11",
+  "unit": "unit11",
+  "title": "Problems & Solutions",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "The job needs patience and …… .",
+      "options": [
+        "skilling",
+        "skills",
+        "skill",
+        "skilled"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "She is smart, kind, and …… .",
+      "options": [
+        "honestness",
+        "honest",
+        "honesty",
+        "honestly"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "They decided to stay and …… .",
+      "options": [
+        "rest",
+        "rested",
+        "to rest",
+        "resting"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'respond' means ...",
+      "options": [
+        "to react",
+        "to ignore",
+        "to repeat",
+        "to stop"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'persist' is closest in meaning to ...",
+      "options": [
+        "to continue",
+        "to fail",
+        "to begin",
+        "to stop"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "She can sing, and he can too. The omitted word is …",
+      "options": [
+        "None of the above",
+        "sing",
+        "dance",
+        "play"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Ellipsis …",
+      "options": [
+        "adds words",
+        "changes the topic",
+        "None of the above",
+        "omits understood words"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "… shows …",
+      "options": [
+        "an unfinished thought",
+        "a question",
+        "a title",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "How many dots in an ellipsis?",
+      "options": [
+        "1",
+        "None of the above",
+        "3",
+        "2"
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "She likes …… and swimming.",
+      "options": [
+        "read",
+        "reads",
+        "reading",
+        "to read"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    }
+  ]
+}

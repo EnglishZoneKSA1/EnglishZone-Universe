@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit14",
+  "unit": "unit14",
+  "title": "The Amazon Rainforest",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "Health is …… than wealth.",
+      "options": [
+        "best",
+        "well",
+        "better",
+        "good"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "This is the …… restaurant in town.",
+      "options": [
+        "bad",
+        "baddest",
+        "worst",
+        "worse"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The …… you practise, the better you get.",
+      "options": [
+        "most",
+        "much",
+        "many",
+        "more"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'absorb' means ...",
+      "options": [
+        "to build",
+        "to take in",
+        "to give out",
+        "to destroy"
+      ],
+      "correct": 1,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'threat' means ...",
+      "options": [
+        "a promise",
+        "a gift",
+        "a solution",
+        "a danger"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "A concluding sentence …",
+      "options": [
+        "introduces a new topic",
+        "asks a question",
+        "None of the above",
+        "summarizes"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "“In short” signals …",
+      "options": [
+        "None of the above",
+        "a conclusion",
+        "an example",
+        "a contrast"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "After the exam we went home.",
+        "After the exam, we went home.",
+        "After the exam, we went home",
+        "None of the above"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "The comma comes after …",
+      "options": [
+        "an introductory phrase",
+        "the subject",
+        "a list",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "Sara is …… than her sister.",
+      "options": [
+        "most tall",
+        "taller",
+        "tallest",
+        "tall"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    }
+  ]
+}

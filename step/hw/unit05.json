@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit05",
+  "unit": "unit05",
+  "title": "Obesity & Environment",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "If they had arrived early, they …… the beginning.",
+      "options": [
+        "saw",
+        "see",
+        "would have seen",
+        "would see"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "I …… you if I had known you were sick.",
+      "options": [
+        "would have visited",
+        "would visit",
+        "visited",
+        "visit"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "If he had driven carefully, the accident …… happened.",
+      "options": [
+        "wouldn't have",
+        "wouldn't",
+        "won't have",
+        "didn't"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'sugary' means ...",
+      "options": [
+        "bitter",
+        "containing sugar",
+        "salty",
+        "sour"
+      ],
+      "correct": 1,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'overweight' means ...",
+      "options": [
+        "tall",
+        "too thin",
+        "too heavy",
+        "average"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The plan is cheap. ………, it is safe.",
+      "options": [
+        "Moreover",
+        "However",
+        "Therefore",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "“In addition” shows …",
+      "options": [
+        "contrast",
+        "result",
+        "None of the above",
+        "addition"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which ends a statement?",
+      "options": [
+        ".",
+        "?",
+        "!",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "A period ends a …",
+      "options": [
+        "None of the above",
+        "statement",
+        "question",
+        "title"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "If you had studied, you …… passed.",
+      "options": [
+        "would",
+        "will have",
+        "had",
+        "would have"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit17",
+  "unit": "unit17",
+  "title": "The History of Tea",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "He …… his teeth checked every year.",
+      "options": [
+        "had",
+        "having",
+        "has",
+        "have"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "They …… the windows cleaned yesterday.",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "had"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "I'm going to …… my phone fixed.",
+      "options": [
+        "gets",
+        "getting",
+        "get",
+        "got"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'hospitality' means ...",
+      "options": [
+        "a hospital",
+        "a disease",
+        "a tradition",
+        "generosity to guests"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'livelihood' means ...",
+      "options": [
+        "a farm",
+        "a drink",
+        "a country",
+        "a way of earning money"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The writer's purpose is …",
+      "options": [
+        "to inform",
+        "to sell a car",
+        "to complain",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Persuade means …",
+      "options": [
+        "describe",
+        "count",
+        "None of the above",
+        "convince"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Titles of songs are in …",
+      "options": [
+        "parentheses",
+        "brackets",
+        "None of the above",
+        "quotation marks"
+      ],
+      "correct": 3,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "None of the above",
+        "I read The Old Man.",
+        "I read \"The Old Man.\"",
+        "I read \"The Old Man\""
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "I …… my car repaired yesterday.",
+      "options": [
+        "had",
+        "have",
+        "has",
+        "having"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    }
+  ]
+}

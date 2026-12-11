@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit16",
+  "unit": "unit16",
+  "title": "The Great Wall of China",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "She lives …… Riyadh, …… the capital.",
+      "options": [
+        "in / no article",
+        "on / an",
+        "in / a",
+        "at / the"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "He is …… engineer.",
+      "options": [
+        "a",
+        "the",
+        "no article",
+        "an"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "…… children need love.",
+      "options": [
+        "no article",
+        "The",
+        "A",
+        "An"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'preserve' means ...",
+      "options": [
+        "to destroy",
+        "to sell",
+        "to forget",
+        "to keep safe"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'invader' means ...",
+      "options": [
+        "a builder",
+        "a tourist",
+        "a defender",
+        "someone who attacks and enters"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "Which is formal?",
+      "options": [
+        "I would like to request…,",
+        "None of the above",
+        "I would like to request…",
+        "Can I get…?"
+      ],
+      "correct": 2,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Formal writing avoids …",
+      "options": [
+        "verbs",
+        "nouns",
+        "None of the above",
+        "contractions"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "Theyre not coming.",
+        "They're not coming.",
+        "They're not coming",
+        "None of the above"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "' replaces …",
+      "options": [
+        "None of the above",
+        "missing letters",
+        "a word",
+        "a comma"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "I saw …… cat in the garden.",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "no article"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    }
+  ]
+}

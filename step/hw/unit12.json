@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit12",
+  "unit": "unit12",
+  "title": "Matryoshka",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "He …… have left early; his car is gone.",
+      "options": [
+        "can't",
+        "should",
+        "would",
+        "must"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "They …… have arrived yet — it's too early.",
+      "options": [
+        "may",
+        "could",
+        "can't",
+        "must"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "She looks tired — she …… have slept late.",
+      "options": [
+        "can't",
+        "mustn't",
+        "shouldn't",
+        "might"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'folk' means ...",
+      "options": [
+        "foreign",
+        "traditional/popular",
+        "modern",
+        "expensive"
+      ],
+      "correct": 1,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'metaphor' refers to ...",
+      "options": [
+        "a type of painting",
+        "a tool",
+        "a name",
+        "a comparison"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "She likes reading, writing, and ……",
+      "options": [
+        "None of the above",
+        "swimming",
+        "to swim",
+        "swim"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Parallel structure means …",
+      "options": [
+        "None of the above",
+        "same form",
+        "different forms",
+        "longer words"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Parentheses add …",
+      "options": [
+        "a question",
+        "None of the above",
+        "extra information",
+        "the main idea"
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "Which is a parenthesis?",
+      "options": [
+        "( )",
+        "-",
+        ":",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "The lights are on — he …… be home.",
+      "options": [
+        "must",
+        "might",
+        "can't",
+        "should"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    }
+  ]
+}

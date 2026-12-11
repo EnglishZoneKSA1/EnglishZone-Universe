@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit15",
+  "unit": "unit15",
+  "title": "The History of Coffee",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "She has …… patience, so she gets angry quickly.",
+      "options": [
+        "a little",
+        "few",
+        "many",
+        "little"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "We don't have …… time.",
+      "options": [
+        "many",
+        "few",
+        "several",
+        "much"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "…… people attended the lecture.",
+      "options": [
+        "A little",
+        "Little",
+        "A lot of",
+        "Much"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'demand' means ...",
+      "options": [
+        "the need for something",
+        "a question",
+        "a price",
+        "a law"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'consumer' means ...",
+      "options": [
+        "a producer",
+        "a farmer",
+        "a seller",
+        "a person who buys and uses goods"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "…… it rained, we stayed home.",
+      "options": [
+        "Since",
+        "However",
+        "Moreover",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Signal words show …",
+      "options": [
+        "logic",
+        "spelling",
+        "pronunciation",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "He was tired, but he kept working.",
+        "He was tired, but he kept working",
+        "None of the above",
+        "He was tired but he kept working."
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "The comma comes before …",
+      "options": [
+        "but/and",
+        "the verb",
+        "the noun",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "How …… students came to class?",
+      "options": [
+        "little",
+        "many",
+        "much",
+        "a little"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    }
+  ]
+}

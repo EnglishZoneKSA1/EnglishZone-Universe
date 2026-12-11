@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit18",
+  "unit": "unit18",
+  "title": "Ancient Egypt",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "She wishes she …… taller.",
+      "options": [
+        "were",
+        "is",
+        "be",
+        "being"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "They wish they …… the house last year.",
+      "options": [
+        "buys",
+        "had bought",
+        "bought",
+        "buy"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "I wish it …… raining.",
+      "options": [
+        "isn't",
+        "doesn't",
+        "wasn't",
+        "weren't"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'remarkable' means ...",
+      "options": [
+        "small",
+        "ordinary",
+        "extraordinary",
+        "boring"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'preserve' means ...",
+      "options": [
+        "to keep safe",
+        "to destroy",
+        "to bury",
+        "to forget"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "Which is an opinion?",
+      "options": [
+        "Water boils at 100°C",
+        "Tea is the best drink,",
+        "None of the above",
+        "Tea is the best drink"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "A fact can be …",
+      "options": [
+        "argued",
+        "imagined",
+        "None of the above",
+        "proved"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "May 5 2026",
+        "May 5, 2026",
+        "May 5, 2026,",
+        "None of the above"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "The comma is between …",
+      "options": [
+        "two names",
+        "None of the above",
+        "day and year",
+        "month and day"
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "I wish I …… more money.",
+      "options": [
+        "having",
+        "had",
+        "have",
+        "has"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    }
+  ]
+}

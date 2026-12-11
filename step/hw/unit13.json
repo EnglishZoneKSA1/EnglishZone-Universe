@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit13",
+  "unit": "unit13",
+  "title": "Space Exploration",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "You …… come if you are busy.",
+      "options": [
+        "mustn't",
+        "can't",
+        "should",
+        "don't have to"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "Students …… be quiet in the library.",
+      "options": [
+        "might",
+        "would",
+        "must",
+        "don't have to"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "You …… see a doctor; it looks serious.",
+      "options": [
+        "mustn't",
+        "can't",
+        "would",
+        "should"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'curiosity' means ...",
+      "options": [
+        "fear",
+        "anger",
+        "boredom",
+        "a desire to know"
+      ],
+      "correct": 3,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'survive' means ...",
+      "options": [
+        "to build",
+        "to die",
+        "to continue to live",
+        "to travel"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "A paragraph should have …",
+      "options": [
+        "None of the above",
+        "one main idea",
+        "many topics",
+        "no topic"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "An unrelated sentence …",
+      "options": [
+        "None of the above",
+        "breaks unity",
+        "helps unity",
+        "is required"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Choose the correct sentence:",
+      "options": [
+        "None of the above",
+        "ahmed lives in riyadh.",
+        "Ahmed lives in Riyadh.",
+        "Ahmed lives in Riyadh?"
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "Names start with …",
+      "options": [
+        "small letter",
+        "a number",
+        "None of the above",
+        "capital letter"
+      ],
+      "correct": 3,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "You …… wear a seat belt in the car.",
+      "options": [
+        "must",
+        "don't have to",
+        "might",
+        "would"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    }
+  ]
+}

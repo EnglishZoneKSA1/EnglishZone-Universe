@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit07",
+  "unit": "unit07",
+  "title": "Immigration",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "This bridge …… in 1990.",
+      "options": [
+        "built",
+        "is built",
+        "builds",
+        "was built"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The new library …… by the minister next month.",
+      "options": [
+        "opened",
+        "will be opened",
+        "will open",
+        "opens"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "Mistakes …… by careless students.",
+      "options": [
+        "made",
+        "is made",
+        "are made",
+        "make"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'contribute' is closest in meaning to ...",
+      "options": [
+        "take away",
+        "give or add",
+        "refuse",
+        "travel"
+      ],
+      "correct": 1,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'vulnerable' means ...",
+      "options": [
+        "easily harmed",
+        "rich",
+        "safe",
+        "strong"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "It rained; ………, the match was cancelled.",
+      "options": [
+        "however",
+        "moreover",
+        "None of the above",
+        "therefore"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "“Because” shows …",
+      "options": [
+        "a contrast",
+        "None of the above",
+        "a reason",
+        "a result"
+      ],
+      "correct": 2,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which shows surprise?",
+      "options": [
+        "None of the above",
+        "What a beautiful day!",
+        "What a beautiful day.",
+        "What a beautiful day?"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "! shows …",
+      "options": [
+        "None of the above",
+        "strong feeling",
+        "a list",
+        "a date"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "English …… all over the world.",
+      "options": [
+        "speaks",
+        "spoke",
+        "speaking",
+        "is spoken"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    }
+  ]
+}

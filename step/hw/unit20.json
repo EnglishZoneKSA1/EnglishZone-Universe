@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit20",
+  "unit": "unit20",
+  "title": "The Power of Music",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "The man …… car is red is my uncle.",
+      "options": [
+        "which",
+        "where",
+        "whose",
+        "who"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "She enjoys …… and wants …… more.",
+      "options": [
+        "reading / read",
+        "reading / to read",
+        "to read / reading",
+        "read / read"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "He looks exhausted — he …… have worked all night.",
+      "options": [
+        "would",
+        "must",
+        "can't",
+        "should"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'distract' means ...",
+      "options": [
+        "to teach",
+        "to sleep",
+        "to take attention away",
+        "to help focus"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'mood' means ...",
+      "options": [
+        "a feeling or state of mind",
+        "a type of music",
+        "a study",
+        "a chart"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "Which is coherent?",
+      "options": [
+        "However, first, in short, then",
+        "First then however in short",
+        "None of the above",
+        "First, then, however, in short"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Cohesion uses …",
+      "options": [
+        "None of the above",
+        "pronouns and connectors",
+        "only numbers",
+        "only titles"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is fully correct?",
+      "options": [
+        "Did he finish, or didn't he",
+        "None of the above",
+        "Did he finish or didnt he.",
+        "Did he finish, or didn't he?"
+      ],
+      "correct": 3,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "Which three marks are checked?",
+      "options": [
+        "None of the above",
+        "end mark, comma, apostrophe",
+        "colon, dash, hyphen",
+        "brackets, slash, ellipsis"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "If I …… known, I would have come.",
+      "options": [
+        "had",
+        "have",
+        "has",
+        "having"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit04",
+  "unit": "unit04",
+  "title": "Sleep Studies",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "If he were taller, he …… basketball.",
+      "options": [
+        "would play",
+        "plays",
+        "played",
+        "will play"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "What …… you do if you won the prize?",
+      "options": [
+        "do",
+        "did",
+        "would",
+        "will"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "If I …… you, I would accept the offer.",
+      "options": [
+        "be",
+        "were",
+        "am",
+        "was"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'vital' means ...",
+      "options": [
+        "harmful",
+        "unimportant",
+        "essential",
+        "optional"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'passive' is closest in meaning to ...",
+      "options": [
+        "active",
+        "inactive",
+        "violent",
+        "fast"
+      ],
+      "correct": 1,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "Supporting details …",
+      "options": [
+        "repeat the title",
+        "None of the above",
+        "explain the main idea",
+        "change the topic"
+      ],
+      "correct": 2,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "“For example” introduces …",
+      "options": [
+        "a detail",
+        "the conclusion",
+        "a new topic",
+        "None of the above"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "This is ……… bag.",
+      "options": [
+        "Sara",
+        "Sara's",
+        "Saras",
+        "None of the above"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "'s shows …",
+      "options": [
+        "a plural",
+        "a question",
+        "None of the above",
+        "possession"
+      ],
+      "correct": 3,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "If I …… rich, I would travel the world.",
+      "options": [
+        "were",
+        "was",
+        "am",
+        "be"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    }
+  ]
+}

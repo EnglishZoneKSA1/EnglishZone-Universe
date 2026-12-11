@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit02",
+  "unit": "unit02",
+  "title": "Wolves",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "They …… football when it started to rain.",
+      "options": [
+        "played",
+        "play",
+        "are playing",
+        "were playing"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "While I …… to work, I met an old friend.",
+      "options": [
+        "am walking",
+        "was walking",
+        "walked",
+        "walk"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The accident happened while the children …… across the street.",
+      "options": [
+        "run",
+        "are running",
+        "were running",
+        "ran"
+      ],
+      "correct": 2,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'extinct' means ...",
+      "options": [
+        "dangerous",
+        "hungry",
+        "no longer existing",
+        "very common"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'prey' refers to ...",
+      "options": [
+        "the pack leader",
+        "the hunter",
+        "the hunted animal",
+        "the habitat"
+      ],
+      "correct": 2,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "Which order is coherent?",
+      "options": [
+        "First, then, finally",
+        "First then finally",
+        "None of the above",
+        "Finally, first, then"
+      ],
+      "correct": 0,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Coherence means …",
+      "options": [
+        "long sentences",
+        "difficult words",
+        "None of the above",
+        "logical order"
+      ],
+      "correct": 3,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "I love tea; she prefers coffee.",
+        "I love tea: she prefers coffee.",
+        "None of the above",
+        "I love tea, she prefers coffee."
+      ],
+      "correct": 0,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "A semicolon links …",
+      "options": [
+        "two adjectives",
+        "None of the above",
+        "two related sentences",
+        "a word and meaning"
+      ],
+      "correct": 2,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "I …… TV when the phone rang.",
+      "options": [
+        "watch",
+        "was watching",
+        "watched",
+        "am watching"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    }
+  ]
+}

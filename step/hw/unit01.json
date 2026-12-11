@@ -1,0 +1,118 @@
+{
+  "id": "hw_unit01",
+  "unit": "unit01",
+  "title": "The Silk Road",
+  "minutes": 8,
+  "questions": [
+    {
+      "stem": "…… he finished his homework yet?",
+      "options": [
+        "Does",
+        "Has",
+        "Have",
+        "Did"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "Ahmed: Where is Sarah?\nOmar: She …… just …… to the library.",
+      "options": [
+        "have / gone",
+        "has / went",
+        "is / going",
+        "has / gone"
+      ],
+      "correct": 3,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "We …… to Makkah three times since we got married.",
+      "options": [
+        "have been",
+        "went",
+        "go",
+        "have went"
+      ],
+      "correct": 0,
+      "skill": "Grammar"
+    },
+    {
+      "stem": "The word 'legacy' is closest in meaning to ...",
+      "options": [
+        "something inherited",
+        "a law",
+        "a journey",
+        "a market"
+      ],
+      "correct": 0,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "The word 'decline' means ...",
+      "options": [
+        "to grow",
+        "to decrease",
+        "to travel",
+        "to build"
+      ],
+      "correct": 1,
+      "skill": "Vocabulary"
+    },
+    {
+      "stem": "Ahmed studies hard. …… wants to pass.",
+      "options": [
+        "None of the above",
+        "He",
+        "She",
+        "It"
+      ],
+      "correct": 1,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Cohesion uses …",
+      "options": [
+        "only numbers",
+        "None of the above",
+        "pronouns and repeated words",
+        "only adjectives"
+      ],
+      "correct": 2,
+      "skill": "Discourse"
+    },
+    {
+      "stem": "Which is correct?",
+      "options": [
+        "I bought, apples bananas and grapes.",
+        "None of the above",
+        "I bought apples bananas and grapes.",
+        "I bought apples, bananas, and grapes."
+      ],
+      "correct": 3,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "A comma separates …",
+      "options": [
+        "the verb",
+        "items in a list",
+        "two words only",
+        "the subject"
+      ],
+      "correct": 1,
+      "skill": "Punctuation"
+    },
+    {
+      "stem": "I have lived in Abha …… 2015.",
+      "options": [
+        "from",
+        "since",
+        "for",
+        "during"
+      ],
+      "correct": 1,
+      "skill": "Grammar"
+    }
+  ]
+}
