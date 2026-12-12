@@ -14,7 +14,9 @@
   var TEACHER = !EXPLICIT;
   if (TEACHER) {
     try {
-      localStorage.removeItem("ez_lead_v1");
+      /* Do NOT erase the stored student registration here: the gate is simply
+         disabled in teacher mode, but a student who registered must stay
+         registered when they visit the home page. */
       document.cookie = "ez_registered=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
     } catch (e) {}
     var st = document.createElement("style");
