@@ -2,117 +2,97 @@
   "id": "hw_unit17",
   "unit": "unit17",
   "title": "The History of Tea",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "تاريخ الشاي",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "He …… his teeth checked every year.",
-      "options": [
-        "had",
-        "having",
-        "has",
-        "have"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 17, H1",
+      "audio": "hw/audio/STM-L17-H1.mp3",
+      "script": "Rubric: Lecture Seventeen. Homework listening. Listen to two students talking after a timed reading practice, then choose the best answer for each question.\n\nSara: Ugh, that passage ate me alive. How did you do, Omar?\n\nOmar: I finished, but only just. Where did your time go?\n\nSara: Honestly? I spent twelve minutes on the first passage. There was one word I didn't know, and I just... stared at it.\n\nOmar: Ah, that's the trap. I used to do that. Now I read the questions first, so I know what to look for.\n\nSara: And when you get stuck?\n\nOmar: I mark it and move on. I came back to two questions at the end, and one of them suddenly looked easy.\n\nSara: Hmm. So my problem wasn't reading speed. It was refusing to leave one question.\n\nOmar: Exactly. Next practice, try seven minutes per passage. I'll time us both.\n\nSara: Deal. And if I stare at a word again, throw a pencil at me.",
+      "questions": [
+        {
+          "stem": "What was Sara's real problem?",
+          "options": [
+            "She reads too slowly in general",
+            "She would not leave one difficult point",
+            "The passage was too long",
+            "She forgot the questions"
+          ],
+          "correct": 1,
+          "explanation": "(inference) — الشرح: مشكلتها رفض ترك سؤال واحد، لا سرعة القراءة.",
+          "type": "inference"
+        },
+        {
+          "stem": "How long did Sara spend on the first passage?",
+          "options": [
+            "Seven minutes",
+            "Two minutes",
+            "Twelve minutes",
+            "Ninety seconds"
+          ],
+          "correct": 2,
+          "explanation": "(detail) — الشرح: 12 دقيقة على القطعة الأولى.",
+          "type": "detail"
+        },
+        {
+          "stem": "What will they do in the next practice?",
+          "options": [
+            "Read without a timer",
+            "Use seven minutes per passage, timed by Omar",
+            "Skip the questions",
+            "Translate every word"
+          ],
+          "correct": 1,
+          "explanation": "(next action) — الشرح: سبع دقائق لكل قطعة وعمر يوقّت.",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "They …… the windows cleaned yesterday.",
-      "options": [
-        "have",
-        "has",
-        "having",
-        "had"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "I'm going to …… my phone fixed.",
-      "options": [
-        "gets",
-        "getting",
-        "get",
-        "got"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'hospitality' means ...",
-      "options": [
-        "a hospital",
-        "a disease",
-        "a tradition",
-        "generosity to guests"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'livelihood' means ...",
-      "options": [
-        "a farm",
-        "a drink",
-        "a country",
-        "a way of earning money"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The writer's purpose is …",
-      "options": [
-        "to inform",
-        "to sell a car",
-        "to complain",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Persuade means …",
-      "options": [
-        "describe",
-        "count",
-        "None of the above",
-        "convince"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Titles of songs are in …",
-      "options": [
-        "parentheses",
-        "brackets",
-        "None of the above",
-        "quotation marks"
-      ],
-      "correct": 3,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "None of the above",
-        "I read The Old Man.",
-        "I read \"The Old Man.\"",
-        "I read \"The Old Man\""
-      ],
-      "correct": 2,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "I …… my car repaired yesterday.",
-      "options": [
-        "had",
-        "have",
-        "has",
-        "having"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 17, H2",
+      "audio": "hw/audio/STM-L17-H2.mp3",
+      "script": "Rubric: Lecture Seventeen. Homework listening. Listen to part of a lecture about reading speed, then choose the best answer for each question.\n\nDr Layla: Many students believe that good reading simply means fast reading. Let us test that belief.\n\nDr Layla: In one classroom study, a group read a passage very quickly, racing through every line without stopping to think.\n\nDr Layla: They finished first. But afterwards, they remembered fewer details, and they missed the writer's main point.\n\nDr Layla: A second group read more slowly. They paused at headings, and they asked themselves, what is this part doing?\n\nDr Layla: They took two minutes longer, yet they answered more questions correctly.\n\nDr Layla: So speed is a tool, not a goal. Read fast when you are searching. Read carefully when you are understanding.\n\nDr Layla: The best readers are not the fastest. They are the ones who know when to slow down.",
+      "questions": [
+        {
+          "stem": "What is Dr Layla's main point?",
+          "options": [
+            "Fast reading is always best",
+            "Speed must match the purpose of reading",
+            "Students should never pause",
+            "Headings are unimportant"
+          ],
+          "correct": 1,
+          "explanation": "(main idea) — الشرح: السرعة أداة لا هدف؛ تبطئ للفهم وتسرع للبحث.",
+          "type": "gist"
+        },
+        {
+          "stem": "Why did the fast group do worse?",
+          "options": [
+            "The passage was harder for them",
+            "They did not stop to think about meaning",
+            "They read the headings",
+            "They took too long"
+          ],
+          "correct": 1,
+          "explanation": "(inference) — الشرح: أنهوا أولًا لكن تذكّروا أقل وفاتتهم الفكرة.",
+          "type": "inference"
+        },
+        {
+          "stem": "How much longer did the slower group take?",
+          "options": [
+            "Two minutes",
+            "Seven minutes",
+            "Ninety seconds",
+            "Twelve minutes"
+          ],
+          "correct": 0,
+          "explanation": "(detail) — الشرح: دقيقتان إضافيتان وإجابات أصح.",
+          "type": "detail"
+        }
+      ]
     }
   ]
 }

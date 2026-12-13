@@ -2,117 +2,97 @@
   "id": "hw_unit15",
   "unit": "unit15",
   "title": "The History of Coffee",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "تاريخ القهوة",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "She has …… patience, so she gets angry quickly.",
-      "options": [
-        "a little",
-        "few",
-        "many",
-        "little"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 15, H1",
+      "audio": "hw/audio/STM-L15-H1.mp3",
+      "script": "[0:00] Rubric: Lecture Fifteen. Homework listening. You will hear two friends at a book club in a cafe. Listen, then choose the best answer for each question.\n\n[0:13] Sara: Maya, listen to this sentence. He was reluctant to speak, so he stayed silent and looked at the floor. What does reluctant mean?\n\n[0:24] Maya: Hmm... reluctant. Let me think. He stayed silent, he looked at the floor... so he did not want to speak.\n\n[0:35] Sara: So reluctant means... shy?\n\n[0:39] Maya: Close. Shy is a feeling. Reluctant means unwilling, not wanting to do something. He could speak, but he did not want to.\n\n[0:51] Sara: Oh! Like me with homework on Friday night. I am reluctant to start!\n\n[0:57] Maya: Exactly. And notice how you worked it out: the sentence around the word explained it. Silent, floor... the clues were there.\n\n[1:07] Sara: So I do not need a dictionary for every word. I need to read the clues first.\n\n[1:14] Maya: That is the whole secret of our book club.",
+      "questions": [
+        {
+          "stem": "What does 'reluctant' mean?",
+          "options": [
+            "Unwilling, not wanting to do something",
+            "Unable to speak",
+            "Very shy and quiet by nature",
+            "Angry at the floor"
+          ],
+          "correct": 0,
+          "explanation": "(Inference) What does 'reluctant' mean?",
+          "type": "inference"
+        },
+        {
+          "stem": "Which clues helped them work out the word?",
+          "options": [
+            "He spoke loudly.",
+            "He stayed silent and looked at the floor.",
+            "He left the cafe.",
+            "He opened a dictionary."
+          ],
+          "correct": 1,
+          "explanation": "(Detail) Which clues helped them work out the word?",
+          "type": "detail"
+        },
+        {
+          "stem": "What do the friends mainly discover?",
+          "options": [
+            "Book clubs need dictionaries.",
+            "Homework is easy on Friday.",
+            "Shy people never speak.",
+            "The sentence around a word can explain it."
+          ],
+          "correct": 3,
+          "explanation": "(Main idea) What do the friends mainly discover?",
+          "type": "gist"
+        }
+      ]
     },
     {
-      "stem": "We don't have …… time.",
-      "options": [
-        "many",
-        "few",
-        "several",
-        "much"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "…… people attended the lecture.",
-      "options": [
-        "A little",
-        "Little",
-        "A lot of",
-        "Much"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'demand' means ...",
-      "options": [
-        "the need for something",
-        "a question",
-        "a price",
-        "a law"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'consumer' means ...",
-      "options": [
-        "a producer",
-        "a farmer",
-        "a seller",
-        "a person who buys and uses goods"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "…… it rained, we stayed home.",
-      "options": [
-        "Since",
-        "However",
-        "Moreover",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Signal words show …",
-      "options": [
-        "logic",
-        "spelling",
-        "pronunciation",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "He was tired, but he kept working.",
-        "He was tired, but he kept working",
-        "None of the above",
-        "He was tired but he kept working."
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "The comma comes before …",
-      "options": [
-        "but/and",
-        "the verb",
-        "the noun",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "How …… students came to class?",
-      "options": [
-        "little",
-        "many",
-        "much",
-        "a little"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 15, H2",
+      "audio": "hw/audio/STM-L15-H2.mp3",
+      "script": "[0:00] Rubric: Lecture Fifteen. Homework listening. You will hear an interview with a chef about words on a menu. Listen, then choose the best answer for each question.\n\n[0:13] Karim: Chef Hani, your menu never just says tasty. Why not?\n\n[0:19] Chef Hani: Because tasty tells you nothing, Karim. Is the soup rich and creamy, or light and fresh? Those words prepare your mouth before the first spoon.\n\n[0:32] Karim: Give me an example.\n\n[0:34] Chef Hani: If I write spicy, you expect heat. But if I write fiery, you expect serious heat, and you order carefully.\n\n[0:44] Chef Hani: And sour is not the same as tangy. Tangy is bright, pleasant... like lemon dancing, not attacking.\n\n[0:55] Karim: Lemon dancing. I will remember that. So word choice is part of cooking?\n\n[1:02] Chef Hani: Word choice is a promise. The menu promises, and my kitchen must keep that promise, plate after plate.",
+      "questions": [
+        {
+          "stem": "What does 'fiery' tell the customer, compared with 'spicy'?",
+          "options": [
+            "No heat at all",
+            "Serious heat, so order carefully",
+            "A sweet taste",
+            "A cold dish"
+          ],
+          "correct": 1,
+          "explanation": "(Detail) What does 'fiery' tell the customer, compared with 'spicy'?",
+          "type": "detail"
+        },
+        {
+          "stem": "How is 'tangy' different from 'sour', for Chef Hani?",
+          "options": [
+            "Tangy means very hot.",
+            "Tangy means creamy.",
+            "Tangy is bright and pleasant.",
+            "There is no difference."
+          ],
+          "correct": 2,
+          "explanation": "(Inference) How is 'tangy' different from 'sour', for Chef Hani?",
+          "type": "inference"
+        },
+        {
+          "stem": "Why does Chef Hani choose menu words so carefully?",
+          "options": [
+            "Because menu words are a promise the kitchen must keep",
+            "To make the menu longer",
+            "To hide the real food",
+            "To copy other chefs"
+          ],
+          "correct": 0,
+          "explanation": "(Speaker intent) Why does Chef Hani choose menu words so carefully?",
+          "type": "function"
+        }
+      ]
     }
   ]
 }

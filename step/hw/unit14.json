@@ -2,117 +2,97 @@
   "id": "hw_unit14",
   "unit": "unit14",
   "title": "The Amazon Rainforest",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "غابة الأمازون",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "Health is …… than wealth.",
-      "options": [
-        "best",
-        "well",
-        "better",
-        "good"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 14, H1",
+      "audio": "hw/audio/STM-L14-H1.mp3",
+      "script": "[0:00] Rubric: Lecture Fourteen. Homework listening. You will hear an interview with a swimmer. Listen, then choose the best answer for each question.\n\n[0:11] Karim: Dina, you train at five in the morning. Why so early?\n\n[0:17] Dina: I prefer swimming before the pool gets crowded. The water is calm, and I can hear my own breathing.\n\n[0:26] Karim: Do you enjoy getting up that early?\n\n[0:29] Dina: Enjoy? No! I hate leaving my warm bed. But I love finishing my training before breakfast. That feeling carries me all day.\n\n[0:41] Karim: And what do you hope to achieve this year?\n\n[0:45] Dina: I want to swim the long race without stopping. Last year I stopped twice. This year... I hope to finish strong, and maybe, just maybe, to win a medal.\n\n[0:57] Karim: A medal. We will be watching, Dina.",
+      "questions": [
+        {
+          "stem": "Why does Dina train at five in the morning?",
+          "options": [
+            "She prefers swimming before it gets crowded.",
+            "The pool is cheaper then.",
+            "Her coach arrives then.",
+            "Breakfast is served there."
+          ],
+          "correct": 0,
+          "explanation": "(Detail) Why does Dina train at five in the morning?",
+          "type": "detail"
+        },
+        {
+          "stem": "What is the interview mainly about?",
+          "options": [
+            "How to build a pool",
+            "Why breakfast is important",
+            "Karim's swimming lessons",
+            "Dina's morning training and her goal for this year"
+          ],
+          "correct": 3,
+          "explanation": "(Main idea) What is the interview mainly about?",
+          "type": "gist"
+        },
+        {
+          "stem": "How does Dina feel about early training?",
+          "options": [
+            "She loves getting up early.",
+            "She wants to stop training.",
+            "She hates leaving bed but loves finishing training.",
+            "She feels nothing about it."
+          ],
+          "correct": 2,
+          "explanation": "(Inference) How does Dina feel about early training?",
+          "type": "inference"
+        }
+      ]
     },
     {
-      "stem": "This is the …… restaurant in town.",
-      "options": [
-        "bad",
-        "baddest",
-        "worst",
-        "worse"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The …… you practise, the better you get.",
-      "options": [
-        "most",
-        "much",
-        "many",
-        "more"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'absorb' means ...",
-      "options": [
-        "to build",
-        "to take in",
-        "to give out",
-        "to destroy"
-      ],
-      "correct": 1,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'threat' means ...",
-      "options": [
-        "a promise",
-        "a gift",
-        "a solution",
-        "a danger"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "A concluding sentence …",
-      "options": [
-        "introduces a new topic",
-        "asks a question",
-        "None of the above",
-        "summarizes"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "“In short” signals …",
-      "options": [
-        "None of the above",
-        "a conclusion",
-        "an example",
-        "a contrast"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "After the exam we went home.",
-        "After the exam, we went home.",
-        "After the exam, we went home",
-        "None of the above"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "The comma comes after …",
-      "options": [
-        "an introductory phrase",
-        "the subject",
-        "a list",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "Sara is …… than her sister.",
-      "options": [
-        "most tall",
-        "taller",
-        "tallest",
-        "tall"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 14, H2",
+      "audio": "hw/audio/STM-L14-H2.mp3",
+      "script": "[0:00] Rubric: Lecture Fourteen. Homework listening. You will hear a phone call to a hotel. Listen, then choose the best answer for each question.\n\n[0:12] Receptionist: Good evening, Palm Hotel. How can I help you?\n\n[0:16] Omar: Hello. I booked a room for Friday, but I would like a quieter one, please. My room is next to the lift.\n\n[0:26] Receptionist: Let me see... We have two options. A larger room on the third floor, near the lift, or a smaller room on the fifth floor, far from the lift.\n\n[0:38] Omar: Hmm. How much is the larger room?\n\n[0:42] Receptionist: Six hundred and fifty riyals. The smaller, quieter room is five hundred and fifteen. Five one five.\n\n[0:52] Omar: The quieter one, please, even if it is smaller. I sleep better away from the lift. Is breakfast included?\n\n[1:01] Receptionist: Yes, from six thirty to ten. I will move your booking to Room Five Twelve on the fifth floor.\n\n[1:09] Omar: Room Five Twelve. Perfect, thank you.",
+      "questions": [
+        {
+          "stem": "Which room does Omar choose?",
+          "options": [
+            "The larger room near the lift",
+            "The smaller, quieter room far from the lift",
+            "A room on the third floor",
+            "No room; he cancels"
+          ],
+          "correct": 1,
+          "explanation": "(Detail) Which room does Omar choose?",
+          "type": "detail"
+        },
+        {
+          "stem": "How much is Omar's new room?",
+          "options": [
+            "550 riyals",
+            "615 riyals",
+            "650 riyals",
+            "515 riyals"
+          ],
+          "correct": 3,
+          "explanation": "(Numbers/times) How much is Omar's new room?",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "What will the receptionist do?",
+          "options": [
+            "Move Omar's booking to Room 512",
+            "Cancel his booking",
+            "Send breakfast to his room now",
+            "Move him near the lift"
+          ],
+          "correct": 0,
+          "explanation": "(Next action) What will the receptionist do?",
+          "type": "prediction"
+        }
+      ]
     }
   ]
 }

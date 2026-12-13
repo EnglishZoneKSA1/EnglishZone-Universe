@@ -2,117 +2,97 @@
   "id": "hw_unit13",
   "unit": "unit13",
   "title": "Space Exploration",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "استكشاف الفضاء",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "You …… come if you are busy.",
-      "options": [
-        "mustn't",
-        "can't",
-        "should",
-        "don't have to"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 13, H1",
+      "audio": "hw/audio/STM-L13-H1.mp3",
+      "script": "[0:00] Rubric: Lecture Thirteen. Homework listening. You will hear an interview with a geographer about river deltas. Listen, then choose the best answer for each question.\n\n[0:13] Karim: Doctor Layla, why does a river delta keep changing its shape?\n\n[0:20] Dr Layla: Imagine a river carrying sand and mud to the sea. When the water slows down, it drops that load. Layer by layer, new land grows.\n\n[0:31] Karim: So the delta grows outward?\n\n[0:34] Dr Layla: Sometimes. But the river also changes its path, like a hose moving across a garden. One channel fills with mud, so the water finds another. Old land is left dry; new land appears somewhere else.\n\n[0:50] Karim: And for farmers who live there?\n\n[0:54] Dr Layla: Their fields may gain rich soil after a flood... or lose the water they depend on. So they watch the river the way sailors watch the weather: with respect, and never with complete trust.",
+      "questions": [
+        {
+          "stem": "Why does a delta keep shifting?",
+          "options": [
+            "The river drops sediment and also changes its path.",
+            "The sea removes all the land.",
+            "Farmers move the river.",
+            "Rain stops the river."
+          ],
+          "correct": 0,
+          "explanation": "(Main idea) Why does a delta keep shifting?",
+          "type": "gist"
+        },
+        {
+          "stem": "How do farmers feel about the river?",
+          "options": [
+            "Completely safe",
+            "Angry at sailors",
+            "Respectful but never fully trusting",
+            "Uninterested in floods"
+          ],
+          "correct": 2,
+          "explanation": "(Inference) How do farmers feel about the river?",
+          "type": "inference"
+        },
+        {
+          "stem": "When does the river drop its load of sand and mud?",
+          "options": [
+            "When it speeds up",
+            "When the water slows down",
+            "When farmers watch it",
+            "When a channel fills"
+          ],
+          "correct": 1,
+          "explanation": "(Detail) When does the river drop its load of sand and mud?",
+          "type": "detail"
+        }
+      ]
     },
     {
-      "stem": "Students …… be quiet in the library.",
-      "options": [
-        "might",
-        "would",
-        "must",
-        "don't have to"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "You …… see a doctor; it looks serious.",
-      "options": [
-        "mustn't",
-        "can't",
-        "would",
-        "should"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'curiosity' means ...",
-      "options": [
-        "fear",
-        "anger",
-        "boredom",
-        "a desire to know"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'survive' means ...",
-      "options": [
-        "to build",
-        "to die",
-        "to continue to live",
-        "to travel"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "A paragraph should have …",
-      "options": [
-        "None of the above",
-        "one main idea",
-        "many topics",
-        "no topic"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "An unrelated sentence …",
-      "options": [
-        "None of the above",
-        "breaks unity",
-        "helps unity",
-        "is required"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Choose the correct sentence:",
-      "options": [
-        "None of the above",
-        "ahmed lives in riyadh.",
-        "Ahmed lives in Riyadh.",
-        "Ahmed lives in Riyadh?"
-      ],
-      "correct": 2,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "Names start with …",
-      "options": [
-        "small letter",
-        "a number",
-        "None of the above",
-        "capital letter"
-      ],
-      "correct": 3,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "You …… wear a seat belt in the car.",
-      "options": [
-        "must",
-        "don't have to",
-        "might",
-        "would"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 13, H2",
+      "audio": "hw/audio/STM-L13-H2.mp3",
+      "script": "[0:00] Rubric: Lecture Thirteen. Homework listening. You will hear a museum announcement. Listen, then choose the best answer for each question.\n\n[0:12] Announcer: Good morning, and welcome to the City Museum.\n\n[0:17] Announcer: Our new technology exhibition is now open on the second floor. You can try the interactive screens, and see how communication tools have changed over time.\n\n[0:29] Announcer: Guided tours leave from the main hall at ten thirty and at one fifteen. Each tour lasts forty minutes, not fourteen.\n\n[0:40] Announcer: Please book your place at the information desk; groups are limited to fifteen visitors.\n\n[0:47] Announcer: Photography is welcome in the exhibition, but please, no flash, and no tripods. The bright light can damage delicate objects.\n\n[0:58] Announcer: Thank you, and enjoy your visit.",
+      "questions": [
+        {
+          "stem": "Where is the new technology exhibition?",
+          "options": [
+            "In the main hall",
+            "At the information desk",
+            "Across the street",
+            "On the second floor"
+          ],
+          "correct": 3,
+          "explanation": "(Detail) Where is the new technology exhibition?",
+          "type": "detail"
+        },
+        {
+          "stem": "How long does each guided tour last?",
+          "options": [
+            "40 minutes",
+            "14 minutes",
+            "15 minutes",
+            "30 minutes"
+          ],
+          "correct": 0,
+          "explanation": "(Numbers/times) How long does each guided tour last?",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "What should visitors do to join a tour?",
+          "options": [
+            "Bring a tripod",
+            "Book a place at the information desk",
+            "Wait on the second floor",
+            "Take photographs first"
+          ],
+          "correct": 1,
+          "explanation": "(Next action) What should visitors do to join a tour?",
+          "type": "prediction"
+        }
+      ]
     }
   ]
 }

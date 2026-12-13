@@ -2,117 +2,97 @@
   "id": "hw_unit11",
   "unit": "unit11",
   "title": "Problems & Solutions",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "المشكلات والحلول",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "The job needs patience and …… .",
-      "options": [
-        "skilling",
-        "skills",
-        "skill",
-        "skilled"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 11, H1",
+      "audio": "hw/audio/STM-L11-H1.mp3",
+      "script": "[0:00] Rubric: Lecture Eleven. Homework listening. You will hear an editor's proofreading checklist. Listen, then choose the best answer for each question.\n\n[0:12] Instructor: Before you send any piece of writing, proofread it. Not once... in passes.\n\n[0:20] Instructor: First, read it backwards, sentence by sentence. Why? Because your brain stops seeing the story and starts seeing the words.\n\n[0:30] Instructor: Second, check every verb. Does it agree with its subject? Is the tense right for the time you mean?\n\n[0:39] Instructor: Third, check numbers and names slowly, one by one. A single wrong digit can change the whole meaning.\n\n[0:48] Instructor: Then... rest your eyes. Walk away, drink some water, and come back. A fresh eye catches what a tired eye forgives.\n\n[0:58] Instructor: And remember the most important step of all: read the final version aloud. If you stumble over a sentence, your reader will stumble too.",
+      "questions": [
+        {
+          "stem": "What is the first step in the checklist?",
+          "options": [
+            "Check the verbs",
+            "Rest your eyes",
+            "Read the text backwards",
+            "Check the numbers"
+          ],
+          "correct": 2,
+          "explanation": "(Detail) What is the first step in the checklist?",
+          "type": "detail"
+        },
+        {
+          "stem": "What should you do after checking numbers and names?",
+          "options": [
+            "Send the writing at once",
+            "Rest your eyes, then come back",
+            "Read it backwards again",
+            "Change every verb"
+          ],
+          "correct": 1,
+          "explanation": "(Next action) What should you do after checking numbers and names?",
+          "type": "prediction"
+        },
+        {
+          "stem": "What is the main idea of the checklist?",
+          "options": [
+            "Good writers never make mistakes.",
+            "Numbers are the only thing to check.",
+            "Writing should always be short.",
+            "Proofreading works best in separate passes with fresh eyes."
+          ],
+          "correct": 3,
+          "explanation": "(Main idea) What is the main idea of the checklist?",
+          "type": "gist"
+        }
+      ]
     },
     {
-      "stem": "She is smart, kind, and …… .",
-      "options": [
-        "honestness",
-        "honest",
-        "honesty",
-        "honestly"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "They decided to stay and …… .",
-      "options": [
-        "rest",
-        "rested",
-        "to rest",
-        "resting"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'respond' means ...",
-      "options": [
-        "to react",
-        "to ignore",
-        "to repeat",
-        "to stop"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'persist' is closest in meaning to ...",
-      "options": [
-        "to continue",
-        "to fail",
-        "to begin",
-        "to stop"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "She can sing, and he can too. The omitted word is …",
-      "options": [
-        "None of the above",
-        "sing",
-        "dance",
-        "play"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Ellipsis …",
-      "options": [
-        "adds words",
-        "changes the topic",
-        "None of the above",
-        "omits understood words"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "… shows …",
-      "options": [
-        "an unfinished thought",
-        "a question",
-        "a title",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "How many dots in an ellipsis?",
-      "options": [
-        "1",
-        "None of the above",
-        "3",
-        "2"
-      ],
-      "correct": 2,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "She likes …… and swimming.",
-      "options": [
-        "read",
-        "reads",
-        "reading",
-        "to read"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 11, H2",
+      "audio": "hw/audio/STM-L11-H2.mp3",
+      "script": "[0:00] Rubric: Lecture Eleven. Homework listening. You will hear an interview with a magazine editor. Listen, then choose the best answer for each question.\n\n[0:12] Karim: Nawal, you edit a magazine. What mistakes do you see again and again?\n\n[0:19] Nawal: Oh, three old friends. First, writers change tense in the middle of a story. She walks in, and then she sat down. The reader trips.\n\n[0:31] Karim: And the second?\n\n[0:34] Nawal: Subject and verb that do not agree. The list of names are long. No... the list is long. The nearest word steals the verb.\n\n[0:45] Karim: Hmm, that one catches me too. And third?\n\n[0:50] Nawal: Beautiful sentences with no verb at all. Fragments. Writers hear the rhythm in their heads and forget the grammar on the page.\n\n[1:00] Karim: So why do good writers make these mistakes?\n\n[1:05] Nawal: Because they are thinking about ideas, not endings. That is not carelessness... it is exactly why editors exist.",
+      "questions": [
+        {
+          "stem": "What does Nawal mainly talk about?",
+          "options": [
+            "Three common writing mistakes and why they happen",
+            "How to start a magazine",
+            "Her favourite writers",
+            "How readers choose stories"
+          ],
+          "correct": 0,
+          "explanation": "(Main idea) What does Nawal mainly talk about?",
+          "type": "gist"
+        },
+        {
+          "stem": "Which sentence does Nawal correct?",
+          "options": [
+            "The list of names are long.",
+            "She walks in quickly.",
+            "The reader trips.",
+            "Beautiful sentences are short."
+          ],
+          "correct": 0,
+          "explanation": "(Detail) Which sentence does Nawal correct?",
+          "type": "detail"
+        },
+        {
+          "stem": "Why do good writers make these mistakes, according to Nawal?",
+          "options": [
+            "They do not care about readers.",
+            "They write only for magazines.",
+            "They are thinking about ideas, not grammar endings.",
+            "They never read their work."
+          ],
+          "correct": 2,
+          "explanation": "(Inference) Why do good writers make these mistakes, according to Nawal?",
+          "type": "inference"
+        }
+      ]
     }
   ]
 }

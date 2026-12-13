@@ -2,117 +2,97 @@
   "id": "hw_unit05",
   "unit": "unit05",
   "title": "Obesity & Environment",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "السمنة والبيئة",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "If they had arrived early, they …… the beginning.",
-      "options": [
-        "saw",
-        "see",
-        "would have seen",
-        "would see"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 05, H1",
+      "audio": "hw/audio/STM-L05-H1.mp3",
+      "script": "Rubric: Lecture Five. Homework listening. You will hear an interview with a researcher. Listen, then choose the best answer for each question.\n\nKarim: Doctor Adam, your study looked at sleep and grades. What did you expect to find?\n\nAdam: We expected one simple thing: students who sleep eight hours get the best grades. Simple... and wrong, in fact.\n\nKarim: Wrong? Really? What did you find, then?\n\nAdam: Regular sleep mattered more. Students who slept and woke at the same time every day remembered more, even with seven hours.\n\nKarim: So, before an exam, a long night of study is not the answer?\n\nAdam: Exactly. Study, then sleep at your normal time. Your brain will be fine, and your memory will thank you.",
+      "questions": [
+        {
+          "stem": "What did the study find?",
+          "options": [
+            "Eight hours of sleep is best",
+            "Regular sleep times matter more than long sleep",
+            "Students should study all night",
+            "Grades do not depend on sleep"
+          ],
+          "correct": 1,
+          "explanation": "النوم المنتظم في مواعيد ثابتة أهم من النوم الطويل وحده. | Evidence: \"Regular sleep mattered more.\"",
+          "type": "gist"
+        },
+        {
+          "stem": "What should a student do the night before an exam?",
+          "options": [
+            "Study all night",
+            "Sleep at the normal time after studying",
+            "Sleep eighteen hours",
+            "Wake up earlier than usual"
+          ],
+          "correct": 1,
+          "explanation": "يدرس ثم ينام في وقته المعتاد، فالذاكرة تستفيد من الانتظام. | Evidence: \"Study, then sleep at your normal time.\"",
+          "type": "inference"
+        },
+        {
+          "stem": "How many hours did the regular sleepers in the example sleep?",
+          "options": [
+            "Eight hours",
+            "Seven hours",
+            "Eighteen hours",
+            "Five hours"
+          ],
+          "correct": 1,
+          "explanation": "حتى مع سبع ساعات تذكّروا أكثر بفضل الانتظام، لا ثماني ساعات. | Evidence: \"even with seven hours.\"",
+          "type": "detail"
+        }
+      ]
     },
     {
-      "stem": "I …… you if I had known you were sick.",
-      "options": [
-        "would have visited",
-        "would visit",
-        "visited",
-        "visit"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "If he had driven carefully, the accident …… happened.",
-      "options": [
-        "wouldn't have",
-        "wouldn't",
-        "won't have",
-        "didn't"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'sugary' means ...",
-      "options": [
-        "bitter",
-        "containing sugar",
-        "salty",
-        "sour"
-      ],
-      "correct": 1,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'overweight' means ...",
-      "options": [
-        "tall",
-        "too thin",
-        "too heavy",
-        "average"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The plan is cheap. ………, it is safe.",
-      "options": [
-        "Moreover",
-        "However",
-        "Therefore",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "“In addition” shows …",
-      "options": [
-        "contrast",
-        "result",
-        "None of the above",
-        "addition"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which ends a statement?",
-      "options": [
-        ".",
-        "?",
-        "!",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "A period ends a …",
-      "options": [
-        "None of the above",
-        "statement",
-        "question",
-        "title"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "If you had studied, you …… passed.",
-      "options": [
-        "would",
-        "will have",
-        "had",
-        "would have"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 05, H2",
+      "audio": "hw/audio/STM-L05-H2.mp3",
+      "script": "Rubric: Lecture Five. Homework listening. You will hear safety instructions in a school laboratory. Listen, then choose the best answer for each question.\n\nInstructor: Good morning. Before we touch anything, listen to the safety steps. First, tie back long hair and roll up your sleeves.\n\nInstructor: Then, put on your safety goggles. Yes, even for this easy experiment. Goggles first, always.\n\nInstructor: Next, check your table. If a bottle has no label, do not open it. Call me, and I will check it with you.\n\nInstructor: And finally, the step students forget: wash your hands for fifteen seconds after the experiment, before you eat or touch your face.\n\nInstructor: Follow these steps, and you will be fine. Now, goggles on, please.",
+      "questions": [
+        {
+          "stem": "What must students do first?",
+          "options": [
+            "Put on goggles",
+            "Tie back long hair and roll up sleeves",
+            "Wash their hands",
+            "Open the bottles"
+          ],
+          "correct": 1,
+          "explanation": "الخطوة الأولى ربط الشعر الطويل ورفع الأكمام، قبل النظارات. | Evidence: \"First, tie back long hair and roll up your sleeves.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "What should a student do with an unlabelled bottle?",
+          "options": [
+            "Open it carefully",
+            "Not open it and call the instructor",
+            "Wash it",
+            "Give it to a friend"
+          ],
+          "correct": 1,
+          "explanation": "لا يفتحها، بل ينادي المعلمة لتفحصها معه. | Evidence: \"If a bottle has no label, do not open it. Call me\"",
+          "type": "prediction"
+        },
+        {
+          "stem": "Why does the instructor repeat the hand-washing step?",
+          "options": [
+            "It is the step students usually forget",
+            "It takes fifteen minutes",
+            "It is the first step",
+            "She wants them to eat"
+          ],
+          "correct": 0,
+          "explanation": "تكررها لأنها الخطوة التي ينساها الطلاب عادة. | Evidence: \"the step students forget: wash your hands for fifteen seconds\"",
+          "type": "inference"
+        }
+      ]
     }
   ]
 }

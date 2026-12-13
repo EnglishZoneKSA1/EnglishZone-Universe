@@ -2,117 +2,97 @@
   "id": "hw_unit12",
   "unit": "unit12",
   "title": "Matryoshka",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "الدمية الروسية",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "He …… have left early; his car is gone.",
-      "options": [
-        "can't",
-        "should",
-        "would",
-        "must"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 12, H1",
+      "audio": "hw/audio/STM-L12-H1.mp3",
+      "script": "[0:00] Rubric: Lecture Twelve. Homework listening. You will hear two colleagues dividing a workshop budget. Listen, then choose the best answer for each question.\n\n[0:12] Maya: Right, Khalid, we have nine hundred riyals for the workshop. Three items: printing, refreshments, and prizes.\n\n[0:22] Khalid: Printing first. The booklets will cost four hundred and fifty.\n\n[0:28] Maya: Four hundred and fifty? That is half the budget! The cheaper printer quoted three hundred and fifty.\n\n[0:36] Khalid: Hmm... three fifty. Is their quality good enough?\n\n[0:42] Maya: It is. I saw a sample yesterday. So printing, three hundred and fifty. Refreshments?\n\n[0:50] Khalid: Two hundred and fifty for coffee and sandwiches. Not two fifteen, two fifty.\n\n[0:58] Maya: Agreed. Then prizes get what is left. Nine hundred, minus three fifty, minus two fifty... three hundred.\n\n[1:08] Khalid: Three hundred for prizes. That actually works. Shall I book the cheaper printer today?\n\n[1:14] Maya: Yes, please. And I will order the refreshments. Deal?\n\n[1:19] Khalid: Deal.",
+      "questions": [
+        {
+          "stem": "How much money is left for prizes?",
+          "options": [
+            "250 riyals",
+            "350 riyals",
+            "450 riyals",
+            "300 riyals"
+          ],
+          "correct": 3,
+          "explanation": "(Numbers/times) How much money is left for prizes?",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "Why does Maya trust the cheaper printer?",
+          "options": [
+            "Khalid recommended it.",
+            "It is near the office.",
+            "She saw a sample of their work.",
+            "It prints faster."
+          ],
+          "correct": 2,
+          "explanation": "(Detail) Why does Maya trust the cheaper printer?",
+          "type": "detail"
+        },
+        {
+          "stem": "What will Khalid do today?",
+          "options": [
+            "Order the refreshments",
+            "Book the cheaper printer",
+            "Buy the prizes",
+            "Print the booklets himself"
+          ],
+          "correct": 1,
+          "explanation": "(Next action) What will Khalid do today?",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "They …… have arrived yet — it's too early.",
-      "options": [
-        "may",
-        "could",
-        "can't",
-        "must"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "She looks tired — she …… have slept late.",
-      "options": [
-        "can't",
-        "mustn't",
-        "shouldn't",
-        "might"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'folk' means ...",
-      "options": [
-        "foreign",
-        "traditional/popular",
-        "modern",
-        "expensive"
-      ],
-      "correct": 1,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'metaphor' refers to ...",
-      "options": [
-        "a type of painting",
-        "a tool",
-        "a name",
-        "a comparison"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "She likes reading, writing, and ……",
-      "options": [
-        "None of the above",
-        "swimming",
-        "to swim",
-        "swim"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Parallel structure means …",
-      "options": [
-        "None of the above",
-        "same form",
-        "different forms",
-        "longer words"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Parentheses add …",
-      "options": [
-        "a question",
-        "None of the above",
-        "extra information",
-        "the main idea"
-      ],
-      "correct": 2,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "Which is a parenthesis?",
-      "options": [
-        "( )",
-        "-",
-        ":",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "The lights are on — he …… be home.",
-      "options": [
-        "must",
-        "might",
-        "can't",
-        "should"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 12, H2",
+      "audio": "hw/audio/STM-L12-H2.mp3",
+      "script": "[0:00] Rubric: Lecture Twelve. Homework listening. You will hear a workplace announcement. Listen, then choose the best answer for each question.\n\n[0:11] Announcer: Attention, please. This is an announcement for all office staff.\n\n[0:17] Announcer: From Monday, the morning shift begins at seven thirty, not eight. The evening shift still ends at nine fifteen.\n\n[0:26] Announcer: If you want overtime this week, please sign the list in Room Six before five o'clock on Thursday. After five, the list closes.\n\n[0:37] Announcer: I repeat: overtime sign-up closes at five o'clock on Thursday.\n\n[0:44] Announcer: Finally, the canteen will be closed for repairs on Wednesday and Thursday. Please bring your lunch, or use the cafe across the street.\n\n[0:55] Announcer: Thank you for listening, and have a good working day.",
+      "questions": [
+        {
+          "stem": "What time does the morning shift begin from Monday?",
+          "options": [
+            "7:15",
+            "8:00",
+            "7:30",
+            "9:15"
+          ],
+          "correct": 2,
+          "explanation": "(Numbers/times) What time does the morning shift begin from Monday?",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "Why will the canteen be closed?",
+          "options": [
+            "For repairs",
+            "For a staff party",
+            "Because of a holiday",
+            "For cleaning the street"
+          ],
+          "correct": 0,
+          "explanation": "(Detail) Why will the canteen be closed?",
+          "type": "detail"
+        },
+        {
+          "stem": "What must staff who want overtime do?",
+          "options": [
+            "Bring their lunch on Thursday",
+            "Work the morning shift",
+            "Call the canteen",
+            "Sign the list in Room Six before five o'clock on Thursday"
+          ],
+          "correct": 3,
+          "explanation": "(Next action) What must staff who want overtime do?",
+          "type": "prediction"
+        }
+      ]
     }
   ]
 }

@@ -2,117 +2,97 @@
   "id": "hw_unit03",
   "unit": "unit03",
   "title": "Canada",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "كندا",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "We …… the trip if the weather is bad.",
-      "options": [
-        "cancelled",
-        "cancelling",
-        "will cancel",
-        "cancel"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 03, H1",
+      "audio": "hw/audio/STM-L03-H1.mp3",
+      "script": "Rubric: Lecture Three. Homework listening. You will hear a phone call to a dentist's clinic. Listen, then choose the best answer for each question.\n\nReceptionist: Good morning, Smile Clinic. How can I help you?\n\nRana: Hello. I have an appointment on Tuesday at nine fifty, but I need to move it, please. I have an exam that morning.\n\nReceptionist: Of course. Let me check... I can offer Thursday at nine fifteen, or Thursday at eleven.\n\nRana: Hmm, eleven is too late for my class. Nine fifteen is fine for me.\n\nReceptionist: Perfect. So we are moving you from Tuesday nine fifty to Thursday nine fifteen. Please arrive ten minutes early.\n\nRana: Thursday, nine fifteen. Thank you so much!\n\nReceptionist: You're welcome, Rana. See you on Thursday.",
+      "questions": [
+        {
+          "stem": "What is Rana's new appointment time?",
+          "options": [
+            "Tuesday at 9:50",
+            "Thursday at 9:15",
+            "Thursday at 11:00",
+            "Tuesday at 9:15"
+          ],
+          "correct": 1,
+          "explanation": "فخ nine fifteen/nine fifty ويومان: الموعد الجديد الخميس تسعة وربع. | Evidence: \"moving you from Tuesday nine fifty to Thursday nine fifteen.\"",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "Why does Rana need to move the appointment?",
+          "options": [
+            "She has an exam on Tuesday morning",
+            "She has a class at eleven",
+            "The clinic is closed",
+            "She feels fine"
+          ],
+          "correct": 0,
+          "explanation": "عندها امتحان صباح الثلاثاء، وهو موعدها الأصلي. | Evidence: \"I have an exam that morning.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "What should Rana do on Thursday?",
+          "options": [
+            "Arrive ten minutes early",
+            "Call the clinic again",
+            "Bring her exam",
+            "Arrive at eleven"
+          ],
+          "correct": 0,
+          "explanation": "طلب منها الحضور قبل الموعد بعشر دقائق. | Evidence: \"Please arrive ten minutes early.\"",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "If the train …… on time, we will arrive before noon.",
-      "options": [
-        "will come",
-        "came",
-        "coming",
-        "comes"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "He will not come unless you …… him.",
-      "options": [
-        "invited",
-        "inviting",
-        "invite",
-        "will invite"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'diversity' means ...",
-      "options": [
-        "population",
-        "language",
-        "sameness",
-        "variety"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'independent' means ...",
-      "options": [
-        "ruled by another country",
-        "free and self-governing",
-        "bilingual",
-        "crowded"
-      ],
-      "correct": 1,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The topic sentence is usually …",
-      "options": [
-        "at the beginning",
-        "at the end",
-        "in the middle",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "It states …",
-      "options": [
-        "an example",
-        "a price",
-        "None of the above",
-        "the main idea"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "She bought three things …… bread, milk, and eggs.",
-      "options": [
-        ",",
-        "None of the above",
-        ":",
-        ";"
-      ],
-      "correct": 2,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "A colon introduces …",
-      "options": [
-        "None of the above",
-        "a list or explanation",
-        "a question",
-        "a title"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "If it rains tomorrow, we …… at home.",
-      "options": [
-        "will stay",
-        "stayed",
-        "stay",
-        "staying"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 03, H2",
+      "audio": "hw/audio/STM-L03-H2.mp3",
+      "script": "Rubric: Lecture Three. Homework listening. You will hear an interview with an athlete. Listen, then choose the best answer for each question.\n\nKarim: Dina, you run for your city team now. How did you start?\n\nDina: Honestly? I used to hate running! At school, I always came last. Then a teacher told me: just run for ten minutes. So I did.\n\nKarim: And now?\n\nDina: Now I train five days a week. On Fridays, I run fifteen kilometres with my team. It is hard, but I love the quiet mornings.\n\nKarim: What is your next goal?\n\nDina: Next month, I am racing in the national final. I do not need to win. I just want to finish feeling fine, and proud.",
+      "questions": [
+        {
+          "stem": "How often does Dina train now?",
+          "options": [
+            "Ten minutes a day",
+            "Five days a week",
+            "Fifteen days a month",
+            "Only on Fridays"
+          ],
+          "correct": 1,
+          "explanation": "روتينها الحالي خمسة أيام أسبوعيًا، وخمسة عشر كيلومترًا يوم الجمعة. | Evidence: \"Now I train five days a week.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "How has Dina's attitude to running changed?",
+          "options": [
+            "She still hates it",
+            "She went from hating it to loving the training",
+            "She only runs for her teacher",
+            "She wants to stop after the final"
+          ],
+          "correct": 1,
+          "explanation": "كانت تكره الجري وتأتي أخيرة، والآن تحب صباحات التدريب الهادئة. | Evidence: \"I used to hate running! ... I love the quiet mornings.\"",
+          "type": "inference"
+        },
+        {
+          "stem": "What is the interview mainly about?",
+          "options": [
+            "Winning a national final",
+            "How Dina's running life has changed and her next goal",
+            "Running at school",
+            "Training on Fridays"
+          ],
+          "correct": 1,
+          "explanation": "المقابلة تتبع تحولها من البداية إلى الروتين الحالي ثم هدفها القادم. | Evidence: \"How did you start? ... What is your next goal?\"",
+          "type": "gist"
+        }
+      ]
     }
   ]
 }

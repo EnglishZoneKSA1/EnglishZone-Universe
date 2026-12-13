@@ -2,117 +2,97 @@
   "id": "hw_unit04",
   "unit": "unit04",
   "title": "Sleep Studies",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "دراسات النوم",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "If he were taller, he …… basketball.",
-      "options": [
-        "would play",
-        "plays",
-        "played",
-        "will play"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 04, H1",
+      "audio": "hw/audio/STM-L04-H1.mp3",
+      "script": "Rubric: Lecture Four. Homework listening. Listen to a conversation in a pharmacy, then choose the best answer for each question.\n\nSami: Excuse me... I don't feel well. My throat hurts, and I keep coughing at night.\n\nPharmacist: I'm sorry to hear that. Do you have a fever, or is it only your throat?\n\nSami: No fever, I think. Just the cough. My stomach is fine.\n\nPharmacist: Then take these tablets. One tablet, twice a day, after food. Not two tablets at once.\n\nSami: One tablet, twice a day. For how long?\n\nPharmacist: For three days. Drink warm water, and if the cough stays after three days, please see a doctor.",
+      "questions": [
+        {
+          "stem": "What is Sami's problem?",
+          "options": [
+            "A fever and stomach pain",
+            "A sore throat and a cough at night",
+            "A headache",
+            "He cannot sleep"
+          ],
+          "correct": 1,
+          "explanation": "حلق يؤلمه وسعال ليلي، دون حرارة ومعدته بخير. | Evidence: \"My throat hurts, and I keep coughing at night... No fever\"",
+          "type": "detail"
+        },
+        {
+          "stem": "How should Sami take the tablets?",
+          "options": [
+            "Two tablets at once",
+            "One tablet twice a day after food",
+            "One tablet for three weeks",
+            "Twice a day before food"
+          ],
+          "correct": 1,
+          "explanation": "فخ twice/two: قرص واحد مرتين يوميًا بعد الطعام، لا قرصان دفعة واحدة. | Evidence: \"One tablet, twice a day, after food. Not two tablets at once.\"",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "What should Sami do if the cough continues after three days?",
+          "options": [
+            "Take more tablets",
+            "See a doctor",
+            "Drink cold water",
+            "Stop eating"
+          ],
+          "correct": 1,
+          "explanation": "إن بقي السعال بعد ثلاثة أيام فعليه مراجعة الطبيب. | Evidence: \"if the cough stays after three days, please see a doctor.\"",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "What …… you do if you won the prize?",
-      "options": [
-        "do",
-        "did",
-        "would",
-        "will"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "If I …… you, I would accept the offer.",
-      "options": [
-        "be",
-        "were",
-        "am",
-        "was"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'vital' means ...",
-      "options": [
-        "harmful",
-        "unimportant",
-        "essential",
-        "optional"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'passive' is closest in meaning to ...",
-      "options": [
-        "active",
-        "inactive",
-        "violent",
-        "fast"
-      ],
-      "correct": 1,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "Supporting details …",
-      "options": [
-        "repeat the title",
-        "None of the above",
-        "explain the main idea",
-        "change the topic"
-      ],
-      "correct": 2,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "“For example” introduces …",
-      "options": [
-        "a detail",
-        "the conclusion",
-        "a new topic",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "This is ……… bag.",
-      "options": [
-        "Sara",
-        "Sara's",
-        "Saras",
-        "None of the above"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "'s shows …",
-      "options": [
-        "a plural",
-        "a question",
-        "None of the above",
-        "possession"
-      ],
-      "correct": 3,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "If I …… rich, I would travel the world.",
-      "options": [
-        "were",
-        "was",
-        "am",
-        "be"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 04, H2",
+      "audio": "hw/audio/STM-L04-H2.mp3",
+      "script": "Rubric: Lecture Four. Homework listening. You will hear an announcement in a clinic. Listen, then choose the best answer for each question.\n\nAnnouncer: Good morning. Ticket number forty-two, please go to Room Four. Ticket forty-two, Room Four.\n\nAnnouncer: We are sorry: Doctor Hani is delayed by fifteen minutes. His patients, please wait near the pharmacy.\n\nAnnouncer: Patients for Room Four, please listen: from now on, go to Room Fourteen, at the end of the hall. Room Fourteen, not Room Four.\n\nAnnouncer: Ticket twenty-four, your medicine is ready at the pharmacy window. Thank you for waiting.",
+      "questions": [
+        {
+          "stem": "Which ticket should go to Room Four first?",
+          "options": [
+            "Ticket twenty-four",
+            "Ticket forty-two",
+            "Ticket fourteen",
+            "Ticket fifteen"
+          ],
+          "correct": 1,
+          "explanation": "فخ forty-two/twenty-four: التذكرة اثنان وأربعون إلى الغرفة أربعة أولًا. | Evidence: \"Ticket number forty-two, please go to Room Four.\"",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "Why must Doctor Hani's patients wait?",
+          "options": [
+            "He is at the pharmacy",
+            "He is delayed by fifteen minutes",
+            "His room moved",
+            "Their medicine is ready"
+          ],
+          "correct": 1,
+          "explanation": "الطبيب متأخر خمس عشرة دقيقة، فينتظر مرضاه قرب الصيدلية. | Evidence: \"Doctor Hani is delayed by fifteen minutes.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "Where should Room Four patients go now?",
+          "options": [
+            "Room Fourteen at the end of the hall",
+            "The pharmacy window",
+            "Room Forty",
+            "Home"
+          ],
+          "correct": 0,
+          "explanation": "أعيد توجيههم إلى الغرفة أربعة عشر في نهاية الممر. | Evidence: \"go to Room Fourteen, at the end of the hall.\"",
+          "type": "prediction"
+        }
+      ]
     }
   ]
 }

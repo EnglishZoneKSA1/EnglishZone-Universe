@@ -2,117 +2,97 @@
   "id": "hw_unit18",
   "unit": "unit18",
   "title": "Ancient Egypt",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "مصر القديمة",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "She wishes she …… taller.",
-      "options": [
-        "were",
-        "is",
-        "be",
-        "being"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 18, H1",
+      "audio": "hw/audio/STM-L18-H1.mp3",
+      "script": "Rubric: Lecture Eighteen. Homework listening. Listen to two colleagues talking in an office, then choose the best answer for each question.\n\nMaya: Khalid, the manager asked me to pass on a message. The team meeting has moved to Room Four.\n\nKhalid: Room Four, okay. Did she say why?\n\nMaya: She said the usual room was being painted. And she asked everyone to bring the sales file, printed, not on a laptop.\n\nKhalid: Printed. Got it. Anything else?\n\nMaya: Well... she mentioned a deadline for the report. I think she said Thursday, but honestly, it might have been Tuesday. I'm not sure.\n\nKhalid: Hmm, that's a big difference. I'll ask her myself before lunch, to be safe.\n\nMaya: Please do. I'd rather admit I'm unsure than give you the wrong day.\n\nKhalid: That's exactly why I trust your messages, Maya.",
+      "questions": [
+        {
+          "stem": "Why has the meeting moved to Room Four?",
+          "options": [
+            "The manager prefers it",
+            "The usual room is being painted",
+            "Room Four is larger",
+            "The laptops are there"
+          ],
+          "correct": 1,
+          "explanation": "(detail) — الشرح: الغرفة المعتادة تُدهن.",
+          "type": "detail"
+        },
+        {
+          "stem": "Which part of the message is Maya unsure about?",
+          "options": [
+            "The room number",
+            "The sales file",
+            "The report deadline day",
+            "The reason for moving"
+          ],
+          "correct": 2,
+          "explanation": "(inference) — الشرح: غير متأكدة: الخميس أم الثلاثاء.",
+          "type": "inference"
+        },
+        {
+          "stem": "What will Khalid do?",
+          "options": [
+            "Print the file only",
+            "Ask the manager about the deadline",
+            "Move the meeting back",
+            "Wait until Thursday"
+          ],
+          "correct": 1,
+          "explanation": "(next action) — الشرح: سيسأل المديرة بنفسه قبل الغداء.",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "They wish they …… the house last year.",
-      "options": [
-        "buys",
-        "had bought",
-        "bought",
-        "buy"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "I wish it …… raining.",
-      "options": [
-        "isn't",
-        "doesn't",
-        "wasn't",
-        "weren't"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'remarkable' means ...",
-      "options": [
-        "small",
-        "ordinary",
-        "extraordinary",
-        "boring"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'preserve' means ...",
-      "options": [
-        "to keep safe",
-        "to destroy",
-        "to bury",
-        "to forget"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "Which is an opinion?",
-      "options": [
-        "Water boils at 100°C",
-        "Tea is the best drink,",
-        "None of the above",
-        "Tea is the best drink"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "A fact can be …",
-      "options": [
-        "argued",
-        "imagined",
-        "None of the above",
-        "proved"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "May 5 2026",
-        "May 5, 2026",
-        "May 5, 2026,",
-        "None of the above"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "The comma is between …",
-      "options": [
-        "two names",
-        "None of the above",
-        "day and year",
-        "month and day"
-      ],
-      "correct": 2,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "I wish I …… more money.",
-      "options": [
-        "having",
-        "had",
-        "have",
-        "has"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 18, H2",
+      "audio": "hw/audio/STM-L18-H2.mp3",
+      "script": "Rubric: Lecture Eighteen. Homework listening. Listen to a school announcement, then choose the best answer for each question.\n\nAnnouncer: Good morning, students. Please listen carefully to a timetable change.\n\nAnnouncer: Today's science lesson will be in the laboratory, Room Twenty-Two, not in your usual classroom.\n\nAnnouncer: The lesson will start at ten fifteen, fifteen minutes later than usual.\n\nAnnouncer: The principal asked every student to bring a notebook and to arrive quietly, because another class is taking a test nearby.\n\nAnnouncer: She also reminded you that phones must stay in your bags inside the laboratory.\n\nAnnouncer: So remember: laboratory, Room Twenty-Two, ten fifteen, notebook in hand. Thank you.",
+      "questions": [
+        {
+          "stem": "Where will today's science lesson be?",
+          "options": [
+            "In the usual classroom",
+            "In the laboratory, Room 22",
+            "In Room 12",
+            "In the library"
+          ],
+          "correct": 1,
+          "explanation": "(detail) — الشرح: المختبر غرفة 22 لا الفصل المعتاد.",
+          "type": "detail"
+        },
+        {
+          "stem": "What did the principal ask students to do?",
+          "options": [
+            "Bring phones to the laboratory",
+            "Bring a notebook and arrive quietly",
+            "Take a test nearby",
+            "Arrive fifteen minutes early"
+          ],
+          "correct": 1,
+          "explanation": "(next action) — الشرح: دفتر ووصول هادئ لأن فصلًا يختبر قريبًا.",
+          "type": "prediction"
+        },
+        {
+          "stem": "When will the lesson start?",
+          "options": [
+            "10:00",
+            "10:15",
+            "10:50",
+            "11:15"
+          ],
+          "correct": 1,
+          "explanation": "(numbers/times) — الشرح: 10:15، بعد المعتاد بـ15 دقيقة.",
+          "type": "detail/numbers"
+        }
+      ]
     }
   ]
 }

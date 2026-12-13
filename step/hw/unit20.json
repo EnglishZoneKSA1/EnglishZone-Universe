@@ -2,117 +2,97 @@
   "id": "hw_unit20",
   "unit": "unit20",
   "title": "The Power of Music",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "قوة الموسيقى",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "The man …… car is red is my uncle.",
-      "options": [
-        "which",
-        "where",
-        "whose",
-        "who"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 20, H1",
+      "audio": "hw/audio/STM-L20-H1.mp3",
+      "script": "Rubric: Lecture Twenty. Homework listening. Listen to a pre-test checklist, then choose the best answer for each question.\n\nInstructor: The evening before the test, do three small things. First, lay out your ID card and your test ticket where you can see them.\n\nInstructor: Second, prepare your clothes and your bag. Decisions are tiring; make them early.\n\nInstructor: Third, stop studying by nine o'clock. A tired brain forgets what a rested brain remembers.\n\nInstructor: On the morning of the test, eat a normal breakfast. Nothing strange, nothing heavy.\n\nInstructor: Leave home early enough to arrive thirty minutes before the start. Calm is a strategy, not a luxury.\n\nInstructor: And remember: one hard question is only one question. Mark it, move on, and protect your time.",
+      "questions": [
+        {
+          "stem": "What should students stop doing by nine o'clock?",
+          "options": [
+            "Eating",
+            "Studying",
+            "Sleeping",
+            "Packing"
+          ],
+          "correct": 1,
+          "explanation": "(detail) — الشرح: يتوقف عن المذاكرة 9 مساءً ليرتاح الدماغ.",
+          "type": "detail"
+        },
+        {
+          "stem": "When should students arrive at the test centre?",
+          "options": [
+            "At the start time",
+            "Thirty minutes before the start",
+            "One hour after breakfast",
+            "The evening before"
+          ],
+          "correct": 1,
+          "explanation": "(next action) — الشرح: قبل البدء بـ30 دقيقة.",
+          "type": "prediction"
+        },
+        {
+          "stem": "What is the main purpose of the checklist?",
+          "options": [
+            "To teach grammar",
+            "To help students arrive calm and prepared",
+            "To describe the test rooms",
+            "To sell a course"
+          ],
+          "correct": 1,
+          "explanation": "(main idea) — الشرح: الوصول هادئًا ومستعدًا.",
+          "type": "gist"
+        }
+      ]
     },
     {
-      "stem": "She enjoys …… and wants …… more.",
-      "options": [
-        "reading / read",
-        "reading / to read",
-        "to read / reading",
-        "read / read"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "He looks exhausted — he …… have worked all night.",
-      "options": [
-        "would",
-        "must",
-        "can't",
-        "should"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'distract' means ...",
-      "options": [
-        "to teach",
-        "to sleep",
-        "to take attention away",
-        "to help focus"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'mood' means ...",
-      "options": [
-        "a feeling or state of mind",
-        "a type of music",
-        "a study",
-        "a chart"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "Which is coherent?",
-      "options": [
-        "However, first, in short, then",
-        "First then however in short",
-        "None of the above",
-        "First, then, however, in short"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Cohesion uses …",
-      "options": [
-        "None of the above",
-        "pronouns and connectors",
-        "only numbers",
-        "only titles"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is fully correct?",
-      "options": [
-        "Did he finish, or didn't he",
-        "None of the above",
-        "Did he finish or didnt he.",
-        "Did he finish, or didn't he?"
-      ],
-      "correct": 3,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "Which three marks are checked?",
-      "options": [
-        "None of the above",
-        "end mark, comma, apostrophe",
-        "colon, dash, hyphen",
-        "brackets, slash, ellipsis"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "If I …… known, I would have come.",
-      "options": [
-        "had",
-        "have",
-        "has",
-        "having"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 20, H2",
+      "audio": "hw/audio/STM-L20-H2.mp3",
+      "script": "Rubric: Lecture Twenty. Homework listening. Listen to an interview with a successful candidate, then choose the best answer for each question.\n\nKarim: Noura, congratulations on your result. What routine actually worked for you?\n\nNoura: Thank you. Honestly, small daily sessions. Forty minutes every morning, before my phone, before everything.\n\nKarim: Forty minutes. And what did you do in that time?\n\nNoura: One listening track, then I read its script and marked the words I had missed. Hearing, then seeing. That fixed my ears.\n\nKarim: And the mistake you stopped making?\n\nNoura: Studying only the night before a practice test. It felt productive, but I remembered almost nothing.\n\nKarim: So, daily and small beats rare and huge?\n\nNoura: Every time. And sleep. Sleep is part of studying, not a reward after it.",
+      "questions": [
+        {
+          "stem": "What is Noura's main advice?",
+          "options": [
+            "Study all night",
+            "Small daily sessions work best",
+            "Avoid listening tracks",
+            "Use your phone first"
+          ],
+          "correct": 1,
+          "explanation": "(main idea) — الشرح: جلسات يومية صغيرة تنتصر.",
+          "type": "gist"
+        },
+        {
+          "stem": "What did Noura do after each listening track?",
+          "options": [
+            "Took a nap",
+            "Read the script and marked missed words",
+            "Did a grammar test",
+            "Called a friend"
+          ],
+          "correct": 1,
+          "explanation": "(detail) — الشرح: تقرأ النص وتعلّم الكلمات الفائتة.",
+          "type": "detail"
+        },
+        {
+          "stem": "Why did night-before studying fail her?",
+          "options": [
+            "It was too easy",
+            "She remembered almost nothing from it",
+            "It cost too much",
+            "Karim advised against it"
+          ],
+          "correct": 1,
+          "explanation": "(inference) — الشرح: بدا منتجًا لكنها لم تتذكر شيئًا تقريبًا.",
+          "type": "inference"
+        }
+      ]
     }
   ]
 }

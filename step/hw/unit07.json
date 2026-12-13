@@ -2,117 +2,97 @@
   "id": "hw_unit07",
   "unit": "unit07",
   "title": "Immigration",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "الهجرة",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "This bridge …… in 1990.",
-      "options": [
-        "built",
-        "is built",
-        "builds",
-        "was built"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 07, H1",
+      "audio": "hw/audio/STM-L07-H1.mp3",
+      "script": "Rubric: Lecture Seven. Homework listening. You will hear a phone call about changing a train ticket. Listen, then choose the best answer for each question.\n\nAgent: Good morning, City Rail. How can I help you?\n\nKhalid: Hello. I have a ticket for the eight fifteen train, but my meeting has moved. Can I change it to the ten forty?\n\nAgent: Let me check... Yes, there are seats on the ten forty. If you exchange the ticket, the fee is fifteen riyals, not fifty.\n\nKhalid: Fifteen, okay. And if I cancel instead? Do I get all my money back?\n\nAgent: If you cancel today, you receive half the price back. If you exchange, you keep the full ticket and pay only the fee.\n\nKhalid: Then exchanging is better. Please change it to ten forty.\n\nAgent: Done. Your new train leaves at ten forty, seat fourteen. Please arrive twenty minutes early.\n\nKhalid: Ten forty, seat fourteen. Thank you very much.\n\nAgent: You're welcome. Have a good journey.",
+      "questions": [
+        {
+          "stem": "How much is the exchange fee?",
+          "options": [
+            "Fifty riyals",
+            "Fifteen riyals",
+            "Half the ticket price",
+            "Twenty riyals"
+          ],
+          "correct": 1,
+          "explanation": "رسوم التبديل خمسة عشر ريالًا لا خمسين؛ ونصف السعر هو ما يسترده عند الإلغاء. | Evidence: \"the fee is fifteen riyals, not fifty.\"",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "What happens if Khalid cancels today?",
+          "options": [
+            "He gets all his money back.",
+            "He gets half the price back.",
+            "He pays fifteen riyals.",
+            "He loses his seat only."
+          ],
+          "correct": 1,
+          "explanation": "عند الإلغاء اليوم يسترد نصف السعر فقط. | Evidence: \"If you cancel today, you receive half the price back.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "What does Khalid decide to do?",
+          "options": [
+            "Cancel the ticket",
+            "Take the eight fifteen train",
+            "Exchange to the ten forty train",
+            "Buy a second ticket"
+          ],
+          "correct": 2,
+          "explanation": "اختار التبديل إلى قطار العاشرة وأربعين دقيقة، مقعد أربعة عشر. | Evidence: \"Please change it to ten forty.\"",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "The new library …… by the minister next month.",
-      "options": [
-        "opened",
-        "will be opened",
-        "will open",
-        "opens"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "Mistakes …… by careless students.",
-      "options": [
-        "made",
-        "is made",
-        "are made",
-        "make"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'contribute' is closest in meaning to ...",
-      "options": [
-        "take away",
-        "give or add",
-        "refuse",
-        "travel"
-      ],
-      "correct": 1,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'vulnerable' means ...",
-      "options": [
-        "easily harmed",
-        "rich",
-        "safe",
-        "strong"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "It rained; ………, the match was cancelled.",
-      "options": [
-        "however",
-        "moreover",
-        "None of the above",
-        "therefore"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "“Because” shows …",
-      "options": [
-        "a contrast",
-        "None of the above",
-        "a reason",
-        "a result"
-      ],
-      "correct": 2,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which shows surprise?",
-      "options": [
-        "None of the above",
-        "What a beautiful day!",
-        "What a beautiful day.",
-        "What a beautiful day?"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "! shows …",
-      "options": [
-        "None of the above",
-        "strong feeling",
-        "a list",
-        "a date"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "English …… all over the world.",
-      "options": [
-        "speaks",
-        "spoke",
-        "speaking",
-        "is spoken"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 07, H2",
+      "audio": "hw/audio/STM-L07-H2.mp3",
+      "script": "Rubric: Lecture Seven. Homework listening. You will hear an interview with a small-business owner. Listen, then choose the best answer for each question.\n\nKarim: Salma, your bakery is full every morning. If sales rose even more, what would you do first?\n\nSalma: Hmm... first, I would hire one more baker. My team starts before dawn, and they are tired. People come before machines.\n\nKarim: Not a bigger oven?\n\nSalma: The oven can wait. If we had more hands, we could bake the same bread, but calmer. Better bread, honestly.\n\nKarim: And what would you not do, even if you could?\n\nSalma: I would not move to the big mall. And I would not raise prices just because the queue is long. This neighbourhood trusted me when I was small.\n\nKarim: So growth, but on your terms?\n\nSalma: Exactly. If we grow and lose the people, what have we won? Nothing worth eating.",
+      "questions": [
+        {
+          "stem": "What does Salma value most?",
+          "options": [
+            "Machines and speed",
+            "Her team and her neighbourhood",
+            "A place in the big mall",
+            "Higher prices"
+          ],
+          "correct": 1,
+          "explanation": "تفضّل توظيف خبّاز إضافي على فرن أكبر، وترفض الانتقال أو رفع الأسعار وفاءً للحي. | Evidence: \"People come before machines... This neighbourhood trusted me when I was small.\"",
+          "type": "inference"
+        },
+        {
+          "stem": "What would Salma do first if sales rose?",
+          "options": [
+            "Buy a bigger oven",
+            "Hire one more baker",
+            "Move to the mall",
+            "Raise prices"
+          ],
+          "correct": 1,
+          "explanation": "أول خطوة: توظيف خبّاز إضافي لأن فريقها متعب. | Evidence: \"first, I would hire one more baker.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "What is the interview mainly about?",
+          "options": [
+            "How to bake bread",
+            "How Salma would grow without losing her values",
+            "Why queues are long",
+            "How malls attract shops"
+          ],
+          "correct": 1,
+          "explanation": "المقابلة عن النمو بشروطها دون خسارة فريقها وحيّها. | Evidence: \"So growth, but on your terms? Exactly.\"",
+          "type": "gist"
+        }
+      ]
     }
   ]
 }

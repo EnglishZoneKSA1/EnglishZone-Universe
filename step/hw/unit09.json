@@ -2,117 +2,97 @@
   "id": "hw_unit09",
   "unit": "unit09",
   "title": "Software Ownership",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "ملكية البرمجيات",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "This is the school …… I studied.",
-      "options": [
-        "which",
-        "whose",
-        "where",
-        "who"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 09, H1",
+      "audio": "hw/audio/STM-L09-H1.mp3",
+      "script": "Rubric: Lecture Nine. Homework listening. You will hear how paper is recycled. Listen, then choose the best answer for each question.\n\nNarrator: How is old paper turned into new paper? First, the paper is collected and sorted by type.\n\nNarrator: Next, it is washed with water and chemicals, so ink and dirt are removed.\n\nNarrator: Then the clean paper is mixed with water and beaten into a soft pulp. At this stage, it looks like thick soup.\n\nNarrator: The pulp is screened, so any remaining pieces of plastic or metal are taken out.\n\nNarrator: After that, the pulp is spread on a moving belt, pressed flat, and dried with hot air.\n\nNarrator: Finally, the new paper is rolled, cut, and sent to shops. Your old notebook may return as a new one.",
+      "questions": [
+        {
+          "stem": "What is removed when the paper is washed?",
+          "options": [
+            "Water and chemicals",
+            "Ink and dirt",
+            "Plastic and metal",
+            "Hot air"
+          ],
+          "correct": 1,
+          "explanation": "الغسل يزيل الحبر والأوساخ؛ والبلاستيك والمعدن يُزالان بالغربلة لاحقًا. | Evidence: \"it is washed... so ink and dirt are removed.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "What happens after the pulp is screened?",
+          "options": [
+            "It is sorted by type.",
+            "It is spread, pressed flat, and dried.",
+            "It is collected from shops.",
+            "Ink is added again."
+          ],
+          "correct": 1,
+          "explanation": "بعد الغربلة يُفرد اللب ويُضغط ويُجفف بالهواء الساخن. | Evidence: \"the pulp is spread on a moving belt, pressed flat, and dried\"",
+          "type": "prediction"
+        },
+        {
+          "stem": "What is the talk mainly about?",
+          "options": [
+            "Why notebooks are expensive",
+            "The steps by which old paper becomes new paper",
+            "How ink is made",
+            "How shops sell paper"
+          ],
+          "correct": 1,
+          "explanation": "الحديث يشرح خطوات تحويل الورق القديم إلى جديد بالمبني للمجهول. | Evidence: \"How is old paper turned into new paper?\"",
+          "type": "gist"
+        }
+      ]
     },
     {
-      "stem": "The film, …… we watched last night, was excellent.",
-      "options": [
-        "which",
-        "who",
-        "whose",
-        "where"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "She has a friend …… father works in Qatar.",
-      "options": [
-        "whose",
-        "who",
-        "which",
-        "where"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'modify' means ...",
-      "options": [
-        "to buy",
-        "to copy",
-        "to change",
-        "to delete"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'licence' means ...",
-      "options": [
-        "a computer",
-        "a law",
-        "a permission to use",
-        "a type of software"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The city is crowded. …… causes stress.",
-      "options": [
-        "None of the above",
-        "This",
-        "These",
-        "Those"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "“This” refers to …",
-      "options": [
-        "a previous idea",
-        "a future idea",
-        "a name",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "a well-known writer",
-        "a well-known writer,",
-        "None of the above",
-        "a well known writer"
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "A hyphen …",
-      "options": [
-        "None of the above",
-        "joins words",
-        "ends a sentence",
-        "asks a question"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "The man …… lives next door is a doctor.",
-      "options": [
-        "whose",
-        "where",
-        "who",
-        "which"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 09, H2",
+      "audio": "hw/audio/STM-L09-H2.mp3",
+      "script": "Rubric: Lecture Nine. Homework listening. You will hear an interview with a museum curator. Listen, then choose the best answer for each question.\n\nKarim: Huda, this glass vase looks too fragile to touch. How is something like this moved at all?\n\nHuda: Slowly, Karim. Very slowly. First, the vase is photographed from every side, so its condition is recorded before anyone lifts it.\n\nHuda: Then it is handled only with clean gloves, because even the oil from our fingers can damage the surface.\n\nKarim: And the journey to the new gallery?\n\nHuda: It is packed in soft foam, inside a box that is kept upright at all times. Two people carry it. Never one. Never in a hurry.\n\nKarim: What about light and air in the gallery?\n\nHuda: Both are controlled. The light is kept low, and the humidity is checked every day. Old glass survives by being protected from change.",
+      "questions": [
+        {
+          "stem": "Why are clean gloves used?",
+          "options": [
+            "To keep hands warm",
+            "Because oil from fingers can damage the surface",
+            "To lift the box faster",
+            "Because visitors demand it"
+          ],
+          "correct": 1,
+          "explanation": "زيت الأصابع قد يتلف سطح الزجاج القديم، لذا تُستخدم قفازات نظيفة. | Evidence: \"even the oil from our fingers can damage the surface\"",
+          "type": "detail"
+        },
+        {
+          "stem": "What does Huda's method show about museum work?",
+          "options": [
+            "Speed matters most.",
+            "Care and patience protect fragile objects.",
+            "One person should carry everything.",
+            "Photographs replace the object."
+          ],
+          "correct": 1,
+          "explanation": "طريقتها كلها صبر وحذر: تصوير، قفازات، رغوة، شخصان، بلا عجلة. | Evidence: \"Two people carry it. Never one. Never in a hurry.\"",
+          "type": "inference"
+        },
+        {
+          "stem": "What is the interview mainly about?",
+          "options": [
+            "How glass vases are made",
+            "How fragile exhibits are prepared, moved, and protected",
+            "Why galleries are dark",
+            "How Karim became a visitor"
+          ],
+          "correct": 1,
+          "explanation": "المقابلة عن تجهيز القطع الهشة ونقلها وحمايتها. | Evidence: \"photographed... packed in soft foam... light is kept low, and the humidity is checked\"",
+          "type": "gist"
+        }
+      ]
     }
   ]
 }

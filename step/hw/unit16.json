@@ -2,117 +2,97 @@
   "id": "hw_unit16",
   "unit": "unit16",
   "title": "The Great Wall of China",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "سور الصين العظيم",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "She lives …… Riyadh, …… the capital.",
-      "options": [
-        "in / no article",
-        "on / an",
-        "in / a",
-        "at / the"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 16, H1",
+      "audio": "hw/audio/STM-L16-H1.mp3",
+      "script": "Rubric: Lecture Sixteen. Homework listening. You will hear a phone call about viewing a flat. Listen, then choose the best answer for each question.\n\nAgent: Good afternoon, City Homes. How can I help you?\n\nLina: Hello, I'm calling about the two-bedroom flat near the university. Is it still available?\n\nAgent: Yes, it is. The rent is one thousand eight hundred riyals a month, and the deposit is nine hundred.\n\nLina: One thousand eight hundred... and does that include parking?\n\nAgent: No, parking is one hundred and fifty extra. Water is included, but electricity is not.\n\nLina: Okay. Could I see it on Saturday? Maybe at four thirty?\n\nAgent: Saturday at four thirty is taken, I'm afraid. I can do five thirty, or Sunday morning at ten.\n\nLina: Five thirty on Saturday works for me. What should I bring?\n\nAgent: Please bring your ID card and a letter from your employer. So, Saturday, five thirty, rent one thousand eight hundred, deposit nine hundred.\n\nLina: Perfect. Thank you, see you on Saturday!",
+      "questions": [
+        {
+          "stem": "How much is the monthly rent?",
+          "options": [
+            "900 riyals",
+            "1,500 riyals",
+            "1,800 riyals",
+            "1,950 riyals"
+          ],
+          "correct": 2,
+          "explanation": "(numbers/times) — الشرح: الإيجار 1800، والتأمين 900، والموقف 150 إضافية.",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "What is included in the rent?",
+          "options": [
+            "Parking and electricity",
+            "Water only",
+            "Electricity only",
+            "Parking only"
+          ],
+          "correct": 1,
+          "explanation": "(detail) — الشرح: الماء مشمول، والموقف والكهرباء لا.",
+          "type": "detail"
+        },
+        {
+          "stem": "When will Lina view the flat, and what must she bring?",
+          "options": [
+            "Saturday 4:30, ID only",
+            "Sunday 10:00, employer letter only",
+            "Saturday 5:30, ID and employer letter",
+            "Saturday 5:30, deposit only"
+          ],
+          "correct": 2,
+          "explanation": "(next action) — الشرح: 4:30 محجوز، فاختارت 5:30 مع الهوية وخطاب العمل.",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "He is …… engineer.",
-      "options": [
-        "a",
-        "the",
-        "no article",
-        "an"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "…… children need love.",
-      "options": [
-        "no article",
-        "The",
-        "A",
-        "An"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'preserve' means ...",
-      "options": [
-        "to destroy",
-        "to sell",
-        "to forget",
-        "to keep safe"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'invader' means ...",
-      "options": [
-        "a builder",
-        "a tourist",
-        "a defender",
-        "someone who attacks and enters"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "Which is formal?",
-      "options": [
-        "I would like to request…,",
-        "None of the above",
-        "I would like to request…",
-        "Can I get…?"
-      ],
-      "correct": 2,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Formal writing avoids …",
-      "options": [
-        "verbs",
-        "nouns",
-        "None of the above",
-        "contractions"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "Theyre not coming.",
-        "They're not coming.",
-        "They're not coming",
-        "None of the above"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "' replaces …",
-      "options": [
-        "None of the above",
-        "missing letters",
-        "a word",
-        "a comma"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "I saw …… cat in the garden.",
-      "options": [
-        "a",
-        "the",
-        "an",
-        "no article"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 16, H2",
+      "audio": "hw/audio/STM-L16-H2.mp3",
+      "script": "Rubric: Lecture Sixteen. Homework listening. Listen to a conversation at a hotel reception desk, then choose the best answer for each question.\n\nReceptionist: Good evening, sir. Welcome to the Palm Hotel. How can I help you?\n\nKhalid: Good evening. I have a booking for two nights. The name is Khalid Mansour.\n\nReceptionist: Let me check... Hmm, I can see a booking for Faisal Mansour, but not Khalid. Could it be under his name?\n\nKhalid: Oh, Faisal is my brother. He booked it for me, but the room is for me. Is that a problem?\n\nReceptionist: Not at all, if I may see your ID card, please. ... Thank you. Yes, that's fine.\n\nKhalid: That's a relief! I was worried I'd have to find another hotel tonight.\n\nReceptionist: No need. And because the standard rooms are full, we've upgraded you to a sea-view room on the sixth floor, Room Six One Eight.\n\nKhalid: Wonderful! What time is breakfast?\n\nReceptionist: From six thirty until ten, in the restaurant on the first floor. Check-out is at twelve noon.\n\nKhalid: Perfect. Thank you very much.",
+      "questions": [
+        {
+          "stem": "Why could the receptionist not find Khalid's booking at first?",
+          "options": [
+            "It was for one night only",
+            "It was under his brother's name",
+            "The hotel was full",
+            "He had no ID card"
+          ],
+          "correct": 1,
+          "explanation": "(detail) — الشرح: الحجز باسم أخيه فيصل.",
+          "type": "detail"
+        },
+        {
+          "stem": "How does Khalid feel after showing his ID?",
+          "options": [
+            "Angry about the room",
+            "Relieved",
+            "Confused about breakfast",
+            "Worried about the price"
+          ],
+          "correct": 1,
+          "explanation": "(inference) — الشرح: قال إن ذلك مريح وخاف أن يبحث عن فندق آخر.",
+          "type": "inference"
+        },
+        {
+          "stem": "Which room will Khalid stay in?",
+          "options": [
+            "A standard room, 512",
+            "A sea-view room, 618",
+            "A sea-view room on the first floor",
+            "Room 618 for one night"
+          ],
+          "correct": 1,
+          "explanation": "(next action) — الشرح: ترقية لغرفة مطلة على البحر 618 بالطابق السادس.",
+          "type": "prediction"
+        }
+      ]
     }
   ]
 }

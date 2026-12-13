@@ -2,117 +2,97 @@
   "id": "hw_unit08",
   "unit": "unit08",
   "title": "Knowledge & Technology",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "المعرفة والتكنولوجيا",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "\"I like tea,\" she said. → She said she …… tea.",
-      "options": [
-        "likes",
-        "like",
-        "liking",
-        "liked"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 08, H1",
+      "audio": "hw/audio/STM-L08-H1.mp3",
+      "script": "Rubric: Lecture Eight. Homework listening. You will hear a student speaking to his professor during office hours. Listen, then choose the best answer for each question.\n\nSami: Excuse me, Professor. Do you have a minute? It's about the assignment.\n\nProf. Tariq: Of course, Sami. Sit down. What is troubling you?\n\nSami: My part-time job changed my shifts this week, and... I have the ideas, but the writing is not finished. Could I have two more days?\n\nProf. Tariq: Hmm. Two days is possible, but not free. If I give you time, I need to see your plan first.\n\nSami: My plan? You mean the outline?\n\nProf. Tariq: Exactly. Send me your outline by Friday morning. If the outline is serious, the extension is yours.\n\nSami: Friday morning. Yes, I can do that. Thank you, Professor, really.\n\nProf. Tariq: Good. And Sami, ask earlier next time. Problems grow in silence.",
+      "questions": [
+        {
+          "stem": "Why does Prof. Tariq ask for the outline?",
+          "options": [
+            "To punish Sami",
+            "To check Sami has a serious plan before granting time",
+            "To write the assignment himself",
+            "To change Sami's job shifts"
+          ],
+          "correct": 1,
+          "explanation": "الشرط يتحقق من جدية خطة سامي قبل منحه يومين إضافيين. | Evidence: \"If the outline is serious, the extension is yours.\"",
+          "type": "function"
+        },
+        {
+          "stem": "Why is Sami's writing unfinished?",
+          "options": [
+            "He lost his ideas.",
+            "His part-time job changed his shifts.",
+            "He was ill all week.",
+            "He forgot the assignment existed."
+          ],
+          "correct": 1,
+          "explanation": "تغيّرت مناوبات عمله الجزئي هذا الأسبوع فلم يكمل الكتابة. | Evidence: \"My part-time job changed my shifts this week.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "What must Sami send by Friday morning?",
+          "options": [
+            "The finished assignment",
+            "His outline",
+            "A letter from his job",
+            "Two days of work"
+          ],
+          "correct": 1,
+          "explanation": "عليه إرسال مخطط البحث صباح الجمعة. | Evidence: \"Send me your outline by Friday morning.\"",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "He told me that he …… to Makkah the previous year.",
-      "options": [
-        "has gone",
-        "had gone",
-        "went",
-        "goes"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "\"I am leaving now,\" he said. → He said he …… then.",
-      "options": [
-        "leaves",
-        "left",
-        "was leaving",
-        "is leaving"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'mislead' means ...",
-      "options": [
-        "to give wrong information",
-        "to teach",
-        "to help",
-        "to guide correctly"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'dependent' means ...",
-      "options": [
-        "independent",
-        "free",
-        "strong",
-        "needing something"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "……, plan. Next, write.",
-      "options": [
-        "None of the above",
-        "First",
-        "Finally",
-        "However"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "“Finally” introduces …",
-      "options": [
-        "a contrast",
-        "None of the above",
-        "the last step",
-        "the first step"
-      ],
-      "correct": 2,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "He said, \"I am ready.\"",
-        "He said \"I am ready.\"",
-        "None of the above",
-        "He said, I am ready."
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "Quotation marks are for …",
-      "options": [
-        "None of the above",
-        "direct speech",
-        "a list",
-        "a question"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "He said he …… tired.",
-      "options": [
-        "being",
-        "was",
-        "is",
-        "be"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 08, H2",
+      "audio": "hw/audio/STM-L08-H2.mp3",
+      "script": "Rubric: Lecture Eight. Homework listening. You will hear a campus announcement about a library workshop. Listen, then choose the best answer for each question.\n\nAnnouncer: Attention, students. Tomorrow's library workshop has been moved to a bigger room.\n\nAnnouncer: It will now be held in Room Two Fourteen, not Room Two Forty. Please note the change: Room Two Fourteen.\n\nAnnouncer: The workshop begins at three fifteen, not three fifty. Doors open ten minutes early.\n\nAnnouncer: Registration closes today at noon. After noon, no new names can be added, so please register this morning if you wish to attend.\n\nAnnouncer: Finally, bring your student ID card. Without it, you cannot enter the workshop. Thank you.",
+      "questions": [
+        {
+          "stem": "Why was the workshop moved?",
+          "options": [
+            "The library closed.",
+            "It needed a bigger room.",
+            "The teacher changed.",
+            "Registration was cancelled."
+          ],
+          "correct": 1,
+          "explanation": "نُقلت الورشة إلى قاعة أكبر: غرفة مئتين وأربعة عشر. | Evidence: \"has been moved to a bigger room... Room Two Fourteen, not Room Two Forty.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "When does the workshop begin?",
+          "options": [
+            "Three fifty",
+            "Noon",
+            "Three fifteen",
+            "Ten minutes after noon"
+          ],
+          "correct": 2,
+          "explanation": "فخ الوقت: الثالثة والربع لا الثالثة وخمسين؛ والظهر موعد إغلاق التسجيل. | Evidence: \"begins at three fifteen, not three fifty.\"",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "What must students bring?",
+          "options": [
+            "A library book",
+            "Their student ID card",
+            "Registration money",
+            "A notebook only"
+          ],
+          "correct": 1,
+          "explanation": "يجب إحضار بطاقة الطالب، وبدونها لا دخول. | Evidence: \"bring your student ID card. Without it, you cannot enter.\"",
+          "type": "prediction"
+        }
+      ]
     }
   ]
 }

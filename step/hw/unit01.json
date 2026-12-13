@@ -2,117 +2,97 @@
   "id": "hw_unit01",
   "unit": "unit01",
   "title": "The Silk Road",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "طريق الحرير",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "…… he finished his homework yet?",
-      "options": [
-        "Does",
-        "Has",
-        "Have",
-        "Did"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 01, H1",
+      "audio": "hw/audio/STM-L01-H1.mp3",
+      "script": "Receptionist: Good afternoon, Bright Future Institute. How can I help you?\n\nNoura: Hello. I'd like to book a practice test for Thursday, please. Is there a place at six thirty?\n\nReceptionist: Let me check... Thursday at six thirty is full, I'm afraid. But we have a place at seven fifteen.\n\nNoura: Seven fifteen... Hmm, my bus arrives at seven. Is that too late?\n\nReceptionist: No, check-in closes at seven twenty-five, so you'll be fine. Please arrive by seven ten if you can.\n\nNoura: Okay. How long is the practice test?\n\nReceptionist: Ninety minutes. Listening first, then reading. Please bring headphones; we cannot lend them on that day.\n\nNoura: Headphones? Really? I thought you gave us everything!\n\nReceptionist: We give you the paper and a pencil, but not headphones. The booking fee is seventy-five riyals, not fifty-seven.\n\nNoura: Seventy-five, okay. Can I pay when I arrive?\n\nReceptionist: Yes, by card only, please. And your booking number is eight, four, one, nine.\n\nNoura: Eight, four, one, nine. Perfect! Thank you. See you on Thursday!\n\nReceptionist: You're welcome. Goodbye, and good luck!",
+      "questions": [
+        {
+          "stem": "What is Noura doing?",
+          "options": [
+            "Cancelling a class",
+            "Booking a practice test by phone",
+            "Asking for a job",
+            "Buying headphones"
+          ],
+          "correct": 1,
+          "explanation": "نورة تتصل لحجز اختبار تدريبي يوم الخميس. | Evidence: \"I'd like to book a practice test for Thursday, please.\"",
+          "type": "gist"
+        },
+        {
+          "stem": "What must Noura bring with her?",
+          "options": [
+            "Headphones",
+            "A pencil",
+            "Paper",
+            "Her ID card"
+          ],
+          "correct": 0,
+          "explanation": "المعهد يعطيها الورق والقلم، لكن سماعات الرأس عليها هي. | Evidence: \"Please bring headphones; we cannot lend them on that day.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "Why is Noura worried about the seven fifteen time at first?",
+          "options": [
+            "Her bus arrives at seven, so she might be late.",
+            "The test is ninety minutes long.",
+            "She cannot pay by card.",
+            "Thursday is a busy day."
+          ],
+          "correct": 0,
+          "explanation": "قلقها أن حافلتها تصل الساعة السابعة، فقد تتأخر عن السابعة والربع. | Evidence: \"my bus arrives at seven. Is that too late?\"",
+          "type": "inference"
+        }
+      ]
     },
     {
-      "stem": "Ahmed: Where is Sarah?\nOmar: She …… just …… to the library.",
-      "options": [
-        "have / gone",
-        "has / went",
-        "is / going",
-        "has / gone"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "We …… to Makkah three times since we got married.",
-      "options": [
-        "have been",
-        "went",
-        "go",
-        "have went"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'legacy' is closest in meaning to ...",
-      "options": [
-        "something inherited",
-        "a law",
-        "a journey",
-        "a market"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'decline' means ...",
-      "options": [
-        "to grow",
-        "to decrease",
-        "to travel",
-        "to build"
-      ],
-      "correct": 1,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "Ahmed studies hard. …… wants to pass.",
-      "options": [
-        "None of the above",
-        "He",
-        "She",
-        "It"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Cohesion uses …",
-      "options": [
-        "only numbers",
-        "None of the above",
-        "pronouns and repeated words",
-        "only adjectives"
-      ],
-      "correct": 2,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "I bought, apples bananas and grapes.",
-        "None of the above",
-        "I bought apples bananas and grapes.",
-        "I bought apples, bananas, and grapes."
-      ],
-      "correct": 3,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "A comma separates …",
-      "options": [
-        "the verb",
-        "items in a list",
-        "two words only",
-        "the subject"
-      ],
-      "correct": 1,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "I have lived in Abha …… 2015.",
-      "options": [
-        "from",
-        "since",
-        "for",
-        "during"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 01, H2",
+      "audio": "hw/audio/STM-L01-H2.mp3",
+      "script": "Rubric: Lecture One. Homework listening. You will hear an announcement at a test centre. Listen, then choose the best answer for each question.\n\nAnnouncer: Good morning, everyone, and welcome to the test centre. Please listen carefully.\n\nAnnouncer: If your family name begins with A to M, please go to Desk Three. Names from N to Z go to Desk Thirteen, near the stairs.\n\nAnnouncer: Before you enter the hall, switch your phone completely off. Silent is not enough, I'm afraid.\n\nAnnouncer: The first section begins in fifteen minutes. If you arrive after it starts, you will be fine, but you must wait outside until the break.\n\nAnnouncer: Please keep your ID card in your hand, not in your bag. Thank you, and good luck to you all.",
+      "questions": [
+        {
+          "stem": "Where should a candidate named Salim go?",
+          "options": [
+            "Desk Three",
+            "Desk Thirteen",
+            "The stairs",
+            "The hall"
+          ],
+          "correct": 1,
+          "explanation": "حرف S يقع ضمن N إلى Z، وهؤلاء يذهبون إلى المكتب ثلاثة عشر قرب الدرج. | Evidence: \"Names from N to Z go to Desk Thirteen, near the stairs.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "How soon does the first section begin?",
+          "options": [
+            "In five minutes",
+            "In fifty minutes",
+            "In fifteen minutes",
+            "After the break"
+          ],
+          "correct": 2,
+          "explanation": "فخ fifteen/fifty: تبدأ بعد خمس عشرة دقيقة. | Evidence: \"The first section begins in fifteen minutes.\"",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "What must a latecomer do?",
+          "options": [
+            "Switch off the phone and enter",
+            "Wait outside until the break",
+            "Go to Desk Three",
+            "Put the ID card in a bag"
+          ],
+          "correct": 1,
+          "explanation": "من يصل بعد البداية ينتظر خارجًا حتى الاستراحة، ولا يدخل مباشرة. | Evidence: \"you must wait outside until the break.\"",
+          "type": "prediction"
+        }
+      ]
     }
   ]
 }

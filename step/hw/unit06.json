@@ -2,117 +2,97 @@
   "id": "hw_unit06",
   "unit": "unit06",
   "title": "Smell & Taste",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "الشم والتذوق",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "Before you ……, please turn off the lights.",
-      "options": [
-        "left",
-        "leaving",
-        "leave",
-        "will leave"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 06, H1",
+      "audio": "hw/audio/STM-L06-H1.mp3",
+      "script": "Rubric: Lecture Six. Homework listening. You will hear two flatmates talking at home. Listen, then choose the best answer for each question.\n\nLina: So... are you going to your sister's this weekend, or...?\n\nSara: I hadn't decided. Why? Do you want to come with me?\n\nLina: Oh, no, no. I was just thinking, the flat gets so quiet when you're away. I can finally hear myself think.\n\nSara: You can hear yourself think now, Lina. I'm not that loud.\n\nLina: Of course not! It's just... my cousin might visit, and the living room, you know, the sofa is small, and...\n\nSara: Wait. Are you trying to tell me you want the flat to yourself?\n\nLina: Only this weekend. I have a big presentation to prepare, and I need one quiet day. I should have just said it.\n\nSara: Yes, you should have! Fine, I'll stay at my sister's. But you owe me dinner when I'm back.\n\nLina: Deal. And Sara... thank you for understanding my terrible hints.",
+      "questions": [
+        {
+          "stem": "What does Lina really want?",
+          "options": [
+            "To visit Sara's sister",
+            "The flat to herself this weekend",
+            "A bigger sofa",
+            "Help with her presentation"
+          ],
+          "correct": 1,
+          "explanation": "تلميحاتها عن الهدوء والكنبة الصغيرة تعني أنها تريد الشقة لنفسها في عطلة نهاية الأسبوع. | Evidence: \"Are you trying to tell me you want the flat to yourself? / Only this weekend.\"",
+          "type": "inference"
+        },
+        {
+          "stem": "Why does Lina hint instead of asking directly?",
+          "options": [
+            "She is afraid of sounding rude and hopes Sara will guess.",
+            "She has forgotten Sara's name.",
+            "She wants Sara to cook dinner.",
+            "She is practising for her presentation."
+          ],
+          "correct": 0,
+          "explanation": "كانت محرجة من الطلب المباشر، ثم اعترفت أنها كان يجب أن تقوله صراحة. | Evidence: \"I should have just said it.\"",
+          "type": "function"
+        },
+        {
+          "stem": "What will Sara do this weekend?",
+          "options": [
+            "Prepare Lina's presentation",
+            "Buy a sofa",
+            "Stay at her sister's",
+            "Invite her cousin to the flat"
+          ],
+          "correct": 2,
+          "explanation": "وافقت سارة على البقاء عند أختها، مقابل عشاء عندما تعود. | Evidence: \"Fine, I'll stay at my sister's.\"",
+          "type": "prediction"
+        }
+      ]
     },
     {
-      "stem": "We will not start until everyone …… ready.",
-      "options": [
-        "will be",
-        "was",
-        "being",
-        "is"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "I will send it after I …… the document.",
-      "options": [
-        "will review",
-        "reviewed",
-        "reviewing",
-        "review"
-      ],
-      "correct": 3,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'distinguish' means ...",
-      "options": [
-        "to smell",
-        "to mix",
-        "to tell apart",
-        "to forget"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'spoiled' (food) means ...",
-      "options": [
-        "delicious",
-        "frozen",
-        "fresh",
-        "gone bad"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "He was tired, …… he kept working.",
-      "options": [
-        "but",
-        "so",
-        "because",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "“However” shows …",
-      "options": [
-        "None of the above",
-        "contrast",
-        "addition",
-        "sequence"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which sentence needs ?",
-      "options": [
-        "None of the above",
-        "She lives here.",
-        "Where do you live.",
-        "Where do you live"
-      ],
-      "correct": 2,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "? ends a …",
-      "options": [
-        "list",
-        "None of the above",
-        "question",
-        "statement"
-      ],
-      "correct": 2,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "When I …… home, I will call you.",
-      "options": [
-        "arrived",
-        "arriving",
-        "arrive",
-        "will arrive"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 06, H2",
+      "audio": "hw/audio/STM-L06-H2.mp3",
+      "script": "Rubric: Lecture Six. Homework listening. You will hear part of a history lecture about an old merchant's letter. Listen, then choose the best answer for each question.\n\nProf. Tariq: Consider a merchant who writes to his brother. The letter sounds cheerful. Business is good, he says. The family is well.\n\nProf. Tariq: Then, almost casually, he adds three requests. Move the silver to your house. Copy the account book, and keep the copy hidden. Send the children to our sister, just for a while.\n\nProf. Tariq: Now, he never writes the words, I am afraid. He never names a danger. So what do we infer?\n\nProf. Tariq: A man who trusts the future does not hide his account book. He does not move his silver, or send his children away, for no reason.\n\nProf. Tariq: We cannot know exactly what he feared. Perhaps thieves. Perhaps officials. Perhaps a debt he could not pay. The letter does not tell us.\n\nProf. Tariq: But it tells us something just as valuable: he expected trouble, and he was quietly preparing for it. That is inference. We read not only the words, but the choices behind them.",
+      "questions": [
+        {
+          "stem": "What can we infer about the merchant?",
+          "options": [
+            "He expected trouble and was preparing quietly.",
+            "He was closing his business happily.",
+            "He trusted everyone completely.",
+            "He wanted to travel with his children."
+          ],
+          "correct": 0,
+          "explanation": "طلباته الثلاثة — نقل الفضة وإخفاء نسخة الدفتر وإرسال الأطفال — تدل على توقّع مشكلة والاستعداد بهدوء. | Evidence: \"he expected trouble, and he was quietly preparing for it.\"",
+          "type": "inference"
+        },
+        {
+          "stem": "What is the lecture mainly teaching?",
+          "options": [
+            "How to write cheerful letters",
+            "How to infer meaning from choices, not only words",
+            "How merchants kept account books",
+            "Why silver was valuable"
+          ],
+          "correct": 1,
+          "explanation": "المحاضرة تعلّم الاستنتاج: قراءة الاختيارات خلف الكلمات لا الكلمات فقط. | Evidence: \"We read not only the words, but the choices behind them.\"",
+          "type": "gist"
+        },
+        {
+          "stem": "Which request did the merchant make?",
+          "options": [
+            "Sell the family house",
+            "Copy the account book and hide the copy",
+            "Burn all his letters",
+            "Lend silver to his brother"
+          ],
+          "correct": 1,
+          "explanation": "طلب نسخ دفتر الحسابات وإخفاء النسخة، إضافة إلى نقل الفضة وإرسال الأطفال. | Evidence: \"Copy the account book, and keep the copy hidden.\"",
+          "type": "detail"
+        }
+      ]
     }
   ]
 }

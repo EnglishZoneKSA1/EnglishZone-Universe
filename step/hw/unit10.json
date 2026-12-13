@@ -2,117 +2,97 @@
   "id": "hw_unit10",
   "unit": "unit10",
   "title": "Violence & Aggression",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "العنف والعدوانية",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "We plan …… to Jeddah next month.",
-      "options": [
-        "travel",
-        "travelled",
-        "to travel",
-        "travelling"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 10, H1",
+      "audio": "hw/audio/STM-L10-H1.mp3",
+      "script": "Rubric: Lecture Ten. Homework listening. You will hear an interview with a nutritionist. Listen, then choose the best answer for each question.\n\nKarim: Rana, a diet is popular with students right now: only lemon water until noon. Your honest opinion?\n\nRana: Honestly? Lemon water is a drink, not a breakfast. Your brain cannot run an exam on a drink.\n\nKarim: But students say they feel lighter.\n\nRana: Lighter, yes. And by ten o'clock, hungrier, slower, and thinking about food instead of the lesson. That is not a study plan.\n\nKarim: So what breakfast is realistic for a busy student?\n\nRana: Something simple with protein. Eggs and bread. Or yogurt with oats and a banana. Five minutes, real food, steady energy.\n\nKarim: No magic, then?\n\nRana: No magic. Just breakfast. Boring, perhaps, but your memory will thank you.",
+      "questions": [
+        {
+          "stem": "What is Rana's main message?",
+          "options": [
+            "Lemon water is a complete breakfast.",
+            "Students need real food, especially protein, for steady energy.",
+            "Exams should start at noon.",
+            "Bananas are magic."
+          ],
+          "correct": 1,
+          "explanation": "رسالتها: ماء الليمون مشروب لا فطور؛ الطالب يحتاج طعامًا حقيقيًا فيه بروتين. | Evidence: \"Lemon water is a drink, not a breakfast... Something simple with protein.\"",
+          "type": "gist"
+        },
+        {
+          "stem": "Which breakfast does Rana suggest?",
+          "options": [
+            "Lemon water only",
+            "Yogurt with oats and a banana",
+            "Coffee and cake",
+            "Nothing until noon"
+          ],
+          "correct": 1,
+          "explanation": "اقترحت البيض والخبز أو الزبادي مع الشوفان والموز. | Evidence: \"Or yogurt with oats and a banana.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "Why does Rana say, no magic?",
+          "options": [
+            "To sell a product",
+            "To stress that ordinary breakfast, not a fad, is the answer",
+            "To end the interview angrily",
+            "To praise lemon water"
+          ],
+          "correct": 1,
+          "explanation": "تنفي الحلول السحرية وتؤكد أن الفطور العادي هو الحل. | Evidence: \"No magic. Just breakfast.\"",
+          "type": "function"
+        }
+      ]
     },
     {
-      "stem": "Do you mind …… the window?",
-      "options": [
-        "opening",
-        "to open",
-        "open",
-        "opened"
-      ],
-      "correct": 0,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "She stopped …… when the phone rang.",
-      "options": [
-        "read",
-        "reads",
-        "reading",
-        "to read"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'sensitive' means ...",
-      "options": [
-        "easily affected",
-        "strong",
-        "cold",
-        "loud"
-      ],
-      "correct": 0,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'inherited' means ...",
-      "options": [
-        "bought",
-        "copied",
-        "learned",
-        "passed through genes"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "I like the red shirt better than the blue ……",
-      "options": [
-        "None of the above",
-        "one",
-        "ones",
-        "it"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "“One” replaces …",
-      "options": [
-        "a noun",
-        "a verb",
-        "an adjective",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "A dash adds …",
-      "options": [
-        "a question",
-        "a list only",
-        "None of the above",
-        "extra information"
-      ],
-      "correct": 3,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "Which is a dash?",
-      "options": [
-        "—",
-        "-",
-        ":",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "I enjoy …… English.",
-      "options": [
-        "learned",
-        "learning",
-        "to learn",
-        "learn"
-      ],
-      "correct": 1,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 10, H2",
+      "audio": "hw/audio/STM-L10-H2.mp3",
+      "script": "Rubric: Lecture Ten. Homework listening. You will hear an announcement about a neighbourhood recycling programme. Listen, then choose the best answer for each question.\n\nAnnouncer: Good morning, neighbours. Our recycling programme begins this week, and every home will receive two bins.\n\nAnnouncer: The blue bin is for paper and cardboard. It will be collected on Tuesday mornings.\n\nAnnouncer: The green bin is for glass bottles and jars. It will be collected on Thursday mornings, not Tuesday.\n\nAnnouncer: Please rinse bottles before you put them in the green bin. Clean glass is easier to recycle.\n\nAnnouncer: One important warning: batteries must never go in either bin. Please take batteries to the collection box at the community centre.\n\nAnnouncer: Thank you for keeping our neighbourhood clean.",
+      "questions": [
+        {
+          "stem": "What goes in the blue bin?",
+          "options": [
+            "Glass bottles",
+            "Paper and cardboard",
+            "Batteries",
+            "Food waste"
+          ],
+          "correct": 1,
+          "explanation": "الحاوية الزرقاء للورق والكرتون وتُجمع صباح الثلاثاء. | Evidence: \"The blue bin is for paper and cardboard.\"",
+          "type": "detail"
+        },
+        {
+          "stem": "What should residents do with batteries?",
+          "options": [
+            "Put them in the green bin",
+            "Rinse them and recycle them",
+            "Take them to the collection box at the community centre",
+            "Leave them on Tuesday"
+          ],
+          "correct": 2,
+          "explanation": "البطاريات ممنوعة في الحاويتين؛ تُسلَّم لصندوق التجميع في المركز المجتمعي. | Evidence: \"batteries must never go in either bin... take batteries to the collection box\"",
+          "type": "prediction"
+        },
+        {
+          "stem": "When is glass collected?",
+          "options": [
+            "Tuesday mornings",
+            "Thursday mornings",
+            "Every morning",
+            "Only at the community centre"
+          ],
+          "correct": 1,
+          "explanation": "الزجاج في الحاوية الخضراء ويُجمع صباح الخميس لا الثلاثاء. | Evidence: \"green bin... collected on Thursday mornings, not Tuesday.\"",
+          "type": "inference"
+        }
+      ]
     }
   ]
 }

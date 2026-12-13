@@ -2,117 +2,97 @@
   "id": "hw_unit19",
   "unit": "unit19",
   "title": "The Human Brain",
-  "minutes": 8,
-  "questions": [
+  "title_ar": "الدماغ البشري",
+  "minutes": 7,
+  "mode": "listening-only",
+  "items": [
     {
-      "stem": "Rarely …… such heavy rain in this area.",
-      "options": [
-        "we saw",
-        "see we",
-        "do we see",
-        "we see"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H1",
+      "label": "استماع H1 — Lecture 19, H1",
+      "audio": "hw/audio/STM-L19-H1.mp3",
+      "script": "Rubric: Lecture Nineteen. Mock homework listening. You will hear this lecture once only. Listen, then choose the best answer for each question.\n\nDr Adam: Good morning. Today we ask a simple question: can a park make you healthier?\n\nDr Adam: Researchers followed two neighbourhoods. One gained a new green park; the other changed very little.\n\nDr Adam: After one year, people near the park walked more, slept better, and reported less stress.\n\nDr Adam: Interestingly, the biggest change was not exercise. It was meeting neighbours. The park gave people a reason to gather.\n\nDr Adam: However, a park alone is not magic. If paths are dark or benches are broken, people stay away.\n\nDr Adam: So cities should not only build green spaces. They must keep them safe, clean, and welcoming.\n\nDr Adam: A healthy city, in short, is one where healthy choices are easy choices.",
+      "questions": [
+        {
+          "stem": "What is the lecture mainly about?",
+          "options": [
+            "How to build benches",
+            "How green spaces can improve health",
+            "Why people sleep badly",
+            "How neighbours argue"
+          ],
+          "correct": 1,
+          "explanation": "(main idea) — الشرح: أثر المساحات الخضراء على الصحة.",
+          "type": "gist"
+        },
+        {
+          "stem": "What changed for people near the new park?",
+          "options": [
+            "They walked less",
+            "They slept better and felt less stress",
+            "They moved away",
+            "They exercised at night"
+          ],
+          "correct": 1,
+          "explanation": "(detail) — الشرح: مشي أكثر ونوم أفضل وتوتر أقل.",
+          "type": "detail"
+        },
+        {
+          "stem": "What was the biggest change, according to Dr Adam?",
+          "options": [
+            "Exercise",
+            "Meeting neighbours",
+            "Sleeping",
+            "Walking speed"
+          ],
+          "correct": 1,
+          "explanation": "(inference) — الشرح: أكبر تغيير لقاء الجيران لا الرياضة.",
+          "type": "inference"
+        }
+      ]
     },
     {
-      "stem": "Not until yesterday …… I realize the truth.",
-      "options": [
-        "have",
-        "was",
-        "did",
-        "do"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "Never …… I heard a better song.",
-      "options": [
-        "did",
-        "am",
-        "have",
-        "has"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
-    },
-    {
-      "stem": "The word 'remarkable' means ...",
-      "options": [
-        "small",
-        "ordinary",
-        "extraordinary",
-        "boring"
-      ],
-      "correct": 2,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "The word 'coordinate' means ...",
-      "options": [
-        "to stop",
-        "to break",
-        "to forget",
-        "to organise parts to work together"
-      ],
-      "correct": 3,
-      "skill": "Vocabulary"
-    },
-    {
-      "stem": "A summary includes …",
-      "options": [
-        "None of the above",
-        "main ideas only",
-        "every detail",
-        "the title"
-      ],
-      "correct": 1,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Summary means …",
-      "options": [
-        "full copy",
-        "translation",
-        "None of the above",
-        "brief restatement"
-      ],
-      "correct": 3,
-      "skill": "Discourse"
-    },
-    {
-      "stem": "Which is correct?",
-      "options": [
-        "She is a doctor, isn't she",
-        "None of the above",
-        "She is a doctor isn't she?",
-        "She is a doctor, isn't she?"
-      ],
-      "correct": 3,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "The comma comes before …",
-      "options": [
-        "the question tag",
-        "the subject",
-        "the verb",
-        "None of the above"
-      ],
-      "correct": 0,
-      "skill": "Punctuation"
-    },
-    {
-      "stem": "Never …… such a beautiful view.",
-      "options": [
-        "I saw",
-        "saw I",
-        "have I seen",
-        "I have seen"
-      ],
-      "correct": 2,
-      "skill": "Grammar"
+      "id": "H2",
+      "label": "استماع H2 — Lecture 19, H2",
+      "audio": "hw/audio/STM-L19-H2.mp3",
+      "script": "Rubric: Lecture Nineteen. Mock homework listening. You will hear this phone call once only. Listen, then choose the best answer for each question.\n\nCoordinator: Good morning, events office. How can I help you?\n\nRana: Hello, I'd like to book a conference room for Tuesday, from nine until twelve.\n\nCoordinator: Room B is free then. How many people are coming?\n\nRana: Thirty people. And we'll need coffee and water for everyone.\n\nCoordinator: Coffee and water for thirty. The room costs six hundred riyals, including the screen and projector.\n\nRana: Oh, wait. My manager just messaged me. Six more colleagues are joining, so that's thirty-six now.\n\nCoordinator: Thirty-six, no problem. Room B seats forty, so you'll still be comfortable. I'll update the coffee order.\n\nRana: Thank you. Can we arrive at eight thirty to set up?\n\nCoordinator: Yes, the room will be open from eight thirty. Please pay at reception when you arrive.",
+      "questions": [
+        {
+          "stem": "How many people will attend in the end?",
+          "options": [
+            "30",
+            "36",
+            "40",
+            "6"
+          ],
+          "correct": 1,
+          "explanation": "(numbers/times) — الشرح: 30 + 6 إضافيين = 36؛ 40 سعة القاعة.",
+          "type": "detail/numbers"
+        },
+        {
+          "stem": "What is included in the 600-riyal price?",
+          "options": [
+            "Coffee and lunch",
+            "Screen and projector",
+            "Water only",
+            "Parking"
+          ],
+          "correct": 1,
+          "explanation": "(detail) — الشرح: الشاشة وجهاز العرض مشمولان.",
+          "type": "detail"
+        },
+        {
+          "stem": "What will the coordinator update?",
+          "options": [
+            "The room",
+            "The coffee order",
+            "The price",
+            "The date"
+          ],
+          "correct": 1,
+          "explanation": "(next action) — الشرح: سيحدّث طلب القهوة للعدد الجديد.",
+          "type": "prediction"
+        }
+      ]
     }
   ]
 }
