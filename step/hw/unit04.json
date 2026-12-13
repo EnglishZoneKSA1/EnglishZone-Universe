@@ -1,8 +1,8 @@
 {
   "id": "hw_unit04",
   "unit": "unit04",
-  "title": "Sleep Studies",
-  "title_ar": "دراسات النوم",
+  "title": "Lecture 04 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 4",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,12 +15,12 @@
         {
           "stem": "What is Sami's problem?",
           "options": [
-            "A fever and stomach pain",
-            "A sore throat and a cough at night",
+            "A fever and stomach pain as mentioned in the talk",
             "A headache",
+            "A sore throat and a cough at night",
             "He cannot sleep"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "تفصيل — حلق يؤلمه وسعال ليلي، دون حرارة ومعدته بخير. | Evidence: \"My throat hurts, and I keep coughing at night... No fever\"",
           "type": "detail"
         },
@@ -28,25 +28,25 @@
           "stem": "How should Sami take the tablets?",
           "options": [
             "Two tablets at once",
-            "One tablet twice a day after food",
-            "One tablet for three weeks",
-            "Twice a day before food"
+            "One tablet for three weeks at the moment",
+            "Twice a day before food",
+            "One tablet twice a day after food"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — فخ twice/two: قرص واحد مرتين يوميًا بعد الطعام، لا قرصان دفعة واحدة. | Evidence: \"One tablet, twice a day, after food. Not two tablets at once.\"",
+          "correct": 3,
+          "explanation": "تفصيل — أرقام — فخ twice/two: قرص واحد مرتين يوميًا بعد الطعام، لا قرصان دفعة واحدة. | Evidence: \"One tablet, twice a day, after food. Not two tablets at once.\"",
           "type": "detail/numbers"
         },
         {
           "stem": "What should Sami do if the cough continues after three days?",
           "options": [
-            "Take more tablets",
             "See a doctor",
+            "Take more tablets",
             "Drink cold water",
             "Stop eating"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "تفصيل — إن بقي السعال بعد ثلاثة أيام فعليه مراجعة الطبيب. | Evidence: \"if the cough stays after three days, please see a doctor.\"",
-          "type": "prediction"
+          "type": "detail"
         }
       ]
     },
@@ -57,7 +57,7 @@
       "script": "Rubric: Lecture Four. Homework listening. You will hear an announcement in a clinic. Listen, then choose the best answer for each question.\n\nAnnouncer: Good morning. Ticket number forty-two, please go to Room Four. Ticket forty-two, Room Four.\n\nAnnouncer: We are sorry: Doctor Hani is delayed by fifteen minutes. His patients, please wait near the pharmacy.\n\nAnnouncer: Patients for Room Four, please listen: from now on, go to Room Fourteen, at the end of the hall. Room Fourteen, not Room Four.\n\nAnnouncer: Ticket twenty-four, your medicine is ready at the pharmacy window. Thank you for waiting.",
       "questions": [
         {
-          "stem": "Which ticket should go to Room Four first?",
+          "stem": "In the first announcement, which ticket was called to Room Four?",
           "options": [
             "Ticket twenty-four",
             "Ticket forty-two",
@@ -65,34 +65,35 @@
             "Ticket fifteen"
           ],
           "correct": 1,
-          "explanation": "تفصيل — فخ forty-two/twenty-four: التذكرة اثنان وأربعون إلى الغرفة أربعة أولًا. | Evidence: \"Ticket number forty-two, please go to Room Four.\"",
+          "explanation": "تفصيل — أرقام — فخ forty-two/twenty-four: التذكرة اثنان وأربعون إلى الغرفة أربعة أولًا. | Evidence: \"Ticket number forty-two, please go to Room Four.\"",
           "type": "detail/numbers"
         },
         {
           "stem": "Why must Doctor Hani's patients wait?",
           "options": [
             "He is at the pharmacy",
-            "He is delayed by fifteen minutes",
             "His room moved",
-            "Their medicine is ready"
+            "He is delayed by fifteen minutes",
+            "Their medicine is ready this time"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "تفصيل — الطبيب متأخر خمس عشرة دقيقة، فينتظر مرضاه قرب الصيدلية. | Evidence: \"Doctor Hani is delayed by fifteen minutes.\"",
           "type": "detail"
         },
         {
           "stem": "Where should Room Four patients go now?",
           "options": [
-            "Room Fourteen at the end of the hall",
             "The pharmacy window",
             "Room Forty",
-            "Home"
+            "Home",
+            "Room Fourteen at the end of the hall"
           ],
-          "correct": 0,
+          "correct": 3,
           "explanation": "تفصيل — أعيد توجيههم إلى الغرفة أربعة عشر في نهاية الممر. | Evidence: \"go to Room Fourteen, at the end of the hall.\"",
-          "type": "prediction"
+          "type": "detail"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Sleep Studies"
 }

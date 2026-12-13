@@ -1,8 +1,8 @@
 {
   "id": "hw_unit16",
   "unit": "unit16",
-  "title": "The Great Wall of China",
-  "title_ar": "سور الصين العظيم",
+  "title": "Lecture 16 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 16",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -21,32 +21,32 @@
             "1,950 riyals"
           ],
           "correct": 2,
-          "explanation": "تفصيل رقمي — الإيجار 1800، والتأمين 900، والموقف 150 إضافية. | Evidence: \"The rent is one thousand eight hundred riyals a month, and the deposit is nine hundred\"",
+          "explanation": "تفصيل — أرقام — الإيجار 1800، والتأمين 900، والموقف 150 إضافية. | Evidence: \"The rent is one thousand eight hundred riyals a month, and the deposit is nine hundred\"",
           "type": "detail/numbers"
         },
         {
-          "stem": "What is included in the rent?",
+          "stem": "Which of these is included in the rent?",
           "options": [
             "Parking and electricity",
-            "Water only",
             "Electricity only",
-            "Parking only"
+            "Parking only",
+            "Water"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "تفصيل — الماء مشمول، والموقف والكهرباء لا. | Evidence: \"Water is included, but electricity is not\"",
           "type": "detail"
         },
         {
           "stem": "When will Lina view the flat, and what must she bring?",
           "options": [
-            "Saturday 4:30, ID only",
-            "Sunday 10:00, employer letter only",
             "Saturday 5:30, ID and employer letter",
+            "Saturday 4:30, ID only",
+            "Sunday 10:00, employer letter only in her opinion",
             "Saturday 5:30, deposit only"
           ],
-          "correct": 2,
-          "explanation": "تنبؤ بالخطوة التالية — 4:30 محجوز، فاختارت 5:30 مع الهوية وخطاب العمل. | Evidence: \"Please bring your ID card and a letter from your employer\"",
-          "type": "prediction"
+          "correct": 0,
+          "explanation": "تفصيل — 4:30 محجوز، فاختارت 5:30 مع الهوية وخطاب العمل. | Evidence: \"Please bring your ID card and a letter from your employer\"",
+          "type": "detail"
         }
       ]
     },
@@ -59,7 +59,7 @@
         {
           "stem": "Why could the receptionist not find Khalid's booking at first?",
           "options": [
-            "It was for one night only",
+            "It was for one night only in his opinion",
             "It was under his brother's name",
             "The hotel was full",
             "He had no ID card"
@@ -72,11 +72,11 @@
           "stem": "How does Khalid feel after showing his ID?",
           "options": [
             "Angry about the room",
-            "Relieved",
             "Confused about breakfast",
+            "Relieved",
             "Worried about the price"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "استنتاج — قال إن ذلك مريح وخاف أن يبحث عن فندق آخر. | Evidence: \"That's a relief! I was worried I'd have to find another hotel tonight\"",
           "type": "inference"
         },
@@ -84,15 +84,16 @@
           "stem": "Which room will Khalid stay in?",
           "options": [
             "A standard room, 512",
-            "A sea-view room, 618",
             "A sea-view room on the first floor",
-            "Room 618 for one night"
+            "Room 618 for one night",
+            "A sea-view room, 618"
           ],
-          "correct": 1,
-          "explanation": "تنبؤ بالخطوة التالية — ترقية لغرفة مطلة على البحر 618 بالطابق السادس. | Evidence: \"upgraded you to a sea-view room on the sixth floor, Room Six One Eight\"",
-          "type": "prediction"
+          "correct": 3,
+          "explanation": "تفصيل — ترقية لغرفة مطلة على البحر 618 بالطابق السادس. | Evidence: \"upgraded you to a sea-view room on the sixth floor, Room Six One Eight\"",
+          "type": "detail"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "The Great Wall of China"
 }

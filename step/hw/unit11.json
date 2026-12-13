@@ -1,8 +1,8 @@
 {
   "id": "hw_unit11",
   "unit": "unit11",
-  "title": "Problems & Solutions",
-  "title_ar": "المشكلات والحلول",
+  "title": "Lecture 11 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 11",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,37 +15,37 @@
         {
           "stem": "What is the first step in the checklist?",
           "options": [
+            "Read the text backwards",
             "Check the verbs",
             "Rest your eyes",
-            "Read the text backwards",
             "Check the numbers"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "تفصيل — الخطوة الأولى قراءة النص من الخلف جملة جملة حتى ترى الكلمات لا القصة. | Evidence: \"First, read it backwards, sentence by sentence.\"",
           "type": "detail"
         },
         {
           "stem": "What should you do after checking numbers and names?",
           "options": [
-            "Send the writing at once",
+            "Send the writing at once in his opinion",
             "Rest your eyes, then come back",
             "Read it backwards again",
             "Change every verb"
           ],
           "correct": 1,
-          "explanation": "تنبؤ بالخطوة التالية — بعد الأرقام والأسماء تأتي إراحة العينين ثم العودة بعين جديدة. | Evidence: \"Then... rest your eyes. Walk away, drink some water, and come back.\"",
-          "type": "prediction"
+          "explanation": "تفصيل — بعد الأرقام والأسماء تأتي إراحة العينين ثم العودة بعين جديدة. | Evidence: \"Then... rest your eyes. Walk away, drink some water, and come back.\"",
+          "type": "detail"
         },
         {
           "stem": "What is the main idea of the checklist?",
           "options": [
             "Good writers never make mistakes.",
-            "Numbers are the only thing to check.",
-            "Writing should always be short.",
-            "Proofreading works best in separate passes with fresh eyes."
+            "Numbers are the only thing to check this time.",
+            "Checking in separate stages, with rested eyes, works best.",
+            "Writing should always be short."
           ],
-          "correct": 3,
-          "explanation": "الفكرة العامة — الفكرة الكاملة: التدقيق دفعات منفصلة، وآخرها القراءة بصوت عالٍ بعين مرتاحة. | Evidence: \"proofread it. Not once... in passes.\"",
+          "correct": 2,
+          "explanation": "فكرة رئيسية — الفكرة الكاملة: التدقيق دفعات منفصلة، وآخرها القراءة بصوت عالٍ بعين مرتاحة. | Evidence: \"proofread it. Not once... in passes.\"",
           "type": "gist"
         }
       ]
@@ -59,13 +59,13 @@
         {
           "stem": "What does Nawal mainly talk about?",
           "options": [
-            "Three common writing mistakes and why they happen",
             "How to start a magazine",
             "Her favourite writers",
-            "How readers choose stories"
+            "How readers choose stories for now",
+            "Three common writing mistakes and why they happen"
           ],
-          "correct": 0,
-          "explanation": "الفكرة العامة — المقابلة كلها عن ثلاثة أخطاء متكررة وسببها عند الكتّاب الجيدين. | Evidence: \"Oh, three old friends. First, writers change tense...\"",
+          "correct": 3,
+          "explanation": "فكرة رئيسية — المقابلة كلها عن ثلاثة أخطاء متكررة وسببها عند الكتّاب الجيدين. | Evidence: \"Oh, three old friends. First, writers change tense...\"",
           "type": "gist"
         },
         {
@@ -83,16 +83,17 @@
         {
           "stem": "Why do good writers make these mistakes, according to Nawal?",
           "options": [
-            "They do not care about readers.",
+            "They do not care about readers in the recording.",
+            "Their attention is on meaning, so grammar endings slip past.",
             "They write only for magazines.",
-            "They are thinking about ideas, not grammar endings.",
             "They never read their work."
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "استنتاج — السبب انشغالهم بالأفكار لا بنهايات الكلمات، وليس إهمالًا. | Evidence: \"they are thinking about ideas, not endings. That is not carelessness\"",
           "type": "inference"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Problems & Solutions"
 }

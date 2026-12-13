@@ -1,8 +1,8 @@
 {
   "id": "hw_unit02",
   "unit": "unit02",
-  "title": "Wolves",
-  "title_ar": "الذئاب",
+  "title": "Lecture 02 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 2",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -16,12 +16,12 @@
           "stem": "What is Huda's main point about reading?",
           "options": [
             "Reading is dying",
-            "Reading is changing, not dying",
             "Phones should be banned in libraries",
+            "Reading is changing, not dying",
             "Novels are too long"
           ],
-          "correct": 1,
-          "explanation": "الفكرة العامة — ترفض فكرة موت القراءة: الناس يقرأون بصور جديدة كالروايات المصورة وكتب الأطفال. | Evidence: \"Reading is changing, not dying.\"",
+          "correct": 2,
+          "explanation": "فكرة رئيسية — ترفض فكرة موت القراءة: الناس يقرأون بصور جديدة كالروايات المصورة وكتب الأطفال. | Evidence: \"Reading is changing, not dying.\"",
           "type": "gist"
         },
         {
@@ -29,23 +29,23 @@
           "options": [
             "Fifty minutes",
             "Five minutes",
-            "Fifteen minutes",
-            "One hour"
+            "One hour",
+            "Fifteen minutes"
           ],
-          "correct": 2,
-          "explanation": "استنتاج — فخ fifteen/fifty: خمس عشرة دقيقة يوميًا مع قصة قصيرة. | Evidence: \"Fifteen minutes a day, with a short story you actually enjoy.\"",
+          "correct": 3,
+          "explanation": "تفصيل — فخ fifteen/fifty: خمس عشرة دقيقة يوميًا مع قصة قصيرة. | Evidence: \"Fifteen minutes a day, with a short story you actually enjoy.\"",
           "type": "detail"
         },
         {
           "stem": "Why does Huda recommend short stories first?",
           "options": [
-            "They are cheaper",
             "A small, enjoyable start can grow into a habit",
+            "They are cheaper",
             "Long novels are banned",
-            "Teenagers dislike stories"
+            "Teenagers dislike stories, according to the speaker"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — البداية الصغيرة الممتعة تنمو بهدوء لتصبح عادة، صفحة بعد صفحة. | Evidence: \"start small... A habit grows quietly, page by page.\"",
+          "correct": 0,
+          "explanation": "استنتاج — البداية الصغيرة الممتعة تنمو بهدوء لتصبح عادة، صفحة بعد صفحة. | Evidence: \"start small... A habit grows quietly, page by page.\"",
           "type": "inference"
         }
       ]
@@ -62,37 +62,38 @@
             "Trees make streets cooler",
             "Cities should plant trees where children walk, changing neighbourhoods",
             "Children should walk in summer",
-            "Streets are three degrees cooler"
+            "Streets are three degrees cooler in the recording"
           ],
           "correct": 1,
-          "explanation": "تفصيل — برودة الشوارع دليل، أما الفكرة فهي زراعة الأشجار حيث يمشي الأطفال فتتغير الأحياء. | Evidence: \"plant them where children walk, and whole neighbourhoods change.\"",
+          "explanation": "فكرة رئيسية — برودة الشوارع دليل، أما الفكرة فهي زراعة الأشجار حيث يمشي الأطفال فتتغير الأحياء. | Evidence: \"plant them where children walk, and whole neighbourhoods change.\"",
           "type": "gist"
         },
         {
           "stem": "Why does Yousef ask his first question?",
           "options": [
-            "To criticise Sara angrily",
-            "To check whether her summary missed the writer's point",
+            "To criticise Sara angrily as mentioned in the talk",
             "To ask about the weather",
+            "To check whether her summary missed the writer's point",
             "To borrow the article"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — سؤاله فضولي لا عدائي: يتحقق إن كان ملخصها فاته مقصد الكاتبة. | Evidence: \"is that really the main point, though?\"",
+          "correct": 2,
+          "explanation": "قصد المتحدث — سؤاله فضولي لا عدائي: يتحقق إن كان ملخصها فاته مقصد الكاتبة. | Evidence: \"is that really the main point, though?\"",
           "type": "function"
         },
         {
           "stem": "How does Sara react to the challenge?",
           "options": [
-            "She refuses to change her summary",
-            "She rethinks and admits she missed the point",
+            "She refuses to change her summary at the moment",
             "She leaves the classroom",
-            "She asks for another article"
+            "She asks for another article",
+            "She rethinks and admits she missed the point"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — تتوقف وتفكر ثم تعترف بصدق أنها فاتتها الفكرة. | Evidence: \"Let me think... I missed that.\"",
+          "correct": 3,
+          "explanation": "استنتاج — تتوقف وتفكر ثم تعترف بصدق أنها فاتتها الفكرة. | Evidence: \"Let me think... I missed that.\"",
           "type": "inference"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Wolves"
 }

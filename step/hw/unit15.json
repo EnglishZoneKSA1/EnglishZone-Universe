@@ -1,8 +1,8 @@
 {
   "id": "hw_unit15",
   "unit": "unit15",
-  "title": "The History of Coffee",
-  "title_ar": "تاريخ القهوة",
+  "title": "Lecture 15 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 15",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -17,7 +17,7 @@
           "options": [
             "Unwilling, not wanting to do something",
             "Unable to speak",
-            "Very shy and quiet by nature",
+            "Very shy and quiet by nature in her opinion",
             "Angry at the floor"
           ],
           "correct": 0,
@@ -30,7 +30,7 @@
             "He spoke loudly.",
             "He stayed silent and looked at the floor.",
             "He left the cafe.",
-            "He opened a dictionary."
+            "He opened a dictionary in his opinion."
           ],
           "correct": 1,
           "explanation": "تفصيل — الدليلان في الجملة: صمته ونظره إلى الأرض. | Evidence: \"he stayed silent and looked at the floor\"",
@@ -39,13 +39,13 @@
         {
           "stem": "What do the friends mainly discover?",
           "options": [
-            "Book clubs need dictionaries.",
+            "Book clubs need dictionaries this time.",
             "Homework is easy on Friday.",
-            "Shy people never speak.",
-            "The sentence around a word can explain it."
+            "The surrounding sentence can reveal a word's meaning.",
+            "Shy people never speak."
           ],
-          "correct": 3,
-          "explanation": "الفكرة العامة — الفكرة: اقرأ أدلة السياق أولًا قبل القاموس لكل كلمة. | Evidence: \"the sentence around the word explained it... the clues were there\"",
+          "correct": 2,
+          "explanation": "فكرة رئيسية — الفكرة: اقرأ أدلة السياق أولًا قبل القاموس لكل كلمة. | Evidence: \"the sentence around the word explained it... the clues were there\"",
           "type": "gist"
         }
       ]
@@ -60,39 +60,40 @@
           "stem": "What does 'fiery' tell the customer, compared with 'spicy'?",
           "options": [
             "No heat at all",
-            "Serious heat, so order carefully",
             "A sweet taste",
-            "A cold dish"
+            "A cold dish",
+            "Serious heat, so order carefully"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "تفصيل — fiery درجة أقوى من spicy: حرارة جدية تستدعي الحذر في الطلب. | Evidence: \"if I write fiery, you expect serious heat, and you order carefully\"",
           "type": "detail"
         },
         {
           "stem": "How is 'tangy' different from 'sour', for Chef Hani?",
           "options": [
+            "Tangy is bright and pleasant.",
             "Tangy means very hot.",
             "Tangy means creamy.",
-            "Tangy is bright and pleasant.",
-            "There is no difference."
+            "There is no difference, according to the speaker."
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "استنتاج — tangy حموضة مشرقة محببة كالليمون الراقص، لا هجوم حامض. | Evidence: \"Tangy is bright, pleasant... like lemon dancing, not attacking.\"",
           "type": "inference"
         },
         {
           "stem": "Why does Chef Hani choose menu words so carefully?",
           "options": [
-            "Because menu words are a promise the kitchen must keep",
-            "To make the menu longer",
+            "To make the menu longer in the recording",
+            "Menu wording makes a promise the kitchen must honour",
             "To hide the real food",
             "To copy other chefs"
           ],
-          "correct": 0,
-          "explanation": "الغرض من العبارة — كلمات القائمة وعد للزبون، والمطبخ ملزم بالوفاء به طبقًا بعد طبق. | Evidence: \"Word choice is a promise. The menu promises, and my kitchen must keep that promise\"",
+          "correct": 1,
+          "explanation": "قصد المتحدث — كلمات القائمة وعد للزبون، والمطبخ ملزم بالوفاء به طبقًا بعد طبق. | Evidence: \"Word choice is a promise. The menu promises, and my kitchen must keep that promise\"",
           "type": "function"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "The History of Coffee"
 }

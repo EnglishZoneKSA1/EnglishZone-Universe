@@ -1,8 +1,8 @@
 {
   "id": "hw_unit19",
   "unit": "unit19",
-  "title": "The Human Brain",
-  "title_ar": "الدماغ البشري",
+  "title": "Lecture 19 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 19",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,13 +15,13 @@
         {
           "stem": "What is the lecture mainly about?",
           "options": [
+            "How green spaces can benefit people's health",
             "How to build benches",
-            "How green spaces can improve health",
-            "Why people sleep badly",
+            "Why people sleep badly in her opinion",
             "How neighbours argue"
           ],
-          "correct": 1,
-          "explanation": "الفكرة العامة — أثر المساحات الخضراء على الصحة. | Evidence: \"can a park make you healthier?\"",
+          "correct": 0,
+          "explanation": "فكرة رئيسية — أثر المساحات الخضراء على الصحة. | Evidence: \"can a park make you healthier?\"",
           "type": "gist"
         },
         {
@@ -30,7 +30,7 @@
             "They walked less",
             "They slept better and felt less stress",
             "They moved away",
-            "They exercised at night"
+            "They exercised at night in his opinion"
           ],
           "correct": 1,
           "explanation": "تفصيل — مشي أكثر ونوم أفضل وتوتر أقل. | Evidence: \"walked more, slept better, and reported less stress\"",
@@ -40,11 +40,11 @@
           "stem": "What was the biggest change, according to Dr Adam?",
           "options": [
             "Exercise",
-            "Meeting neighbours",
             "Sleeping",
+            "Getting to know the people living nearby",
             "Walking speed"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "استنتاج — أكبر تغيير لقاء الجيران لا الرياضة. | Evidence: \"the biggest change was not exercise. It was meeting neighbours\"",
           "type": "inference"
         }
@@ -60,23 +60,23 @@
           "stem": "How many people will attend in the end?",
           "options": [
             "30",
-            "36",
             "40",
-            "6"
+            "6",
+            "36"
           ],
-          "correct": 1,
-          "explanation": "تفصيل رقمي — 30 + 6 إضافيين = 36؛ 40 سعة القاعة. | Evidence: \"Six more colleagues are joining, so that's thirty-six now\"",
+          "correct": 3,
+          "explanation": "تفصيل — أرقام — 30 + 6 إضافيين = 36؛ 40 سعة القاعة. | Evidence: \"Six more colleagues are joining, so that's thirty-six now\"",
           "type": "detail/numbers"
         },
         {
-          "stem": "What is included in the 600-riyal price?",
+          "stem": "What does the coordinator say is included in the 600-riyal price?",
           "options": [
-            "Coffee and lunch",
             "Screen and projector",
+            "Coffee and lunch",
             "Water only",
             "Parking"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "تفصيل — الشاشة وجهاز العرض مشمولان. | Evidence: \"including the screen and projector\"",
           "type": "detail"
         },
@@ -89,10 +89,11 @@
             "The date"
           ],
           "correct": 1,
-          "explanation": "تنبؤ بالخطوة التالية — سيحدّث طلب القهوة للعدد الجديد. | Evidence: \"I'll update the coffee order\"",
-          "type": "prediction"
+          "explanation": "تفصيل — سيحدّث طلب القهوة للعدد الجديد. | Evidence: \"I'll update the coffee order\"",
+          "type": "detail"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "The Human Brain"
 }

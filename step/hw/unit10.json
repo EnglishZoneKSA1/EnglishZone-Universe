@@ -1,8 +1,8 @@
 {
   "id": "hw_unit10",
   "unit": "unit10",
-  "title": "Violence & Aggression",
-  "title_ar": "العنف والعدوانية",
+  "title": "Lecture 10 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 10",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,37 +15,37 @@
         {
           "stem": "What is Rana's main message?",
           "options": [
-            "Lemon water is a complete breakfast.",
-            "Students need real food, especially protein, for steady energy.",
+            "Lemon water is a complete breakfast this time.",
             "Exams should start at noon.",
+            "Students need real food, especially protein, for steady energy.",
             "Bananas are magic."
           ],
-          "correct": 1,
-          "explanation": "تفصيل — رسالتها: ماء الليمون مشروب لا فطور؛ الطالب يحتاج طعامًا حقيقيًا فيه بروتين. | Evidence: \"Lemon water is a drink, not a breakfast... Something simple with protein.\"",
+          "correct": 2,
+          "explanation": "فكرة رئيسية — رسالتها: ماء الليمون مشروب لا فطور؛ الطالب يحتاج طعامًا حقيقيًا فيه بروتين. | Evidence: \"Lemon water is a drink, not a breakfast... Something simple with protein.\"",
           "type": "gist"
         },
         {
           "stem": "Which breakfast does Rana suggest?",
           "options": [
             "Lemon water only",
-            "Yogurt with oats and a banana",
             "Coffee and cake",
-            "Nothing until noon"
+            "Nothing until noon",
+            "Yogurt with oats and a banana"
           ],
-          "correct": 1,
-          "explanation": "استنتاج — اقترحت البيض والخبز أو الزبادي مع الشوفان والموز. | Evidence: \"Or yogurt with oats and a banana.\"",
+          "correct": 3,
+          "explanation": "تفصيل — اقترحت البيض والخبز أو الزبادي مع الشوفان والموز. | Evidence: \"Or yogurt with oats and a banana.\"",
           "type": "detail"
         },
         {
           "stem": "Why does Rana say, no magic?",
           "options": [
-            "To sell a product",
             "To stress that ordinary breakfast, not a fad, is the answer",
-            "To end the interview angrily",
+            "To sell a product",
+            "To end the interview angrily, according to the speaker",
             "To praise lemon water"
           ],
-          "correct": 1,
-          "explanation": "الغرض من العبارة — تنفي الحلول السحرية وتؤكد أن الفطور العادي هو الحل. | Evidence: \"No magic. Just breakfast.\"",
+          "correct": 0,
+          "explanation": "قصد المتحدث — تنفي الحلول السحرية وتؤكد أن الفطور العادي هو الحل. | Evidence: \"No magic. Just breakfast.\"",
           "type": "function"
         }
       ]
@@ -72,27 +72,28 @@
           "stem": "What should residents do with batteries?",
           "options": [
             "Put them in the green bin",
-            "Rinse them and recycle them",
+            "Rinse them and recycle them as mentioned in the talk",
             "Take them to the collection box at the community centre",
             "Leave them on Tuesday"
           ],
           "correct": 2,
           "explanation": "تفصيل — البطاريات ممنوعة في الحاويتين؛ تُسلَّم لصندوق التجميع في المركز المجتمعي. | Evidence: \"batteries must never go in either bin... take batteries to the collection box\"",
-          "type": "prediction"
+          "type": "detail"
         },
         {
           "stem": "When is glass collected?",
           "options": [
             "Tuesday mornings",
-            "Thursday mornings",
             "Every morning",
-            "Only at the community centre"
+            "Only at the community centre",
+            "Thursday mornings"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — الزجاج في الحاوية الخضراء ويُجمع صباح الخميس لا الثلاثاء. | Evidence: \"green bin... collected on Thursday mornings, not Tuesday.\"",
+          "correct": 3,
+          "explanation": "استنتاج — الزجاج في الحاوية الخضراء ويُجمع صباح الخميس لا الثلاثاء. | Evidence: \"green bin... collected on Thursday mornings, not Tuesday.\"",
           "type": "inference"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Violence & Aggression"
 }

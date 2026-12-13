@@ -1,8 +1,8 @@
 {
   "id": "hw_unit05",
   "unit": "unit05",
-  "title": "Obesity & Environment",
-  "title_ar": "السمنة والبيئة",
+  "title": "Lecture 05 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 5",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,13 +15,13 @@
         {
           "stem": "What did the study find?",
           "options": [
-            "Eight hours of sleep is best",
             "Regular sleep times matter more than long sleep",
-            "Students should study all night",
+            "Eight hours of sleep is best",
+            "Students should study all night, according to the speaker",
             "Grades do not depend on sleep"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — النوم المنتظم في مواعيد ثابتة أهم من النوم الطويل وحده. | Evidence: \"Regular sleep mattered more.\"",
+          "correct": 0,
+          "explanation": "فكرة رئيسية — النوم المنتظم في مواعيد ثابتة أهم من النوم الطويل وحده. | Evidence: \"Regular sleep mattered more.\"",
           "type": "gist"
         },
         {
@@ -30,22 +30,22 @@
             "Study all night",
             "Sleep at the normal time after studying",
             "Sleep eighteen hours",
-            "Wake up earlier than usual"
+            "Wake up earlier than usual in the recording"
           ],
           "correct": 1,
-          "explanation": "تفصيل — يدرس ثم ينام في وقته المعتاد، فالذاكرة تستفيد من الانتظام. | Evidence: \"Study, then sleep at your normal time.\"",
+          "explanation": "استنتاج — يدرس ثم ينام في وقته المعتاد، فالذاكرة تستفيد من الانتظام. | Evidence: \"Study, then sleep at your normal time.\"",
           "type": "inference"
         },
         {
           "stem": "How many hours did the regular sleepers in the example sleep?",
           "options": [
             "Eight hours",
-            "Seven hours",
             "Eighteen hours",
+            "Seven hours",
             "Five hours"
           ],
-          "correct": 1,
-          "explanation": "تفصيل رقمي — حتى مع سبع ساعات تذكّروا أكثر بفضل الانتظام، لا ثماني ساعات. | Evidence: \"even with seven hours.\"",
+          "correct": 2,
+          "explanation": "تفصيل — حتى مع سبع ساعات تذكّروا أكثر بفضل الانتظام، لا ثماني ساعات. | Evidence: \"even with seven hours.\"",
           "type": "detail"
         }
       ]
@@ -60,39 +60,40 @@
           "stem": "What must students do first?",
           "options": [
             "Put on goggles",
-            "Tie back long hair and roll up sleeves",
             "Wash their hands",
-            "Open the bottles"
+            "Open the bottles",
+            "Tie back long hair and roll up sleeves"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "تفصيل — الخطوة الأولى ربط الشعر الطويل ورفع الأكمام، قبل النظارات. | Evidence: \"First, tie back long hair and roll up your sleeves.\"",
           "type": "detail"
         },
         {
           "stem": "What should a student do with an unlabelled bottle?",
           "options": [
-            "Open it carefully",
             "Not open it and call the instructor",
+            "Open it carefully",
             "Wash it",
             "Give it to a friend"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "تفصيل — لا يفتحها، بل ينادي المعلمة لتفحصها معه. | Evidence: \"If a bottle has no label, do not open it. Call me\"",
-          "type": "prediction"
+          "type": "detail"
         },
         {
-          "stem": "Why does the instructor repeat the hand-washing step?",
+          "stem": "Why does the instructor emphasise the hand-washing step?",
           "options": [
+            "It takes fifteen minutes in his opinion",
             "It is the step students usually forget",
-            "It takes fifteen minutes",
             "It is the first step",
             "She wants them to eat"
           ],
-          "correct": 0,
-          "explanation": "تفصيل — تكررها لأنها الخطوة التي ينساها الطلاب عادة. | Evidence: \"the step students forget: wash your hands for fifteen seconds\"",
+          "correct": 1,
+          "explanation": "استنتاج — تؤكدها لأنها الخطوة التي ينساها الطلاب عادة. | Evidence: \"the step students forget: wash your hands for fifteen seconds\"",
           "type": "inference"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Obesity & Environment"
 }

@@ -1,8 +1,8 @@
 {
   "id": "hw_unit17",
   "unit": "unit17",
-  "title": "The History of Tea",
-  "title_ar": "تاريخ الشاي",
+  "title": "Lecture 17 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 17",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,12 +15,12 @@
         {
           "stem": "What was Sara's real problem?",
           "options": [
-            "She reads too slowly in general",
-            "She would not leave one difficult point",
+            "She got stuck on a single hard point and would not move on",
+            "She reads too slowly in general, according to the speaker",
             "The passage was too long",
             "She forgot the questions"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "استنتاج — مشكلتها رفض ترك سؤال واحد، لا سرعة القراءة. | Evidence: \"my problem wasn't reading speed. It was refusing to leave one question\"",
           "type": "inference"
         },
@@ -28,11 +28,11 @@
           "stem": "How long did Sara spend on the first passage?",
           "options": [
             "Seven minutes",
-            "Two minutes",
             "Twelve minutes",
+            "Two minutes",
             "Ninety seconds"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "تفصيل — 12 دقيقة على القطعة الأولى. | Evidence: \"I spent twelve minutes on the first passage\"",
           "type": "detail"
         },
@@ -40,13 +40,13 @@
           "stem": "What will they do in the next practice?",
           "options": [
             "Read without a timer",
-            "Use seven minutes per passage, timed by Omar",
             "Skip the questions",
+            "Use seven minutes per passage, timed by Omar",
             "Translate every word"
           ],
-          "correct": 1,
-          "explanation": "تنبؤ بالخطوة التالية — سبع دقائق لكل قطعة وعمر يوقّت. | Evidence: \"try seven minutes per passage. I'll time us both\"",
-          "type": "prediction"
+          "correct": 2,
+          "explanation": "تفصيل — سبع دقائق لكل قطعة وعمر يوقّت. | Evidence: \"try seven minutes per passage. I'll time us both\"",
+          "type": "detail"
         }
       ]
     },
@@ -59,40 +59,41 @@
         {
           "stem": "What is Dr Layla's main point?",
           "options": [
-            "Fast reading is always best",
-            "Speed must match the purpose of reading",
+            "Fast reading is always best at the moment",
             "Students should never pause",
-            "Headings are unimportant"
+            "Headings are unimportant",
+            "Reading speed should suit why you are reading"
           ],
-          "correct": 1,
-          "explanation": "الفكرة العامة — السرعة أداة لا هدف؛ تبطئ للفهم وتسرع للبحث. | Evidence: \"speed is a tool, not a goal\"",
+          "correct": 3,
+          "explanation": "فكرة رئيسية — السرعة أداة لا هدف؛ تبطئ للفهم وتسرع للبحث. | Evidence: \"speed is a tool, not a goal\"",
           "type": "gist"
         },
         {
           "stem": "Why did the fast group do worse?",
           "options": [
-            "The passage was harder for them",
-            "They did not stop to think about meaning",
+            "They rushed past meaning without pausing to think",
+            "The passage was harder for them in her opinion",
             "They read the headings",
             "They took too long"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "استنتاج — أنهوا أولًا لكن تذكّروا أقل وفاتتهم الفكرة. | Evidence: \"they remembered fewer details, and they missed the writer's main point\"",
           "type": "inference"
         },
         {
           "stem": "How much longer did the slower group take?",
           "options": [
-            "Two minutes",
             "Seven minutes",
+            "Two minutes",
             "Ninety seconds",
             "Twelve minutes"
           ],
-          "correct": 0,
+          "correct": 1,
           "explanation": "تفصيل — دقيقتان إضافيتان وإجابات أصح. | Evidence: \"They took two minutes longer, yet they answered more questions correctly\"",
           "type": "detail"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "The History of Tea"
 }

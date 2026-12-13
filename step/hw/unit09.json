@@ -1,8 +1,8 @@
 {
   "id": "hw_unit09",
   "unit": "unit09",
-  "title": "Software Ownership",
-  "title_ar": "ملكية البرمجيات",
+  "title": "Lecture 09 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 9",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,12 +15,12 @@
         {
           "stem": "What is removed when the paper is washed?",
           "options": [
-            "Water and chemicals",
             "Ink and dirt",
+            "Water and chemicals",
             "Plastic and metal",
             "Hot air"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "تفصيل — الغسل يزيل الحبر والأوساخ؛ والبلاستيك والمعدن يُزالان بالغربلة لاحقًا. | Evidence: \"it is washed... so ink and dirt are removed.\"",
           "type": "detail"
         },
@@ -29,23 +29,23 @@
           "options": [
             "It is sorted by type.",
             "It is spread, pressed flat, and dried.",
-            "It is collected from shops.",
+            "It is collected from shops in the recording.",
             "Ink is added again."
           ],
           "correct": 1,
           "explanation": "تفصيل — بعد الغربلة يُفرد اللب ويُضغط ويُجفف بالهواء الساخن. | Evidence: \"the pulp is spread on a moving belt, pressed flat, and dried\"",
-          "type": "prediction"
+          "type": "detail"
         },
         {
           "stem": "What is the talk mainly about?",
           "options": [
-            "Why notebooks are expensive",
-            "The steps by which old paper becomes new paper",
+            "Why notebooks are expensive as mentioned in the talk",
             "How ink is made",
+            "The steps by which old paper becomes new paper",
             "How shops sell paper"
           ],
-          "correct": 1,
-          "explanation": "الفكرة العامة — الحديث يشرح خطوات تحويل الورق القديم إلى جديد بالمبني للمجهول. | Evidence: \"How is old paper turned into new paper?\"",
+          "correct": 2,
+          "explanation": "فكرة رئيسية — الحديث يشرح خطوات تحويل الورق القديم إلى جديد بالمبني للمجهول. | Evidence: \"How is old paper turned into new paper?\"",
           "type": "gist"
         }
       ]
@@ -60,24 +60,24 @@
           "stem": "Why are clean gloves used?",
           "options": [
             "To keep hands warm",
-            "Because oil from fingers can damage the surface",
             "To lift the box faster",
-            "Because visitors demand it"
+            "Because visitors demand it at the moment",
+            "Because oil from fingers can damage the surface"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "تفصيل — زيت الأصابع قد يتلف سطح الزجاج القديم، لذا تُستخدم قفازات نظيفة. | Evidence: \"even the oil from our fingers can damage the surface\"",
           "type": "detail"
         },
         {
           "stem": "What does Huda's method show about museum work?",
           "options": [
-            "Speed matters most.",
             "Care and patience protect fragile objects.",
-            "One person should carry everything.",
+            "Speed matters most.",
+            "One person should carry everything in her opinion.",
             "Photographs replace the object."
           ],
-          "correct": 1,
-          "explanation": "تفصيل — طريقتها كلها صبر وحذر: تصوير، قفازات، رغوة، شخصان، بلا عجلة. | Evidence: \"Two people carry it. Never one. Never in a hurry.\"",
+          "correct": 0,
+          "explanation": "استنتاج — طريقتها كلها صبر وحذر: تصوير، قفازات، رغوة، شخصان، بلا عجلة. | Evidence: \"Two people carry it. Never one. Never in a hurry.\"",
           "type": "inference"
         },
         {
@@ -86,13 +86,14 @@
             "How glass vases are made",
             "How fragile exhibits are prepared, moved, and protected",
             "Why galleries are dark",
-            "How Karim became a visitor"
+            "How Karim became a visitor in his opinion"
           ],
           "correct": 1,
-          "explanation": "الفكرة العامة — المقابلة عن تجهيز القطع الهشة ونقلها وحمايتها. | Evidence: \"photographed... packed in soft foam... light is kept low, and the humidity is checked\"",
+          "explanation": "فكرة رئيسية — المقابلة عن تجهيز القطع الهشة ونقلها وحمايتها. | Evidence: \"photographed... packed in soft foam... light is kept low, and the humidity is checked\"",
           "type": "gist"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Software Ownership"
 }

@@ -1,8 +1,8 @@
 {
   "id": "hw_unit20",
   "unit": "unit20",
-  "title": "The Power of Music",
-  "title_ar": "قوة الموسيقى",
+  "title": "Lecture 20 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 20",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -16,11 +16,11 @@
           "stem": "What should students stop doing by nine o'clock?",
           "options": [
             "Eating",
-            "Studying",
             "Sleeping",
+            "Studying",
             "Packing"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "تفصيل — يتوقف عن المذاكرة 9 مساءً ليرتاح الدماغ. | Evidence: \"stop studying by nine o'clock\"",
           "type": "detail"
         },
@@ -28,24 +28,24 @@
           "stem": "When should students arrive at the test centre?",
           "options": [
             "At the start time",
-            "Thirty minutes before the start",
-            "One hour after breakfast",
-            "The evening before"
+            "One hour after breakfast at the moment",
+            "The evening before",
+            "Thirty minutes before the start"
           ],
-          "correct": 1,
-          "explanation": "تنبؤ بالخطوة التالية — قبل البدء بـ30 دقيقة. | Evidence: \"arrive thirty minutes before the start\"",
-          "type": "prediction"
+          "correct": 3,
+          "explanation": "تفصيل — قبل البدء بـ30 دقيقة. | Evidence: \"arrive thirty minutes before the start\"",
+          "type": "detail"
         },
         {
           "stem": "What is the main purpose of the checklist?",
           "options": [
+            "To help students arrive calm and ready",
             "To teach grammar",
-            "To help students arrive calm and prepared",
-            "To describe the test rooms",
+            "To describe the test rooms in her opinion",
             "To sell a course"
           ],
-          "correct": 1,
-          "explanation": "الفكرة العامة — الوصول هادئًا ومستعدًا. | Evidence: \"Calm is a strategy, not a luxury\"",
+          "correct": 0,
+          "explanation": "فكرة رئيسية — الوصول هادئًا ومستعدًا. | Evidence: \"Calm is a strategy, not a luxury\"",
           "type": "gist"
         }
       ]
@@ -60,23 +60,23 @@
           "stem": "What is Noura's main advice?",
           "options": [
             "Study all night",
-            "Small daily sessions work best",
-            "Avoid listening tracks",
+            "Short sessions every day are most effective",
+            "Avoid listening tracks in his opinion",
             "Use your phone first"
           ],
           "correct": 1,
-          "explanation": "الفكرة العامة — جلسات يومية صغيرة تنتصر. | Evidence: \"small daily sessions\"",
+          "explanation": "فكرة رئيسية — جلسات يومية صغيرة تنتصر. | Evidence: \"small daily sessions\"",
           "type": "gist"
         },
         {
           "stem": "What did Noura do after each listening track?",
           "options": [
             "Took a nap",
-            "Read the script and marked missed words",
             "Did a grammar test",
+            "Read the script and marked missed words",
             "Called a friend"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "تفصيل — تقرأ النص وتعلّم الكلمات الفائتة. | Evidence: \"I read its script and marked the words I had missed\"",
           "type": "detail"
         },
@@ -84,15 +84,16 @@
           "stem": "Why did night-before studying fail her?",
           "options": [
             "It was too easy",
-            "She remembered almost nothing from it",
             "It cost too much",
-            "Karim advised against it"
+            "Karim advised against it for now",
+            "She could recall almost none of it"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "استنتاج — بدا منتجًا لكنها لم تتذكر شيئًا تقريبًا. | Evidence: \"I remembered almost nothing\"",
           "type": "inference"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "The Power of Music"
 }

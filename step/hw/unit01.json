@@ -1,8 +1,8 @@
 {
   "id": "hw_unit01",
   "unit": "unit01",
-  "title": "The Silk Road",
-  "title_ar": "طريق الحرير",
+  "title": "Lecture 01 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 1",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,37 +15,37 @@
         {
           "stem": "What is Noura doing?",
           "options": [
+            "Booking a practice test",
             "Cancelling a class",
-            "Booking a practice test by phone",
             "Asking for a job",
             "Buying headphones"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — نورة تتصل لحجز اختبار تدريبي يوم الخميس. | Evidence: \"I'd like to book a practice test for Thursday, please.\"",
+          "correct": 0,
+          "explanation": "فكرة رئيسية — نورة تحجز اختبار تدريبي يوم الخميس. | Evidence: \"I'd like to book a practice test for Thursday, please.\"",
           "type": "gist"
         },
         {
           "stem": "What must Noura bring with her?",
           "options": [
-            "Headphones",
             "A pencil",
+            "Headphones",
             "Paper",
             "Her ID card"
           ],
-          "correct": 0,
+          "correct": 1,
           "explanation": "تفصيل — المعهد يعطيها الورق والقلم، لكن سماعات الرأس عليها هي. | Evidence: \"Please bring headphones; we cannot lend them on that day.\"",
           "type": "detail"
         },
         {
           "stem": "Why is Noura worried about the seven fifteen time at first?",
           "options": [
-            "Her bus arrives at seven, so she might be late.",
-            "The test is ninety minutes long.",
+            "The test is ninety minutes long as mentioned in the talk.",
             "She cannot pay by card.",
+            "Her bus arrives at seven, so she might be late.",
             "Thursday is a busy day."
           ],
-          "correct": 0,
-          "explanation": "تفصيل — قلقها أن حافلتها تصل الساعة السابعة، فقد تتأخر عن السابعة والربع. | Evidence: \"my bus arrives at seven. Is that too late?\"",
+          "correct": 2,
+          "explanation": "استنتاج — قلقها أن حافلتها تصل الساعة السابعة، فقد تتأخر عن السابعة والربع. | Evidence: \"my bus arrives at seven. Is that too late?\"",
           "type": "inference"
         }
       ]
@@ -57,27 +57,27 @@
       "script": "Rubric: Lecture One. Homework listening. You will hear an announcement at a test centre. Listen, then choose the best answer for each question.\n\nAnnouncer: Good morning, everyone, and welcome to the test centre. Please listen carefully.\n\nAnnouncer: If your family name begins with A to M, please go to Desk Three. Names from N to Z go to Desk Thirteen, near the stairs.\n\nAnnouncer: Before you enter the hall, switch your phone completely off. Silent is not enough, I'm afraid.\n\nAnnouncer: The first section begins in fifteen minutes. If you arrive after it starts, you will be fine, but you must wait outside until the break.\n\nAnnouncer: Please keep your ID card in your hand, not in your bag. Thank you, and good luck to you all.",
       "questions": [
         {
-          "stem": "Where should a candidate named Salim go?",
+          "stem": "Where should a candidate whose family name is Salim go?",
           "options": [
             "Desk Three",
-            "Desk Thirteen",
             "The stairs",
-            "The hall"
+            "The hall",
+            "Desk Thirteen"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "تفصيل — حرف S يقع ضمن N إلى Z، وهؤلاء يذهبون إلى المكتب ثلاثة عشر قرب الدرج. | Evidence: \"Names from N to Z go to Desk Thirteen, near the stairs.\"",
           "type": "detail"
         },
         {
           "stem": "How soon does the first section begin?",
           "options": [
+            "In fifteen minutes",
             "In five minutes",
             "In fifty minutes",
-            "In fifteen minutes",
             "After the break"
           ],
-          "correct": 2,
-          "explanation": "تفصيل — فخ fifteen/fifty: تبدأ بعد خمس عشرة دقيقة. | Evidence: \"The first section begins in fifteen minutes.\"",
+          "correct": 0,
+          "explanation": "تفصيل — أرقام — فخ fifteen/fifty: تبدأ بعد خمس عشرة دقيقة. | Evidence: \"The first section begins in fifteen minutes.\"",
           "type": "detail/numbers"
         },
         {
@@ -90,9 +90,10 @@
           ],
           "correct": 1,
           "explanation": "تفصيل — من يصل بعد البداية ينتظر خارجًا حتى الاستراحة، ولا يدخل مباشرة. | Evidence: \"you must wait outside until the break.\"",
-          "type": "prediction"
+          "type": "detail"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "The Silk Road"
 }

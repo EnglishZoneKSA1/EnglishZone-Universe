@@ -1,8 +1,8 @@
 {
   "id": "hw_unit18",
   "unit": "unit18",
-  "title": "Ancient Egypt",
-  "title_ar": "مصر القديمة",
+  "title": "Lecture 18 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 18",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,12 +15,12 @@
         {
           "stem": "Why has the meeting moved to Room Four?",
           "options": [
-            "The manager prefers it",
-            "The usual room is being painted",
+            "The manager prefers it this time",
             "Room Four is larger",
+            "The usual room is being painted",
             "The laptops are there"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "تفصيل — الغرفة المعتادة تُدهن. | Evidence: \"the usual room was being painted\"",
           "type": "detail"
         },
@@ -29,24 +29,24 @@
           "options": [
             "The room number",
             "The sales file",
-            "The report deadline day",
-            "The reason for moving"
+            "The reason for moving",
+            "Which day the report is due"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "استنتاج — غير متأكدة: الخميس أم الثلاثاء. | Evidence: \"I think she said Thursday, but honestly, it might have been Tuesday\"",
           "type": "inference"
         },
         {
           "stem": "What will Khalid do?",
           "options": [
-            "Print the file only",
             "Ask the manager about the deadline",
+            "Print the file only",
             "Move the meeting back",
             "Wait until Thursday"
           ],
-          "correct": 1,
-          "explanation": "تنبؤ بالخطوة التالية — سيسأل المديرة بنفسه قبل الغداء. | Evidence: \"I'll ask her myself before lunch\"",
-          "type": "prediction"
+          "correct": 0,
+          "explanation": "تفصيل — سيسأل المديرة بنفسه قبل الغداء. | Evidence: \"I'll ask her myself before lunch\"",
+          "type": "detail"
         }
       ]
     },
@@ -59,7 +59,7 @@
         {
           "stem": "Where will today's science lesson be?",
           "options": [
-            "In the usual classroom",
+            "In the usual classroom in the recording",
             "In the laboratory, Room 22",
             "In Room 12",
             "In the library"
@@ -71,28 +71,29 @@
         {
           "stem": "What did the principal ask students to do?",
           "options": [
-            "Bring phones to the laboratory",
-            "Bring a notebook and arrive quietly",
+            "Bring phones to the laboratory as mentioned in the talk",
             "Take a test nearby",
+            "Bring a notebook and arrive quietly",
             "Arrive fifteen minutes early"
           ],
-          "correct": 1,
-          "explanation": "تنبؤ بالخطوة التالية — دفتر ووصول هادئ لأن فصلًا يختبر قريبًا. | Evidence: \"bring a notebook and to arrive quietly\"",
-          "type": "prediction"
+          "correct": 2,
+          "explanation": "تفصيل — دفتر ووصول هادئ لأن فصلًا يختبر قريبًا. | Evidence: \"bring a notebook and to arrive quietly\"",
+          "type": "detail"
         },
         {
           "stem": "When will the lesson start?",
           "options": [
             "10:00",
-            "10:15",
             "10:50",
-            "11:15"
+            "11:15",
+            "10:15"
           ],
-          "correct": 1,
-          "explanation": "تفصيل رقمي — 10:15، بعد المعتاد بـ15 دقيقة. | Evidence: \"start at ten fifteen, fifteen minutes later than usual\"",
+          "correct": 3,
+          "explanation": "تفصيل — أرقام — 10:15، بعد المعتاد بـ15 دقيقة. | Evidence: \"start at ten fifteen, fifteen minutes later than usual\"",
           "type": "detail/numbers"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Ancient Egypt"
 }

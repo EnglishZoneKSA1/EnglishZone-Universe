@@ -1,8 +1,8 @@
 {
   "id": "hw_unit08",
   "unit": "unit08",
-  "title": "Knowledge & Technology",
-  "title_ar": "المعرفة والتكنولوجيا",
+  "title": "Lecture 08 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 8",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -16,37 +16,37 @@
           "stem": "Why does Prof. Tariq ask for the outline?",
           "options": [
             "To punish Sami",
+            "To write the assignment himself as mentioned in the talk",
             "To check Sami has a serious plan before granting time",
-            "To write the assignment himself",
             "To change Sami's job shifts"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — الشرط يتحقق من جدية خطة سامي قبل منحه يومين إضافيين. | Evidence: \"If the outline is serious, the extension is yours.\"",
+          "correct": 2,
+          "explanation": "قصد المتحدث — الشرط يتحقق من جدية خطة سامي قبل منحه يومين إضافيين. | Evidence: \"If the outline is serious, the extension is yours.\"",
           "type": "function"
         },
         {
           "stem": "Why is Sami's writing unfinished?",
           "options": [
             "He lost his ideas.",
-            "His part-time job changed his shifts.",
             "He was ill all week.",
-            "He forgot the assignment existed."
+            "He forgot the assignment existed at the moment.",
+            "His part-time job changed his shifts."
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "تفصيل — تغيّرت مناوبات عمله الجزئي هذا الأسبوع فلم يكمل الكتابة. | Evidence: \"My part-time job changed my shifts this week.\"",
           "type": "detail"
         },
         {
           "stem": "What must Sami send by Friday morning?",
           "options": [
-            "The finished assignment",
             "His outline",
+            "The finished assignment",
             "A letter from his job",
             "Two days of work"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "تفصيل — عليه إرسال مخطط البحث صباح الجمعة. | Evidence: \"Send me your outline by Friday morning.\"",
-          "type": "prediction"
+          "type": "detail"
         }
       ]
     },
@@ -57,10 +57,10 @@
       "script": "Rubric: Lecture Eight. Homework listening. You will hear a campus announcement about a library workshop. Listen, then choose the best answer for each question.\n\nAnnouncer: Attention, students. Tomorrow's library workshop has been moved to a bigger room.\n\nAnnouncer: It will now be held in Room Two Fourteen, not Room Two Forty. Please note the change: Room Two Fourteen.\n\nAnnouncer: The workshop begins at three fifteen, not three fifty. Doors open ten minutes early.\n\nAnnouncer: Registration closes today at noon. After noon, no new names can be added, so please register this morning if you wish to attend.\n\nAnnouncer: Finally, bring your student ID card. Without it, you cannot enter the workshop. Thank you.",
       "questions": [
         {
-          "stem": "Why was the workshop moved?",
+          "stem": "Where will the workshop be held now?",
           "options": [
             "The library closed.",
-            "It needed a bigger room.",
+            "In a bigger room",
             "The teacher changed.",
             "Registration was cancelled."
           ],
@@ -77,22 +77,23 @@
             "Ten minutes after noon"
           ],
           "correct": 2,
-          "explanation": "تفصيل — فخ الوقت: الثالثة والربع لا الثالثة وخمسين؛ والظهر موعد إغلاق التسجيل. | Evidence: \"begins at three fifteen, not three fifty.\"",
+          "explanation": "تفصيل — أرقام — فخ الوقت: الثالثة والربع لا الثالثة وخمسين؛ والظهر موعد إغلاق التسجيل. | Evidence: \"begins at three fifteen, not three fifty.\"",
           "type": "detail/numbers"
         },
         {
           "stem": "What must students bring?",
           "options": [
             "A library book",
-            "Their student ID card",
             "Registration money",
-            "A notebook only"
+            "A notebook only",
+            "Their student ID card"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "تفصيل — يجب إحضار بطاقة الطالب، وبدونها لا دخول. | Evidence: \"bring your student ID card. Without it, you cannot enter.\"",
-          "type": "prediction"
+          "type": "detail"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Knowledge & Technology"
 }

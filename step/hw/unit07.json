@@ -1,8 +1,8 @@
 {
   "id": "hw_unit07",
   "unit": "unit07",
-  "title": "Immigration",
-  "title_ar": "الهجرة",
+  "title": "Lecture 07 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 7",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,19 +15,19 @@
         {
           "stem": "How much is the exchange fee?",
           "options": [
-            "Fifty riyals",
             "Fifteen riyals",
+            "Fifty riyals",
             "Half the ticket price",
             "Twenty riyals"
           ],
-          "correct": 1,
-          "explanation": "تفصيل رقمي — رسوم التبديل خمسة عشر ريالًا لا خمسين؛ ونصف السعر هو ما يسترده عند الإلغاء. | Evidence: \"the fee is fifteen riyals, not fifty.\"",
+          "correct": 0,
+          "explanation": "تفصيل — أرقام — رسوم التبديل خمسة عشر ريالًا لا خمسين؛ ونصف السعر هو ما يسترده عند الإلغاء. | Evidence: \"the fee is fifteen riyals, not fifty.\"",
           "type": "detail/numbers"
         },
         {
           "stem": "What happens if Khalid cancels today?",
           "options": [
-            "He gets all his money back.",
+            "He gets all his money back in his opinion.",
             "He gets half the price back.",
             "He pays fifteen riyals.",
             "He loses his seat only."
@@ -40,13 +40,13 @@
           "stem": "What does Khalid decide to do?",
           "options": [
             "Cancel the ticket",
-            "Take the eight fifteen train",
+            "Take the eight fifteen train this time",
             "Exchange to the ten forty train",
             "Buy a second ticket"
           ],
           "correct": 2,
           "explanation": "تفصيل — اختار التبديل إلى قطار العاشرة وأربعين دقيقة، مقعد أربعة عشر. | Evidence: \"Please change it to ten forty.\"",
-          "type": "prediction"
+          "type": "detail"
         }
       ]
     },
@@ -60,23 +60,23 @@
           "stem": "What does Salma value most?",
           "options": [
             "Machines and speed",
-            "Her team and her neighbourhood",
-            "A place in the big mall",
-            "Higher prices"
+            "A place in the big mall for now",
+            "Higher prices",
+            "Her team and her neighbourhood"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — تفضّل توظيف خبّاز إضافي على فرن أكبر، وترفض الانتقال أو رفع الأسعار وفاءً للحي. | Evidence: \"People come before machines... This neighbourhood trusted me when I was small.\"",
+          "correct": 3,
+          "explanation": "استنتاج — تفضّل توظيف خبّاز إضافي على فرن أكبر، وترفض الانتقال أو رفع الأسعار وفاءً للحي. | Evidence: \"People come before machines... This neighbourhood trusted me when I was small.\"",
           "type": "inference"
         },
         {
           "stem": "What would Salma do first if sales rose?",
           "options": [
-            "Buy a bigger oven",
             "Hire one more baker",
+            "Buy a bigger oven",
             "Move to the mall",
             "Raise prices"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "تفصيل — أول خطوة: توظيف خبّاز إضافي لأن فريقها متعب. | Evidence: \"first, I would hire one more baker.\"",
           "type": "detail"
         },
@@ -86,13 +86,14 @@
             "How to bake bread",
             "How Salma would grow without losing her values",
             "Why queues are long",
-            "How malls attract shops"
+            "How malls attract shops in the recording"
           ],
           "correct": 1,
-          "explanation": "الفكرة العامة — المقابلة عن النمو بشروطها دون خسارة فريقها وحيّها. | Evidence: \"So growth, but on your terms? Exactly.\"",
+          "explanation": "فكرة رئيسية — المقابلة عن النمو بشروطها دون خسارة فريقها وحيّها. | Evidence: \"So growth, but on your terms? Exactly.\"",
           "type": "gist"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Immigration"
 }

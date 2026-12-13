@@ -1,8 +1,8 @@
 {
   "id": "hw_unit03",
   "unit": "unit03",
-  "title": "Canada",
-  "title_ar": "كندا",
+  "title": "Lecture 03 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 3",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,38 +15,38 @@
         {
           "stem": "What is Rana's new appointment time?",
           "options": [
-            "Tuesday at 9:50",
             "Thursday at 9:15",
+            "Tuesday at 9:50",
             "Thursday at 11:00",
             "Tuesday at 9:15"
           ],
-          "correct": 1,
-          "explanation": "تفصيل — فخ nine fifteen/nine fifty ويومان: الموعد الجديد الخميس تسعة وربع. | Evidence: \"moving you from Tuesday nine fifty to Thursday nine fifteen.\"",
+          "correct": 0,
+          "explanation": "تفصيل — أرقام — فخ nine fifteen/nine fifty ويومان: الموعد الجديد الخميس تسعة وربع. | Evidence: \"moving you from Tuesday nine fifty to Thursday nine fifteen.\"",
           "type": "detail/numbers"
         },
         {
           "stem": "Why does Rana need to move the appointment?",
           "options": [
+            "She has a class at eleven in his opinion",
             "She has an exam on Tuesday morning",
-            "She has a class at eleven",
             "The clinic is closed",
             "She feels fine"
           ],
-          "correct": 0,
+          "correct": 1,
           "explanation": "تفصيل — عندها امتحان صباح الثلاثاء، وهو موعدها الأصلي. | Evidence: \"I have an exam that morning.\"",
           "type": "detail"
         },
         {
           "stem": "What should Rana do on Thursday?",
           "options": [
-            "Arrive ten minutes early",
             "Call the clinic again",
             "Bring her exam",
+            "Arrive ten minutes early",
             "Arrive at eleven"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "تفصيل — طلب منها الحضور قبل الموعد بعشر دقائق. | Evidence: \"Please arrive ten minutes early.\"",
-          "type": "prediction"
+          "type": "detail"
         }
       ]
     },
@@ -60,39 +60,40 @@
           "stem": "How often does Dina train now?",
           "options": [
             "Ten minutes a day",
-            "Five days a week",
             "Fifteen days a month",
-            "Only on Fridays"
+            "Only on Fridays",
+            "Five days a week"
           ],
-          "correct": 1,
-          "explanation": "تفصيل رقمي — روتينها الحالي خمسة أيام أسبوعيًا، وخمسة عشر كيلومترًا يوم الجمعة. | Evidence: \"Now I train five days a week.\"",
+          "correct": 3,
+          "explanation": "تفصيل — روتينها الحالي خمسة أيام أسبوعيًا، وخمسة عشر كيلومترًا يوم الجمعة. | Evidence: \"Now I train five days a week.\"",
           "type": "detail"
         },
         {
           "stem": "How has Dina's attitude to running changed?",
           "options": [
-            "She still hates it",
             "She went from hating it to loving the training",
+            "She still hates it",
             "She only runs for her teacher",
-            "She wants to stop after the final"
+            "She wants to stop after the final, according to the speaker"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "استنتاج — كانت تكره الجري وتأتي أخيرة، والآن تحب صباحات التدريب الهادئة. | Evidence: \"I used to hate running! ... I love the quiet mornings.\"",
           "type": "inference"
         },
         {
           "stem": "What is the interview mainly about?",
           "options": [
-            "Winning a national final",
+            "Winning a national final in the recording",
             "How Dina's running life has changed and her next goal",
             "Running at school",
             "Training on Fridays"
           ],
           "correct": 1,
-          "explanation": "الفكرة العامة — المقابلة تتبع تحولها من البداية إلى الروتين الحالي ثم هدفها القادم. | Evidence: \"How did you start? ... What is your next goal?\"",
+          "explanation": "فكرة رئيسية — المقابلة تتبع تحولها من البداية إلى الروتين الحالي ثم هدفها القادم. | Evidence: \"How did you start? ... What is your next goal?\"",
           "type": "gist"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Canada"
 }

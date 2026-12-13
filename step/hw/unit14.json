@@ -1,8 +1,8 @@
 {
   "id": "hw_unit14",
   "unit": "unit14",
-  "title": "The Amazon Rainforest",
-  "title_ar": "غابة الأمازون",
+  "title": "Lecture 14 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 14",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -15,12 +15,12 @@
         {
           "stem": "Why does Dina train at five in the morning?",
           "options": [
-            "She prefers swimming before it gets crowded.",
             "The pool is cheaper then.",
             "Her coach arrives then.",
-            "Breakfast is served there."
+            "She prefers swimming before it gets crowded.",
+            "Breakfast is served there this time."
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "تفصيل — تفضل السباحة قبل الازدحام حيث الماء هادئ وتسمع تنفسها. | Evidence: \"I prefer swimming before the pool gets crowded.\"",
           "type": "detail"
         },
@@ -28,23 +28,23 @@
           "stem": "What is the interview mainly about?",
           "options": [
             "How to build a pool",
-            "Why breakfast is important",
+            "Why breakfast is important for now",
             "Karim's swimming lessons",
             "Dina's morning training and her goal for this year"
           ],
           "correct": 3,
-          "explanation": "الفكرة العامة — المقابلة عن تدريبها الصباحي وهدفها: إنهاء السباق الطويل دون توقف وربما ميدالية. | Evidence: \"what do you hope to achieve this year? / I hope to finish strong\"",
+          "explanation": "فكرة رئيسية — المقابلة عن تدريبها الصباحي وهدفها: إنهاء السباق الطويل دون توقف وربما ميدالية. | Evidence: \"what do you hope to achieve this year? / I hope to finish strong\"",
           "type": "gist"
         },
         {
           "stem": "How does Dina feel about early training?",
           "options": [
-            "She loves getting up early.",
+            "Getting up is hard, but she loves having trained.",
+            "She loves getting up early, according to the speaker.",
             "She wants to stop training.",
-            "She hates leaving bed but loves finishing training.",
             "She feels nothing about it."
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "استنتاج — تكره ترك السرير لكنها تحب شعور إنهاء التدريب قبل الفطور. | Evidence: \"I hate leaving my warm bed. But I love finishing my training\"",
           "type": "inference"
         }
@@ -59,7 +59,7 @@
         {
           "stem": "Which room does Omar choose?",
           "options": [
-            "The larger room near the lift",
+            "The larger room near the lift in the recording",
             "The smaller, quieter room far from the lift",
             "A room on the third floor",
             "No room; he cancels"
@@ -73,26 +73,27 @@
           "options": [
             "550 riyals",
             "615 riyals",
-            "650 riyals",
-            "515 riyals"
+            "515 riyals",
+            "650 riyals"
           ],
-          "correct": 3,
-          "explanation": "تفصيل رقمي — الغرفة الهادئة 515 ومكررة رقمًا رقمًا؛ 650 سعر الغرفة الأكبر. | Evidence: \"five hundred and fifteen. Five one five.\"",
+          "correct": 2,
+          "explanation": "تفصيل — أرقام — الغرفة الهادئة 515 ومكررة رقمًا رقمًا؛ 650 سعر الغرفة الأكبر. | Evidence: \"five hundred and fifteen. Five one five.\"",
           "type": "detail/numbers"
         },
         {
           "stem": "What will the receptionist do?",
           "options": [
-            "Move Omar's booking to Room 512",
             "Cancel his booking",
-            "Send breakfast to his room now",
-            "Move him near the lift"
+            "Send breakfast to his room now at the moment",
+            "Move him near the lift",
+            "Move Omar's booking to Room 512"
           ],
-          "correct": 0,
-          "explanation": "تنبؤ بالخطوة التالية — ستنقل حجزه إلى الغرفة 512 في الطابق الخامس، والفطور مشمول. | Evidence: \"I will move your booking to Room Five Twelve\"",
-          "type": "prediction"
+          "correct": 3,
+          "explanation": "تفصيل — ستنقل حجزه إلى الغرفة 512 في الطابق الخامس، والفطور مشمول. | Evidence: \"I will move your booking to Room Five Twelve\"",
+          "type": "detail"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "The Amazon Rainforest"
 }

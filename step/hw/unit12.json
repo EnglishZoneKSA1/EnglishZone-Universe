@@ -1,8 +1,8 @@
 {
   "id": "hw_unit12",
   "unit": "unit12",
-  "title": "Matryoshka",
-  "title_ar": "الدمية الروسية",
+  "title": "Lecture 12 — Homework Listening",
+  "title_ar": "استماع الواجب — المحاضرة 12",
   "minutes": 7,
   "mode": "listening-only",
   "items": [
@@ -17,11 +17,11 @@
           "options": [
             "250 riyals",
             "350 riyals",
-            "450 riyals",
-            "300 riyals"
+            "300 riyals",
+            "450 riyals"
           ],
-          "correct": 3,
-          "explanation": "تفصيل رقمي — 900 ناقص 350 طباعة وناقص 250 ضيافة يساوي 300 للجوائز. | Evidence: \"Nine hundred, minus three fifty, minus two fifty... three hundred.\"",
+          "correct": 2,
+          "explanation": "تفصيل — أرقام — 900 ناقص 350 طباعة وناقص 250 ضيافة يساوي 300 للجوائز. | Evidence: \"Nine hundred, minus three fifty, minus two fifty... three hundred.\"",
           "type": "detail/numbers"
         },
         {
@@ -29,24 +29,24 @@
           "options": [
             "Khalid recommended it.",
             "It is near the office.",
-            "She saw a sample of their work.",
-            "It prints faster."
+            "It prints faster.",
+            "She had seen a sample of their work."
           ],
-          "correct": 2,
-          "explanation": "تفصيل — رأت عيّنة من عملهم أمس، فالجودة مضمونة رغم السعر الأقل. | Evidence: \"I saw a sample yesterday.\"",
+          "correct": 3,
+          "explanation": "تفصيل — رأت عيّنة من عملهم أمس، فرأت عيّنة فاطمأنت إلى الجودة رغم السعر الأقل. | Evidence: \"I saw a sample yesterday.\"",
           "type": "detail"
         },
         {
           "stem": "What will Khalid do today?",
           "options": [
-            "Order the refreshments",
             "Book the cheaper printer",
+            "Order the refreshments",
             "Buy the prizes",
             "Print the booklets himself"
           ],
-          "correct": 1,
-          "explanation": "تنبؤ بالخطوة التالية — خالد يحجز المطبعة الأرخص اليوم، ومايا تطلب الضيافة. | Evidence: \"Shall I book the cheaper printer today? / Yes, please.\"",
-          "type": "prediction"
+          "correct": 0,
+          "explanation": "تفصيل — خالد يحجز المطبعة الأرخص اليوم، ومايا تطلب الضيافة. | Evidence: \"Shall I book the cheaper printer today? / Yes, please.\"",
+          "type": "detail"
         }
       ]
     },
@@ -60,39 +60,40 @@
           "stem": "What time does the morning shift begin from Monday?",
           "options": [
             "7:15",
-            "8:00",
             "7:30",
+            "8:00",
             "9:15"
           ],
-          "correct": 2,
-          "explanation": "تفصيل رقمي — الوردية الصباحية تبدأ 7:30 لا 8:00؛ و9:15 نهاية الوردية المسائية. | Evidence: \"the morning shift begins at seven thirty, not eight\"",
+          "correct": 1,
+          "explanation": "تفصيل — أرقام — الوردية الصباحية تبدأ 7:30 لا 8:00؛ و9:15 نهاية الوردية المسائية. | Evidence: \"the morning shift begins at seven thirty, not eight\"",
           "type": "detail/numbers"
         },
         {
           "stem": "Why will the canteen be closed?",
           "options": [
-            "For repairs",
             "For a staff party",
             "Because of a holiday",
+            "For repairs",
             "For cleaning the street"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "تفصيل — المقصف مغلق الأربعاء والخميس بسبب الإصلاحات. | Evidence: \"the canteen will be closed for repairs on Wednesday and Thursday\"",
           "type": "detail"
         },
         {
           "stem": "What must staff who want overtime do?",
           "options": [
-            "Bring their lunch on Thursday",
+            "Bring their lunch on Thursday for now",
             "Work the morning shift",
             "Call the canteen",
             "Sign the list in Room Six before five o'clock on Thursday"
           ],
           "correct": 3,
-          "explanation": "تنبؤ بالخطوة التالية — التسجيل في قائمة الغرفة ستة قبل الخامسة يوم الخميس، والموعد مكرر للتأكيد. | Evidence: \"sign the list in Room Six before five o'clock on Thursday\"",
-          "type": "prediction"
+          "explanation": "تفصيل — التسجيل في قائمة الغرفة ستة قبل الخامسة يوم الخميس، والموعد مكرر للتأكيد. | Evidence: \"sign the list in Room Six before five o'clock on Thursday\"",
+          "type": "detail"
         }
       ]
     }
-  ]
+  ],
+  "reading_title": "Matryoshka"
 }
