@@ -21,7 +21,7 @@
             "Bananas are magic."
           ],
           "correct": 1,
-          "explanation": "رسالتها: ماء الليمون مشروب لا فطور؛ الطالب يحتاج طعامًا حقيقيًا فيه بروتين. | Evidence: \"Lemon water is a drink, not a breakfast... Something simple with protein.\"",
+          "explanation": "تفصيل — رسالتها: ماء الليمون مشروب لا فطور؛ الطالب يحتاج طعامًا حقيقيًا فيه بروتين. | Evidence: \"Lemon water is a drink, not a breakfast... Something simple with protein.\"",
           "type": "gist"
         },
         {
@@ -33,7 +33,7 @@
             "Nothing until noon"
           ],
           "correct": 1,
-          "explanation": "اقترحت البيض والخبز أو الزبادي مع الشوفان والموز. | Evidence: \"Or yogurt with oats and a banana.\"",
+          "explanation": "استنتاج — اقترحت البيض والخبز أو الزبادي مع الشوفان والموز. | Evidence: \"Or yogurt with oats and a banana.\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "To praise lemon water"
           ],
           "correct": 1,
-          "explanation": "تنفي الحلول السحرية وتؤكد أن الفطور العادي هو الحل. | Evidence: \"No magic. Just breakfast.\"",
+          "explanation": "الغرض من العبارة — تنفي الحلول السحرية وتؤكد أن الفطور العادي هو الحل. | Evidence: \"No magic. Just breakfast.\"",
           "type": "function"
         }
       ]
@@ -65,7 +65,7 @@
             "Food waste"
           ],
           "correct": 1,
-          "explanation": "الحاوية الزرقاء للورق والكرتون وتُجمع صباح الثلاثاء. | Evidence: \"The blue bin is for paper and cardboard.\"",
+          "explanation": "تفصيل — الحاوية الزرقاء للورق والكرتون وتُجمع صباح الثلاثاء. | Evidence: \"The blue bin is for paper and cardboard.\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "Leave them on Tuesday"
           ],
           "correct": 2,
-          "explanation": "البطاريات ممنوعة في الحاويتين؛ تُسلَّم لصندوق التجميع في المركز المجتمعي. | Evidence: \"batteries must never go in either bin... take batteries to the collection box\"",
+          "explanation": "تفصيل — البطاريات ممنوعة في الحاويتين؛ تُسلَّم لصندوق التجميع في المركز المجتمعي. | Evidence: \"batteries must never go in either bin... take batteries to the collection box\"",
           "type": "prediction"
         },
         {
@@ -89,7 +89,7 @@
             "Only at the community centre"
           ],
           "correct": 1,
-          "explanation": "الزجاج في الحاوية الخضراء ويُجمع صباح الخميس لا الثلاثاء. | Evidence: \"green bin... collected on Thursday mornings, not Tuesday.\"",
+          "explanation": "تفصيل — الزجاج في الحاوية الخضراء ويُجمع صباح الخميس لا الثلاثاء. | Evidence: \"green bin... collected on Thursday mornings, not Tuesday.\"",
           "type": "inference"
         }
       ]

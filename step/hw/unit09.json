@@ -21,7 +21,7 @@
             "Hot air"
           ],
           "correct": 1,
-          "explanation": "الغسل يزيل الحبر والأوساخ؛ والبلاستيك والمعدن يُزالان بالغربلة لاحقًا. | Evidence: \"it is washed... so ink and dirt are removed.\"",
+          "explanation": "تفصيل — الغسل يزيل الحبر والأوساخ؛ والبلاستيك والمعدن يُزالان بالغربلة لاحقًا. | Evidence: \"it is washed... so ink and dirt are removed.\"",
           "type": "detail"
         },
         {
@@ -33,7 +33,7 @@
             "Ink is added again."
           ],
           "correct": 1,
-          "explanation": "بعد الغربلة يُفرد اللب ويُضغط ويُجفف بالهواء الساخن. | Evidence: \"the pulp is spread on a moving belt, pressed flat, and dried\"",
+          "explanation": "تفصيل — بعد الغربلة يُفرد اللب ويُضغط ويُجفف بالهواء الساخن. | Evidence: \"the pulp is spread on a moving belt, pressed flat, and dried\"",
           "type": "prediction"
         },
         {
@@ -45,7 +45,7 @@
             "How shops sell paper"
           ],
           "correct": 1,
-          "explanation": "الحديث يشرح خطوات تحويل الورق القديم إلى جديد بالمبني للمجهول. | Evidence: \"How is old paper turned into new paper?\"",
+          "explanation": "الفكرة العامة — الحديث يشرح خطوات تحويل الورق القديم إلى جديد بالمبني للمجهول. | Evidence: \"How is old paper turned into new paper?\"",
           "type": "gist"
         }
       ]
@@ -65,7 +65,7 @@
             "Because visitors demand it"
           ],
           "correct": 1,
-          "explanation": "زيت الأصابع قد يتلف سطح الزجاج القديم، لذا تُستخدم قفازات نظيفة. | Evidence: \"even the oil from our fingers can damage the surface\"",
+          "explanation": "تفصيل — زيت الأصابع قد يتلف سطح الزجاج القديم، لذا تُستخدم قفازات نظيفة. | Evidence: \"even the oil from our fingers can damage the surface\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "Photographs replace the object."
           ],
           "correct": 1,
-          "explanation": "طريقتها كلها صبر وحذر: تصوير، قفازات، رغوة، شخصان، بلا عجلة. | Evidence: \"Two people carry it. Never one. Never in a hurry.\"",
+          "explanation": "تفصيل — طريقتها كلها صبر وحذر: تصوير، قفازات، رغوة، شخصان، بلا عجلة. | Evidence: \"Two people carry it. Never one. Never in a hurry.\"",
           "type": "inference"
         },
         {
@@ -89,7 +89,7 @@
             "How Karim became a visitor"
           ],
           "correct": 1,
-          "explanation": "المقابلة عن تجهيز القطع الهشة ونقلها وحمايتها. | Evidence: \"photographed... packed in soft foam... light is kept low, and the humidity is checked\"",
+          "explanation": "الفكرة العامة — المقابلة عن تجهيز القطع الهشة ونقلها وحمايتها. | Evidence: \"photographed... packed in soft foam... light is kept low, and the humidity is checked\"",
           "type": "gist"
         }
       ]

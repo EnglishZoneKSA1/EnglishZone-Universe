@@ -21,7 +21,7 @@
             "Novels are too long"
           ],
           "correct": 1,
-          "explanation": "ترفض فكرة موت القراءة: الناس يقرأون بصور جديدة كالروايات المصورة وكتب الأطفال. | Evidence: \"Reading is changing, not dying.\"",
+          "explanation": "الفكرة العامة — ترفض فكرة موت القراءة: الناس يقرأون بصور جديدة كالروايات المصورة وكتب الأطفال. | Evidence: \"Reading is changing, not dying.\"",
           "type": "gist"
         },
         {
@@ -33,7 +33,7 @@
             "One hour"
           ],
           "correct": 2,
-          "explanation": "فخ fifteen/fifty: خمس عشرة دقيقة يوميًا مع قصة قصيرة. | Evidence: \"Fifteen minutes a day, with a short story you actually enjoy.\"",
+          "explanation": "استنتاج — فخ fifteen/fifty: خمس عشرة دقيقة يوميًا مع قصة قصيرة. | Evidence: \"Fifteen minutes a day, with a short story you actually enjoy.\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "Teenagers dislike stories"
           ],
           "correct": 1,
-          "explanation": "البداية الصغيرة الممتعة تنمو بهدوء لتصبح عادة، صفحة بعد صفحة. | Evidence: \"start small... A habit grows quietly, page by page.\"",
+          "explanation": "تفصيل — البداية الصغيرة الممتعة تنمو بهدوء لتصبح عادة، صفحة بعد صفحة. | Evidence: \"start small... A habit grows quietly, page by page.\"",
           "type": "inference"
         }
       ]
@@ -65,7 +65,7 @@
             "Streets are three degrees cooler"
           ],
           "correct": 1,
-          "explanation": "برودة الشوارع دليل، أما الفكرة فهي زراعة الأشجار حيث يمشي الأطفال فتتغير الأحياء. | Evidence: \"plant them where children walk, and whole neighbourhoods change.\"",
+          "explanation": "تفصيل — برودة الشوارع دليل، أما الفكرة فهي زراعة الأشجار حيث يمشي الأطفال فتتغير الأحياء. | Evidence: \"plant them where children walk, and whole neighbourhoods change.\"",
           "type": "gist"
         },
         {
@@ -77,7 +77,7 @@
             "To borrow the article"
           ],
           "correct": 1,
-          "explanation": "سؤاله فضولي لا عدائي: يتحقق إن كان ملخصها فاته مقصد الكاتبة. | Evidence: \"is that really the main point, though?\"",
+          "explanation": "تفصيل — سؤاله فضولي لا عدائي: يتحقق إن كان ملخصها فاته مقصد الكاتبة. | Evidence: \"is that really the main point, though?\"",
           "type": "function"
         },
         {
@@ -89,7 +89,7 @@
             "She asks for another article"
           ],
           "correct": 1,
-          "explanation": "تتوقف وتفكر ثم تعترف بصدق أنها فاتتها الفكرة. | Evidence: \"Let me think... I missed that.\"",
+          "explanation": "تفصيل — تتوقف وتفكر ثم تعترف بصدق أنها فاتتها الفكرة. | Evidence: \"Let me think... I missed that.\"",
           "type": "inference"
         }
       ]

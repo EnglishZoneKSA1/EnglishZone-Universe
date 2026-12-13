@@ -21,7 +21,7 @@
             "He cannot sleep"
           ],
           "correct": 1,
-          "explanation": "حلق يؤلمه وسعال ليلي، دون حرارة ومعدته بخير. | Evidence: \"My throat hurts, and I keep coughing at night... No fever\"",
+          "explanation": "تفصيل — حلق يؤلمه وسعال ليلي، دون حرارة ومعدته بخير. | Evidence: \"My throat hurts, and I keep coughing at night... No fever\"",
           "type": "detail"
         },
         {
@@ -33,7 +33,7 @@
             "Twice a day before food"
           ],
           "correct": 1,
-          "explanation": "فخ twice/two: قرص واحد مرتين يوميًا بعد الطعام، لا قرصان دفعة واحدة. | Evidence: \"One tablet, twice a day, after food. Not two tablets at once.\"",
+          "explanation": "تفصيل — فخ twice/two: قرص واحد مرتين يوميًا بعد الطعام، لا قرصان دفعة واحدة. | Evidence: \"One tablet, twice a day, after food. Not two tablets at once.\"",
           "type": "detail/numbers"
         },
         {
@@ -45,7 +45,7 @@
             "Stop eating"
           ],
           "correct": 1,
-          "explanation": "إن بقي السعال بعد ثلاثة أيام فعليه مراجعة الطبيب. | Evidence: \"if the cough stays after three days, please see a doctor.\"",
+          "explanation": "تفصيل — إن بقي السعال بعد ثلاثة أيام فعليه مراجعة الطبيب. | Evidence: \"if the cough stays after three days, please see a doctor.\"",
           "type": "prediction"
         }
       ]
@@ -65,7 +65,7 @@
             "Ticket fifteen"
           ],
           "correct": 1,
-          "explanation": "فخ forty-two/twenty-four: التذكرة اثنان وأربعون إلى الغرفة أربعة أولًا. | Evidence: \"Ticket number forty-two, please go to Room Four.\"",
+          "explanation": "تفصيل — فخ forty-two/twenty-four: التذكرة اثنان وأربعون إلى الغرفة أربعة أولًا. | Evidence: \"Ticket number forty-two, please go to Room Four.\"",
           "type": "detail/numbers"
         },
         {
@@ -77,7 +77,7 @@
             "Their medicine is ready"
           ],
           "correct": 1,
-          "explanation": "الطبيب متأخر خمس عشرة دقيقة، فينتظر مرضاه قرب الصيدلية. | Evidence: \"Doctor Hani is delayed by fifteen minutes.\"",
+          "explanation": "تفصيل — الطبيب متأخر خمس عشرة دقيقة، فينتظر مرضاه قرب الصيدلية. | Evidence: \"Doctor Hani is delayed by fifteen minutes.\"",
           "type": "detail"
         },
         {
@@ -89,7 +89,7 @@
             "Home"
           ],
           "correct": 0,
-          "explanation": "أعيد توجيههم إلى الغرفة أربعة عشر في نهاية الممر. | Evidence: \"go to Room Fourteen, at the end of the hall.\"",
+          "explanation": "تفصيل — أعيد توجيههم إلى الغرفة أربعة عشر في نهاية الممر. | Evidence: \"go to Room Fourteen, at the end of the hall.\"",
           "type": "prediction"
         }
       ]

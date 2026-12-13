@@ -21,7 +21,7 @@
             "Tuesday at 9:15"
           ],
           "correct": 1,
-          "explanation": "فخ nine fifteen/nine fifty ويومان: الموعد الجديد الخميس تسعة وربع. | Evidence: \"moving you from Tuesday nine fifty to Thursday nine fifteen.\"",
+          "explanation": "تفصيل — فخ nine fifteen/nine fifty ويومان: الموعد الجديد الخميس تسعة وربع. | Evidence: \"moving you from Tuesday nine fifty to Thursday nine fifteen.\"",
           "type": "detail/numbers"
         },
         {
@@ -33,7 +33,7 @@
             "She feels fine"
           ],
           "correct": 0,
-          "explanation": "عندها امتحان صباح الثلاثاء، وهو موعدها الأصلي. | Evidence: \"I have an exam that morning.\"",
+          "explanation": "تفصيل — عندها امتحان صباح الثلاثاء، وهو موعدها الأصلي. | Evidence: \"I have an exam that morning.\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "Arrive at eleven"
           ],
           "correct": 0,
-          "explanation": "طلب منها الحضور قبل الموعد بعشر دقائق. | Evidence: \"Please arrive ten minutes early.\"",
+          "explanation": "تفصيل — طلب منها الحضور قبل الموعد بعشر دقائق. | Evidence: \"Please arrive ten minutes early.\"",
           "type": "prediction"
         }
       ]
@@ -65,7 +65,7 @@
             "Only on Fridays"
           ],
           "correct": 1,
-          "explanation": "روتينها الحالي خمسة أيام أسبوعيًا، وخمسة عشر كيلومترًا يوم الجمعة. | Evidence: \"Now I train five days a week.\"",
+          "explanation": "تفصيل رقمي — روتينها الحالي خمسة أيام أسبوعيًا، وخمسة عشر كيلومترًا يوم الجمعة. | Evidence: \"Now I train five days a week.\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "She wants to stop after the final"
           ],
           "correct": 1,
-          "explanation": "كانت تكره الجري وتأتي أخيرة، والآن تحب صباحات التدريب الهادئة. | Evidence: \"I used to hate running! ... I love the quiet mornings.\"",
+          "explanation": "استنتاج — كانت تكره الجري وتأتي أخيرة، والآن تحب صباحات التدريب الهادئة. | Evidence: \"I used to hate running! ... I love the quiet mornings.\"",
           "type": "inference"
         },
         {
@@ -89,7 +89,7 @@
             "Training on Fridays"
           ],
           "correct": 1,
-          "explanation": "المقابلة تتبع تحولها من البداية إلى الروتين الحالي ثم هدفها القادم. | Evidence: \"How did you start? ... What is your next goal?\"",
+          "explanation": "الفكرة العامة — المقابلة تتبع تحولها من البداية إلى الروتين الحالي ثم هدفها القادم. | Evidence: \"How did you start? ... What is your next goal?\"",
           "type": "gist"
         }
       ]

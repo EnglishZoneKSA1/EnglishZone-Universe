@@ -21,7 +21,7 @@
             "Grades do not depend on sleep"
           ],
           "correct": 1,
-          "explanation": "النوم المنتظم في مواعيد ثابتة أهم من النوم الطويل وحده. | Evidence: \"Regular sleep mattered more.\"",
+          "explanation": "تفصيل — النوم المنتظم في مواعيد ثابتة أهم من النوم الطويل وحده. | Evidence: \"Regular sleep mattered more.\"",
           "type": "gist"
         },
         {
@@ -33,7 +33,7 @@
             "Wake up earlier than usual"
           ],
           "correct": 1,
-          "explanation": "يدرس ثم ينام في وقته المعتاد، فالذاكرة تستفيد من الانتظام. | Evidence: \"Study, then sleep at your normal time.\"",
+          "explanation": "تفصيل — يدرس ثم ينام في وقته المعتاد، فالذاكرة تستفيد من الانتظام. | Evidence: \"Study, then sleep at your normal time.\"",
           "type": "inference"
         },
         {
@@ -45,7 +45,7 @@
             "Five hours"
           ],
           "correct": 1,
-          "explanation": "حتى مع سبع ساعات تذكّروا أكثر بفضل الانتظام، لا ثماني ساعات. | Evidence: \"even with seven hours.\"",
+          "explanation": "تفصيل رقمي — حتى مع سبع ساعات تذكّروا أكثر بفضل الانتظام، لا ثماني ساعات. | Evidence: \"even with seven hours.\"",
           "type": "detail"
         }
       ]
@@ -65,7 +65,7 @@
             "Open the bottles"
           ],
           "correct": 1,
-          "explanation": "الخطوة الأولى ربط الشعر الطويل ورفع الأكمام، قبل النظارات. | Evidence: \"First, tie back long hair and roll up your sleeves.\"",
+          "explanation": "تفصيل — الخطوة الأولى ربط الشعر الطويل ورفع الأكمام، قبل النظارات. | Evidence: \"First, tie back long hair and roll up your sleeves.\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "Give it to a friend"
           ],
           "correct": 1,
-          "explanation": "لا يفتحها، بل ينادي المعلمة لتفحصها معه. | Evidence: \"If a bottle has no label, do not open it. Call me\"",
+          "explanation": "تفصيل — لا يفتحها، بل ينادي المعلمة لتفحصها معه. | Evidence: \"If a bottle has no label, do not open it. Call me\"",
           "type": "prediction"
         },
         {
@@ -89,7 +89,7 @@
             "She wants them to eat"
           ],
           "correct": 0,
-          "explanation": "تكررها لأنها الخطوة التي ينساها الطلاب عادة. | Evidence: \"the step students forget: wash your hands for fifteen seconds\"",
+          "explanation": "تفصيل — تكررها لأنها الخطوة التي ينساها الطلاب عادة. | Evidence: \"the step students forget: wash your hands for fifteen seconds\"",
           "type": "inference"
         }
       ]

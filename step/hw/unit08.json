@@ -21,7 +21,7 @@
             "To change Sami's job shifts"
           ],
           "correct": 1,
-          "explanation": "الشرط يتحقق من جدية خطة سامي قبل منحه يومين إضافيين. | Evidence: \"If the outline is serious, the extension is yours.\"",
+          "explanation": "تفصيل — الشرط يتحقق من جدية خطة سامي قبل منحه يومين إضافيين. | Evidence: \"If the outline is serious, the extension is yours.\"",
           "type": "function"
         },
         {
@@ -33,7 +33,7 @@
             "He forgot the assignment existed."
           ],
           "correct": 1,
-          "explanation": "تغيّرت مناوبات عمله الجزئي هذا الأسبوع فلم يكمل الكتابة. | Evidence: \"My part-time job changed my shifts this week.\"",
+          "explanation": "تفصيل — تغيّرت مناوبات عمله الجزئي هذا الأسبوع فلم يكمل الكتابة. | Evidence: \"My part-time job changed my shifts this week.\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "Two days of work"
           ],
           "correct": 1,
-          "explanation": "عليه إرسال مخطط البحث صباح الجمعة. | Evidence: \"Send me your outline by Friday morning.\"",
+          "explanation": "تفصيل — عليه إرسال مخطط البحث صباح الجمعة. | Evidence: \"Send me your outline by Friday morning.\"",
           "type": "prediction"
         }
       ]
@@ -65,7 +65,7 @@
             "Registration was cancelled."
           ],
           "correct": 1,
-          "explanation": "نُقلت الورشة إلى قاعة أكبر: غرفة مئتين وأربعة عشر. | Evidence: \"has been moved to a bigger room... Room Two Fourteen, not Room Two Forty.\"",
+          "explanation": "تفصيل — نُقلت الورشة إلى قاعة أكبر: غرفة مئتين وأربعة عشر. | Evidence: \"has been moved to a bigger room... Room Two Fourteen, not Room Two Forty.\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "Ten minutes after noon"
           ],
           "correct": 2,
-          "explanation": "فخ الوقت: الثالثة والربع لا الثالثة وخمسين؛ والظهر موعد إغلاق التسجيل. | Evidence: \"begins at three fifteen, not three fifty.\"",
+          "explanation": "تفصيل — فخ الوقت: الثالثة والربع لا الثالثة وخمسين؛ والظهر موعد إغلاق التسجيل. | Evidence: \"begins at three fifteen, not three fifty.\"",
           "type": "detail/numbers"
         },
         {
@@ -89,7 +89,7 @@
             "A notebook only"
           ],
           "correct": 1,
-          "explanation": "يجب إحضار بطاقة الطالب، وبدونها لا دخول. | Evidence: \"bring your student ID card. Without it, you cannot enter.\"",
+          "explanation": "تفصيل — يجب إحضار بطاقة الطالب، وبدونها لا دخول. | Evidence: \"bring your student ID card. Without it, you cannot enter.\"",
           "type": "prediction"
         }
       ]

@@ -21,7 +21,7 @@
             "Twenty riyals"
           ],
           "correct": 1,
-          "explanation": "رسوم التبديل خمسة عشر ريالًا لا خمسين؛ ونصف السعر هو ما يسترده عند الإلغاء. | Evidence: \"the fee is fifteen riyals, not fifty.\"",
+          "explanation": "تفصيل رقمي — رسوم التبديل خمسة عشر ريالًا لا خمسين؛ ونصف السعر هو ما يسترده عند الإلغاء. | Evidence: \"the fee is fifteen riyals, not fifty.\"",
           "type": "detail/numbers"
         },
         {
@@ -33,7 +33,7 @@
             "He loses his seat only."
           ],
           "correct": 1,
-          "explanation": "عند الإلغاء اليوم يسترد نصف السعر فقط. | Evidence: \"If you cancel today, you receive half the price back.\"",
+          "explanation": "تفصيل — عند الإلغاء اليوم يسترد نصف السعر فقط. | Evidence: \"If you cancel today, you receive half the price back.\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "Buy a second ticket"
           ],
           "correct": 2,
-          "explanation": "اختار التبديل إلى قطار العاشرة وأربعين دقيقة، مقعد أربعة عشر. | Evidence: \"Please change it to ten forty.\"",
+          "explanation": "تفصيل — اختار التبديل إلى قطار العاشرة وأربعين دقيقة، مقعد أربعة عشر. | Evidence: \"Please change it to ten forty.\"",
           "type": "prediction"
         }
       ]
@@ -65,7 +65,7 @@
             "Higher prices"
           ],
           "correct": 1,
-          "explanation": "تفضّل توظيف خبّاز إضافي على فرن أكبر، وترفض الانتقال أو رفع الأسعار وفاءً للحي. | Evidence: \"People come before machines... This neighbourhood trusted me when I was small.\"",
+          "explanation": "تفصيل — تفضّل توظيف خبّاز إضافي على فرن أكبر، وترفض الانتقال أو رفع الأسعار وفاءً للحي. | Evidence: \"People come before machines... This neighbourhood trusted me when I was small.\"",
           "type": "inference"
         },
         {
@@ -77,7 +77,7 @@
             "Raise prices"
           ],
           "correct": 1,
-          "explanation": "أول خطوة: توظيف خبّاز إضافي لأن فريقها متعب. | Evidence: \"first, I would hire one more baker.\"",
+          "explanation": "تفصيل — أول خطوة: توظيف خبّاز إضافي لأن فريقها متعب. | Evidence: \"first, I would hire one more baker.\"",
           "type": "detail"
         },
         {
@@ -89,7 +89,7 @@
             "How malls attract shops"
           ],
           "correct": 1,
-          "explanation": "المقابلة عن النمو بشروطها دون خسارة فريقها وحيّها. | Evidence: \"So growth, but on your terms? Exactly.\"",
+          "explanation": "الفكرة العامة — المقابلة عن النمو بشروطها دون خسارة فريقها وحيّها. | Evidence: \"So growth, but on your terms? Exactly.\"",
           "type": "gist"
         }
       ]

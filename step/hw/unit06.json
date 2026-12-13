@@ -21,7 +21,7 @@
             "Help with her presentation"
           ],
           "correct": 1,
-          "explanation": "تلميحاتها عن الهدوء والكنبة الصغيرة تعني أنها تريد الشقة لنفسها في عطلة نهاية الأسبوع. | Evidence: \"Are you trying to tell me you want the flat to yourself? / Only this weekend.\"",
+          "explanation": "تفصيل — تلميحاتها عن الهدوء والكنبة الصغيرة تعني أنها تريد الشقة لنفسها في عطلة نهاية الأسبوع. | Evidence: \"Are you trying to tell me you want the flat to yourself? / Only this weekend.\"",
           "type": "inference"
         },
         {
@@ -33,7 +33,7 @@
             "She is practising for her presentation."
           ],
           "correct": 0,
-          "explanation": "كانت محرجة من الطلب المباشر، ثم اعترفت أنها كان يجب أن تقوله صراحة. | Evidence: \"I should have just said it.\"",
+          "explanation": "تفصيل — كانت محرجة من الطلب المباشر، ثم اعترفت أنها كان يجب أن تقوله صراحة. | Evidence: \"I should have just said it.\"",
           "type": "function"
         },
         {
@@ -45,7 +45,7 @@
             "Invite her cousin to the flat"
           ],
           "correct": 2,
-          "explanation": "وافقت سارة على البقاء عند أختها، مقابل عشاء عندما تعود. | Evidence: \"Fine, I'll stay at my sister's.\"",
+          "explanation": "تنبؤ بالخطوة التالية — وافقت سارة على البقاء عند أختها، مقابل عشاء عندما تعود. | Evidence: \"Fine, I'll stay at my sister's.\"",
           "type": "prediction"
         }
       ]
@@ -65,7 +65,7 @@
             "He wanted to travel with his children."
           ],
           "correct": 0,
-          "explanation": "طلباته الثلاثة — نقل الفضة وإخفاء نسخة الدفتر وإرسال الأطفال — تدل على توقّع مشكلة والاستعداد بهدوء. | Evidence: \"he expected trouble, and he was quietly preparing for it.\"",
+          "explanation": "استنتاج — طلباته الثلاثة — نقل الفضة وإخفاء نسخة الدفتر وإرسال الأطفال — تدل على توقّع مشكلة والاستعداد بهدوء. | Evidence: \"he expected trouble, and he was quietly preparing for it.\"",
           "type": "inference"
         },
         {
@@ -77,7 +77,7 @@
             "Why silver was valuable"
           ],
           "correct": 1,
-          "explanation": "المحاضرة تعلّم الاستنتاج: قراءة الاختيارات خلف الكلمات لا الكلمات فقط. | Evidence: \"We read not only the words, but the choices behind them.\"",
+          "explanation": "الفكرة العامة — المحاضرة تعلّم الاستنتاج: قراءة الاختيارات خلف الكلمات لا الكلمات فقط. | Evidence: \"We read not only the words, but the choices behind them.\"",
           "type": "gist"
         },
         {
@@ -89,7 +89,7 @@
             "Lend silver to his brother"
           ],
           "correct": 1,
-          "explanation": "طلب نسخ دفتر الحسابات وإخفاء النسخة، إضافة إلى نقل الفضة وإرسال الأطفال. | Evidence: \"Copy the account book, and keep the copy hidden.\"",
+          "explanation": "تفصيل — طلب نسخ دفتر الحسابات وإخفاء النسخة، إضافة إلى نقل الفضة وإرسال الأطفال. | Evidence: \"Copy the account book, and keep the copy hidden.\"",
           "type": "detail"
         }
       ]

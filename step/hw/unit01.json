@@ -21,7 +21,7 @@
             "Buying headphones"
           ],
           "correct": 1,
-          "explanation": "نورة تتصل لحجز اختبار تدريبي يوم الخميس. | Evidence: \"I'd like to book a practice test for Thursday, please.\"",
+          "explanation": "تفصيل — نورة تتصل لحجز اختبار تدريبي يوم الخميس. | Evidence: \"I'd like to book a practice test for Thursday, please.\"",
           "type": "gist"
         },
         {
@@ -33,7 +33,7 @@
             "Her ID card"
           ],
           "correct": 0,
-          "explanation": "المعهد يعطيها الورق والقلم، لكن سماعات الرأس عليها هي. | Evidence: \"Please bring headphones; we cannot lend them on that day.\"",
+          "explanation": "تفصيل — المعهد يعطيها الورق والقلم، لكن سماعات الرأس عليها هي. | Evidence: \"Please bring headphones; we cannot lend them on that day.\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "Thursday is a busy day."
           ],
           "correct": 0,
-          "explanation": "قلقها أن حافلتها تصل الساعة السابعة، فقد تتأخر عن السابعة والربع. | Evidence: \"my bus arrives at seven. Is that too late?\"",
+          "explanation": "تفصيل — قلقها أن حافلتها تصل الساعة السابعة، فقد تتأخر عن السابعة والربع. | Evidence: \"my bus arrives at seven. Is that too late?\"",
           "type": "inference"
         }
       ]
@@ -65,7 +65,7 @@
             "The hall"
           ],
           "correct": 1,
-          "explanation": "حرف S يقع ضمن N إلى Z، وهؤلاء يذهبون إلى المكتب ثلاثة عشر قرب الدرج. | Evidence: \"Names from N to Z go to Desk Thirteen, near the stairs.\"",
+          "explanation": "تفصيل — حرف S يقع ضمن N إلى Z، وهؤلاء يذهبون إلى المكتب ثلاثة عشر قرب الدرج. | Evidence: \"Names from N to Z go to Desk Thirteen, near the stairs.\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "After the break"
           ],
           "correct": 2,
-          "explanation": "فخ fifteen/fifty: تبدأ بعد خمس عشرة دقيقة. | Evidence: \"The first section begins in fifteen minutes.\"",
+          "explanation": "تفصيل — فخ fifteen/fifty: تبدأ بعد خمس عشرة دقيقة. | Evidence: \"The first section begins in fifteen minutes.\"",
           "type": "detail/numbers"
         },
         {
@@ -89,7 +89,7 @@
             "Put the ID card in a bag"
           ],
           "correct": 1,
-          "explanation": "من يصل بعد البداية ينتظر خارجًا حتى الاستراحة، ولا يدخل مباشرة. | Evidence: \"you must wait outside until the break.\"",
+          "explanation": "تفصيل — من يصل بعد البداية ينتظر خارجًا حتى الاستراحة، ولا يدخل مباشرة. | Evidence: \"you must wait outside until the break.\"",
           "type": "prediction"
         }
       ]
