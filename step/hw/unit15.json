@@ -21,7 +21,7 @@
             "Angry at the floor"
           ],
           "correct": 0,
-          "explanation": "(Inference) What does 'reluctant' mean?",
+          "explanation": "استنتاج — reluctant تعني غير راغب؛ يستطيع الكلام لكنه لا يريد، وليست مجرد خجل. | Evidence: \"Reluctant means unwilling, not wanting to do something.\"",
           "type": "inference"
         },
         {
@@ -33,7 +33,7 @@
             "He opened a dictionary."
           ],
           "correct": 1,
-          "explanation": "(Detail) Which clues helped them work out the word?",
+          "explanation": "تفصيل — الدليلان في الجملة: صمته ونظره إلى الأرض. | Evidence: \"he stayed silent and looked at the floor\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "The sentence around a word can explain it."
           ],
           "correct": 3,
-          "explanation": "(Main idea) What do the friends mainly discover?",
+          "explanation": "الفكرة العامة — الفكرة: اقرأ أدلة السياق أولًا قبل القاموس لكل كلمة. | Evidence: \"the sentence around the word explained it... the clues were there\"",
           "type": "gist"
         }
       ]
@@ -65,7 +65,7 @@
             "A cold dish"
           ],
           "correct": 1,
-          "explanation": "(Detail) What does 'fiery' tell the customer, compared with 'spicy'?",
+          "explanation": "تفصيل — fiery درجة أقوى من spicy: حرارة جدية تستدعي الحذر في الطلب. | Evidence: \"if I write fiery, you expect serious heat, and you order carefully\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "There is no difference."
           ],
           "correct": 2,
-          "explanation": "(Inference) How is 'tangy' different from 'sour', for Chef Hani?",
+          "explanation": "استنتاج — tangy حموضة مشرقة محببة كالليمون الراقص، لا هجوم حامض. | Evidence: \"Tangy is bright, pleasant... like lemon dancing, not attacking.\"",
           "type": "inference"
         },
         {
@@ -89,7 +89,7 @@
             "To copy other chefs"
           ],
           "correct": 0,
-          "explanation": "(Speaker intent) Why does Chef Hani choose menu words so carefully?",
+          "explanation": "الغرض من العبارة — كلمات القائمة وعد للزبون، والمطبخ ملزم بالوفاء به طبقًا بعد طبق. | Evidence: \"Word choice is a promise. The menu promises, and my kitchen must keep that promise\"",
           "type": "function"
         }
       ]

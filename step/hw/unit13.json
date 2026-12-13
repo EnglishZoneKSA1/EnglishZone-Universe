@@ -21,7 +21,7 @@
             "Rain stops the river."
           ],
           "correct": 0,
-          "explanation": "(Main idea) Why does a delta keep shifting?",
+          "explanation": "الفكرة العامة — سبب مزدوج: ترسيب الرمل والطين، وتغيّر مجرى النهر نفسه. | Evidence: \"it drops that load / the river also changes its path\"",
           "type": "gist"
         },
         {
@@ -33,7 +33,7 @@
             "Uninterested in floods"
           ],
           "correct": 2,
-          "explanation": "(Inference) How do farmers feel about the river?",
+          "explanation": "استنتاج — النهر قد يمنح تربة غنية أو يسحب الماء، فاحترام بلا ثقة كاملة. | Evidence: \"with respect, and never with complete trust\"",
           "type": "inference"
         },
         {
@@ -45,7 +45,7 @@
             "When a channel fills"
           ],
           "correct": 1,
-          "explanation": "(Detail) When does the river drop its load of sand and mud?",
+          "explanation": "تفصيل — عندما يبطئ الماء يرسب حمله طبقة فوق طبقة فتنمو أرض جديدة. | Evidence: \"When the water slows down, it drops that load.\"",
           "type": "detail"
         }
       ]
@@ -65,7 +65,7 @@
             "On the second floor"
           ],
           "correct": 3,
-          "explanation": "(Detail) Where is the new technology exhibition?",
+          "explanation": "تفصيل — المعرض في الطابق الثاني؛ القاعة الرئيسية نقطة انطلاق الجولات فقط. | Evidence: \"Our new technology exhibition is now open on the second floor.\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "30 minutes"
           ],
           "correct": 0,
-          "explanation": "(Numbers/times) How long does each guided tour last?",
+          "explanation": "تفصيل رقمي — مدة الجولة أربعون دقيقة لا أربع عشرة؛ وخمسة عشر حدّ المجموعة. | Evidence: \"Each tour lasts forty minutes, not fourteen.\"",
           "type": "detail/numbers"
         },
         {
@@ -89,7 +89,7 @@
             "Take photographs first"
           ],
           "correct": 1,
-          "explanation": "(Next action) What should visitors do to join a tour?",
+          "explanation": "تنبؤ بالخطوة التالية — الحجز عند مكتب المعلومات لأن المجموعات محدودة بخمسة عشر زائرًا. | Evidence: \"Please book your place at the information desk\"",
           "type": "prediction"
         }
       ]

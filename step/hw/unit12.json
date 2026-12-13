@@ -21,7 +21,7 @@
             "300 riyals"
           ],
           "correct": 3,
-          "explanation": "(Numbers/times) How much money is left for prizes?",
+          "explanation": "تفصيل رقمي — 900 ناقص 350 طباعة وناقص 250 ضيافة يساوي 300 للجوائز. | Evidence: \"Nine hundred, minus three fifty, minus two fifty... three hundred.\"",
           "type": "detail/numbers"
         },
         {
@@ -33,7 +33,7 @@
             "It prints faster."
           ],
           "correct": 2,
-          "explanation": "(Detail) Why does Maya trust the cheaper printer?",
+          "explanation": "تفصيل — رأت عيّنة من عملهم أمس، فالجودة مضمونة رغم السعر الأقل. | Evidence: \"I saw a sample yesterday.\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "Print the booklets himself"
           ],
           "correct": 1,
-          "explanation": "(Next action) What will Khalid do today?",
+          "explanation": "تنبؤ بالخطوة التالية — خالد يحجز المطبعة الأرخص اليوم، ومايا تطلب الضيافة. | Evidence: \"Shall I book the cheaper printer today? / Yes, please.\"",
           "type": "prediction"
         }
       ]
@@ -65,7 +65,7 @@
             "9:15"
           ],
           "correct": 2,
-          "explanation": "(Numbers/times) What time does the morning shift begin from Monday?",
+          "explanation": "تفصيل رقمي — الوردية الصباحية تبدأ 7:30 لا 8:00؛ و9:15 نهاية الوردية المسائية. | Evidence: \"the morning shift begins at seven thirty, not eight\"",
           "type": "detail/numbers"
         },
         {
@@ -77,7 +77,7 @@
             "For cleaning the street"
           ],
           "correct": 0,
-          "explanation": "(Detail) Why will the canteen be closed?",
+          "explanation": "تفصيل — المقصف مغلق الأربعاء والخميس بسبب الإصلاحات. | Evidence: \"the canteen will be closed for repairs on Wednesday and Thursday\"",
           "type": "detail"
         },
         {
@@ -89,7 +89,7 @@
             "Sign the list in Room Six before five o'clock on Thursday"
           ],
           "correct": 3,
-          "explanation": "(Next action) What must staff who want overtime do?",
+          "explanation": "تنبؤ بالخطوة التالية — التسجيل في قائمة الغرفة ستة قبل الخامسة يوم الخميس، والموعد مكرر للتأكيد. | Evidence: \"sign the list in Room Six before five o'clock on Thursday\"",
           "type": "prediction"
         }
       ]

@@ -21,7 +21,7 @@
             "Breakfast is served there."
           ],
           "correct": 0,
-          "explanation": "(Detail) Why does Dina train at five in the morning?",
+          "explanation": "تفصيل — تفضل السباحة قبل الازدحام حيث الماء هادئ وتسمع تنفسها. | Evidence: \"I prefer swimming before the pool gets crowded.\"",
           "type": "detail"
         },
         {
@@ -33,7 +33,7 @@
             "Dina's morning training and her goal for this year"
           ],
           "correct": 3,
-          "explanation": "(Main idea) What is the interview mainly about?",
+          "explanation": "الفكرة العامة — المقابلة عن تدريبها الصباحي وهدفها: إنهاء السباق الطويل دون توقف وربما ميدالية. | Evidence: \"what do you hope to achieve this year? / I hope to finish strong\"",
           "type": "gist"
         },
         {
@@ -45,7 +45,7 @@
             "She feels nothing about it."
           ],
           "correct": 2,
-          "explanation": "(Inference) How does Dina feel about early training?",
+          "explanation": "استنتاج — تكره ترك السرير لكنها تحب شعور إنهاء التدريب قبل الفطور. | Evidence: \"I hate leaving my warm bed. But I love finishing my training\"",
           "type": "inference"
         }
       ]
@@ -65,7 +65,7 @@
             "No room; he cancels"
           ],
           "correct": 1,
-          "explanation": "(Detail) Which room does Omar choose?",
+          "explanation": "تفصيل — يختار الأصغر والأهدأ في الطابق الخامس بعيدًا عن المصعد لأنه ينام أفضل. | Evidence: \"The quieter one, please, even if it is smaller.\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "515 riyals"
           ],
           "correct": 3,
-          "explanation": "(Numbers/times) How much is Omar's new room?",
+          "explanation": "تفصيل رقمي — الغرفة الهادئة 515 ومكررة رقمًا رقمًا؛ 650 سعر الغرفة الأكبر. | Evidence: \"five hundred and fifteen. Five one five.\"",
           "type": "detail/numbers"
         },
         {
@@ -89,7 +89,7 @@
             "Move him near the lift"
           ],
           "correct": 0,
-          "explanation": "(Next action) What will the receptionist do?",
+          "explanation": "تنبؤ بالخطوة التالية — ستنقل حجزه إلى الغرفة 512 في الطابق الخامس، والفطور مشمول. | Evidence: \"I will move your booking to Room Five Twelve\"",
           "type": "prediction"
         }
       ]

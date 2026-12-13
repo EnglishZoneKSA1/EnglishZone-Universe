@@ -21,7 +21,7 @@
             "Packing"
           ],
           "correct": 1,
-          "explanation": "(detail) — الشرح: يتوقف عن المذاكرة 9 مساءً ليرتاح الدماغ.",
+          "explanation": "تفصيل — يتوقف عن المذاكرة 9 مساءً ليرتاح الدماغ. | Evidence: \"stop studying by nine o'clock\"",
           "type": "detail"
         },
         {
@@ -33,7 +33,7 @@
             "The evening before"
           ],
           "correct": 1,
-          "explanation": "(next action) — الشرح: قبل البدء بـ30 دقيقة.",
+          "explanation": "تنبؤ بالخطوة التالية — قبل البدء بـ30 دقيقة. | Evidence: \"arrive thirty minutes before the start\"",
           "type": "prediction"
         },
         {
@@ -45,7 +45,7 @@
             "To sell a course"
           ],
           "correct": 1,
-          "explanation": "(main idea) — الشرح: الوصول هادئًا ومستعدًا.",
+          "explanation": "الفكرة العامة — الوصول هادئًا ومستعدًا. | Evidence: \"Calm is a strategy, not a luxury\"",
           "type": "gist"
         }
       ]
@@ -65,7 +65,7 @@
             "Use your phone first"
           ],
           "correct": 1,
-          "explanation": "(main idea) — الشرح: جلسات يومية صغيرة تنتصر.",
+          "explanation": "الفكرة العامة — جلسات يومية صغيرة تنتصر. | Evidence: \"small daily sessions\"",
           "type": "gist"
         },
         {
@@ -77,7 +77,7 @@
             "Called a friend"
           ],
           "correct": 1,
-          "explanation": "(detail) — الشرح: تقرأ النص وتعلّم الكلمات الفائتة.",
+          "explanation": "تفصيل — تقرأ النص وتعلّم الكلمات الفائتة. | Evidence: \"I read its script and marked the words I had missed\"",
           "type": "detail"
         },
         {
@@ -89,7 +89,7 @@
             "Karim advised against it"
           ],
           "correct": 1,
-          "explanation": "(inference) — الشرح: بدا منتجًا لكنها لم تتذكر شيئًا تقريبًا.",
+          "explanation": "استنتاج — بدا منتجًا لكنها لم تتذكر شيئًا تقريبًا. | Evidence: \"I remembered almost nothing\"",
           "type": "inference"
         }
       ]

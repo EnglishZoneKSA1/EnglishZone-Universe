@@ -21,7 +21,7 @@
             "The laptops are there"
           ],
           "correct": 1,
-          "explanation": "(detail) — الشرح: الغرفة المعتادة تُدهن.",
+          "explanation": "تفصيل — الغرفة المعتادة تُدهن. | Evidence: \"the usual room was being painted\"",
           "type": "detail"
         },
         {
@@ -33,7 +33,7 @@
             "The reason for moving"
           ],
           "correct": 2,
-          "explanation": "(inference) — الشرح: غير متأكدة: الخميس أم الثلاثاء.",
+          "explanation": "استنتاج — غير متأكدة: الخميس أم الثلاثاء. | Evidence: \"I think she said Thursday, but honestly, it might have been Tuesday\"",
           "type": "inference"
         },
         {
@@ -45,7 +45,7 @@
             "Wait until Thursday"
           ],
           "correct": 1,
-          "explanation": "(next action) — الشرح: سيسأل المديرة بنفسه قبل الغداء.",
+          "explanation": "تنبؤ بالخطوة التالية — سيسأل المديرة بنفسه قبل الغداء. | Evidence: \"I'll ask her myself before lunch\"",
           "type": "prediction"
         }
       ]
@@ -65,7 +65,7 @@
             "In the library"
           ],
           "correct": 1,
-          "explanation": "(detail) — الشرح: المختبر غرفة 22 لا الفصل المعتاد.",
+          "explanation": "تفصيل — المختبر غرفة 22 لا الفصل المعتاد. | Evidence: \"in the laboratory, Room Twenty-Two, not in your usual classroom\"",
           "type": "detail"
         },
         {
@@ -77,7 +77,7 @@
             "Arrive fifteen minutes early"
           ],
           "correct": 1,
-          "explanation": "(next action) — الشرح: دفتر ووصول هادئ لأن فصلًا يختبر قريبًا.",
+          "explanation": "تنبؤ بالخطوة التالية — دفتر ووصول هادئ لأن فصلًا يختبر قريبًا. | Evidence: \"bring a notebook and to arrive quietly\"",
           "type": "prediction"
         },
         {
@@ -89,7 +89,7 @@
             "11:15"
           ],
           "correct": 1,
-          "explanation": "(numbers/times) — الشرح: 10:15، بعد المعتاد بـ15 دقيقة.",
+          "explanation": "تفصيل رقمي — 10:15، بعد المعتاد بـ15 دقيقة. | Evidence: \"start at ten fifteen, fifteen minutes later than usual\"",
           "type": "detail/numbers"
         }
       ]

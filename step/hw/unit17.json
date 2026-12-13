@@ -21,7 +21,7 @@
             "She forgot the questions"
           ],
           "correct": 1,
-          "explanation": "(inference) — الشرح: مشكلتها رفض ترك سؤال واحد، لا سرعة القراءة.",
+          "explanation": "استنتاج — مشكلتها رفض ترك سؤال واحد، لا سرعة القراءة. | Evidence: \"my problem wasn't reading speed. It was refusing to leave one question\"",
           "type": "inference"
         },
         {
@@ -33,7 +33,7 @@
             "Ninety seconds"
           ],
           "correct": 2,
-          "explanation": "(detail) — الشرح: 12 دقيقة على القطعة الأولى.",
+          "explanation": "تفصيل — 12 دقيقة على القطعة الأولى. | Evidence: \"I spent twelve minutes on the first passage\"",
           "type": "detail"
         },
         {
@@ -45,7 +45,7 @@
             "Translate every word"
           ],
           "correct": 1,
-          "explanation": "(next action) — الشرح: سبع دقائق لكل قطعة وعمر يوقّت.",
+          "explanation": "تنبؤ بالخطوة التالية — سبع دقائق لكل قطعة وعمر يوقّت. | Evidence: \"try seven minutes per passage. I'll time us both\"",
           "type": "prediction"
         }
       ]
@@ -65,7 +65,7 @@
             "Headings are unimportant"
           ],
           "correct": 1,
-          "explanation": "(main idea) — الشرح: السرعة أداة لا هدف؛ تبطئ للفهم وتسرع للبحث.",
+          "explanation": "الفكرة العامة — السرعة أداة لا هدف؛ تبطئ للفهم وتسرع للبحث. | Evidence: \"speed is a tool, not a goal\"",
           "type": "gist"
         },
         {
@@ -77,7 +77,7 @@
             "They took too long"
           ],
           "correct": 1,
-          "explanation": "(inference) — الشرح: أنهوا أولًا لكن تذكّروا أقل وفاتتهم الفكرة.",
+          "explanation": "استنتاج — أنهوا أولًا لكن تذكّروا أقل وفاتتهم الفكرة. | Evidence: \"they remembered fewer details, and they missed the writer's main point\"",
           "type": "inference"
         },
         {
@@ -89,7 +89,7 @@
             "Twelve minutes"
           ],
           "correct": 0,
-          "explanation": "(detail) — الشرح: دقيقتان إضافيتان وإجابات أصح.",
+          "explanation": "تفصيل — دقيقتان إضافيتان وإجابات أصح. | Evidence: \"They took two minutes longer, yet they answered more questions correctly\"",
           "type": "detail"
         }
       ]

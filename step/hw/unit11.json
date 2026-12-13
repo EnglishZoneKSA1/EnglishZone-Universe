@@ -21,7 +21,7 @@
             "Check the numbers"
           ],
           "correct": 2,
-          "explanation": "(Detail) What is the first step in the checklist?",
+          "explanation": "تفصيل — الخطوة الأولى قراءة النص من الخلف جملة جملة حتى ترى الكلمات لا القصة. | Evidence: \"First, read it backwards, sentence by sentence.\"",
           "type": "detail"
         },
         {
@@ -33,7 +33,7 @@
             "Change every verb"
           ],
           "correct": 1,
-          "explanation": "(Next action) What should you do after checking numbers and names?",
+          "explanation": "تنبؤ بالخطوة التالية — بعد الأرقام والأسماء تأتي إراحة العينين ثم العودة بعين جديدة. | Evidence: \"Then... rest your eyes. Walk away, drink some water, and come back.\"",
           "type": "prediction"
         },
         {
@@ -45,7 +45,7 @@
             "Proofreading works best in separate passes with fresh eyes."
           ],
           "correct": 3,
-          "explanation": "(Main idea) What is the main idea of the checklist?",
+          "explanation": "الفكرة العامة — الفكرة الكاملة: التدقيق دفعات منفصلة، وآخرها القراءة بصوت عالٍ بعين مرتاحة. | Evidence: \"proofread it. Not once... in passes.\"",
           "type": "gist"
         }
       ]
@@ -65,7 +65,7 @@
             "How readers choose stories"
           ],
           "correct": 0,
-          "explanation": "(Main idea) What does Nawal mainly talk about?",
+          "explanation": "الفكرة العامة — المقابلة كلها عن ثلاثة أخطاء متكررة وسببها عند الكتّاب الجيدين. | Evidence: \"Oh, three old friends. First, writers change tense...\"",
           "type": "gist"
         },
         {
@@ -77,7 +77,7 @@
             "Beautiful sentences are short."
           ],
           "correct": 0,
-          "explanation": "(Detail) Which sentence does Nawal correct?",
+          "explanation": "تفصيل — تصحح are إلى is لأن الفاعل list مفرد، وكلمة names القريبة تسرق الفعل. | Evidence: \"The list of names are long. No... the list is long.\"",
           "type": "detail"
         },
         {
@@ -89,7 +89,7 @@
             "They never read their work."
           ],
           "correct": 2,
-          "explanation": "(Inference) Why do good writers make these mistakes, according to Nawal?",
+          "explanation": "استنتاج — السبب انشغالهم بالأفكار لا بنهايات الكلمات، وليس إهمالًا. | Evidence: \"they are thinking about ideas, not endings. That is not carelessness\"",
           "type": "inference"
         }
       ]
