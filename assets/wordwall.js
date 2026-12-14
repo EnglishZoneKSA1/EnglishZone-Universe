@@ -8,7 +8,7 @@
   function toast(m) { var t = $("#toast"); if (!t) { t = el("div", "toast"); t.id = "toast"; document.body.appendChild(t); } t.textContent = m; t.classList.add("show"); clearTimeout(t._t); t._t = setTimeout(function () { t.classList.remove("show"); }, 1500); }
   function burst() {
     var w = el("div", "confetti"); document.body.appendChild(w);
-    var c = ["#0f766e", "#111", "#b45309", "#15803d"];
+    var c = ["#0f766e", "#C8102E", "#f59e0b", "#15803d", "#1d4ed8"];
     for (var i = 0; i < 55; i++) { var p = el("i", "cf"); p.style.left = Math.random() * 100 + "%"; p.style.background = c[i % c.length]; p.style.animationDuration = (1.4 + Math.random() * 1.5) + "s"; }
     setTimeout(function () { w.remove(); }, 3000);
   }
@@ -24,7 +24,7 @@
     root.appendChild(wrap);
     var cv = $("#wcv"), ctx = cv.getContext("2d");
     var N = Math.min(items.length, 8), ang = 0, spinning = false;
-    var colors = ["#111", "#f3f4f6", "#374151", "#e5e7eb"];
+    var colors = ["#C8102E", "#0f766e", "#f59e0b", "#1d4ed8", "#15803d", "#7c3aed", "#e11d48", "#0891b2"];
     function draw() {
       var cx = 260, cy = 260, r = 240;
       ctx.clearRect(0, 0, 520, 520);
@@ -33,15 +33,15 @@
         ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r, a0, a1); ctx.closePath();
         ctx.fillStyle = colors[i % colors.length]; ctx.fill();
         ctx.save(); ctx.translate(cx, cy); ctx.rotate(a0 + (a1 - a0) / 2);
-        ctx.fillStyle = (i % colors.length === 0 || i % colors.length === 2) ? "#fff" : "#111";
+        ctx.fillStyle = "#fff";
         ctx.font = "bold 15px Segoe UI, sans-serif"; ctx.textAlign = "right";
         var label = items[i].t.length > 18 ? items[i].t.slice(0, 17) + "…" : items[i].t;
         ctx.fillText(label, r - 16, 5); ctx.restore();
       }
       ctx.beginPath(); ctx.arc(cx, cy, 34, 0, Math.PI * 2); ctx.fillStyle = "#fff"; ctx.fill();
-      ctx.strokeStyle = "#111"; ctx.lineWidth = 3; ctx.stroke();
+      ctx.strokeStyle = "#C8102E"; ctx.lineWidth = 4; ctx.stroke();
       ctx.beginPath(); ctx.moveTo(cx, cy - r - 16); ctx.lineTo(cx - 16, cy - r + 10); ctx.lineTo(cx + 16, cy - r + 10);
-      ctx.closePath(); ctx.fillStyle = "#111"; ctx.fill();
+      ctx.closePath(); ctx.fillStyle = "#C8102E"; ctx.fill();
     }
     function spin() {
       if (spinning) return;
@@ -81,7 +81,7 @@
     if (!items.length) return;
     var grid = el("div", "ob-grid");
     var score = 0, done = 0;
-    var hud = el("div", "hud", '<span>الصناديق: <b id="obd">0</b>/' + items.length + '</span><span>النقاط: <b id="obs">0</b></span>');
+    var hud = el("div", "hud", '<span>🎁 الصناديق <b id="obd">0</b>/' + items.length + '</span><span>⭐ النقاط <b id="obs">0</b></span>');
     root.appendChild(hud); root.appendChild(grid);
     shuffle(items.slice()).forEach(function (it, i) {
       var b = el("button", "ob-box", '<span>' + (i + 1) + '</span>');
@@ -114,17 +114,18 @@
     if (!items.length) return;
     var i = 0, score = 0;
     var box = el("div", "mw-box");
-    box.innerHTML = '<div class="quiz-hud"><span>جملة <b id="mwi">1</b>/' + items.length + '</span>' +
-      '<span>النقاط: <b id="mws">0</b></span></div>' +
+    box.innerHTML = '<div class="quiz-hud"><span>🎯 جملة <b id="mwi">1</b>/' + items.length + '</span>' +
+      '<span>⭐ النقاط <b id="mws">0</b></span></div><div class="ez-prog"><i id="mwprog"></i></div>' +
       '<p class="mw-sentence" id="mwsent"></p><div class="mw-bank" id="mwb"></div><div class="fb" id="mwf"></div>';
     root.appendChild(box);
     function render() {
       var it = items[i];
-      $("#mwi").textContent = i + 1;
+      $("#mwi").textContent = i + 1; var mp = $("#mwprog"); if (mp) mp.style.width = (i / items.length * 100) + "%";
+      var ms = $("#mwsent"); ms.classList.remove("in"); void ms.offsetWidth; ms.classList.add("in");
       $("#mwsent").innerHTML = it.q.replace("______", '<span class="gap-slot">______</span>');
       var bank = $("#mwb"); bank.innerHTML = "";
-      shuffle(it.o.slice()).forEach(function (w) {
-        var b = el("button", "opt", w);
+      shuffle(it.o.slice()).forEach(function (w, k) {
+        var b = el("button", "opt", '<span class="key">' + "ABCD"[k] + "</span>" + w);
         b.dataset.ok = w === it.a ? "1" : "0";
         b.addEventListener("click", function () {
           if (box.dataset.locked) return;
@@ -141,7 +142,7 @@
             delete box.dataset.locked;
             i++;
             if (i >= items.length) {
-              box.innerHTML = '<div class="quiz-end"><h3>أحسنت!</h3><p>النقاط: <b>' + score + "</b></p>" +
+              box.innerHTML = '<div class="quiz-end"><div class="ez-medal">🏆</div><h3>أحسنت!</h3><p>النقاط: <b>' + score + "</b></p>" +
                 '<button class="btn" id="mwagain">العب مرة أخرى</button></div>';
               $("#mwagain").addEventListener("click", function () { location.reload(); });
               burst(); return;

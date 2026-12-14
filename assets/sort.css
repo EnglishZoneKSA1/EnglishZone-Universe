@@ -1,14 +1,17 @@
-/* English Zone — sorting game styles + printable flashcards */
-.sort-wrap{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
-.sort-bank{display:flex;flex-wrap:wrap;gap:10px;min-height:60px;border:1.5px dashed #d1d5db;border-radius:12px;padding:12px;margin:10px 0}
-.sort-zones{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.zone{border:2px dashed #d1d5db;border-radius:14px;padding:10px;min-height:120px;cursor:pointer;background:#fafafa}
-.zone h4{margin:0 0 8px;font-size:14px;color:#374151}
-.zone .drop{display:flex;flex-wrap:wrap;gap:8px;min-height:70px}
-.tok.sel{outline:3px solid #111;outline-offset:2px}
-.tok.ok{border-color:var(--ok);background:#ecfdf5}
-.tok.bad{border-color:var(--bad);background:#fef2f2}
-@media (max-width:640px){ .sort-zones{grid-template-columns:1fr} }
+/* English Zone — sorting game, arcade edition + printable flashcards (flashcards unchanged) */
+.sort-bank{display:flex;flex-wrap:wrap;gap:10px;min-height:64px;border:2px dashed #d8dce3;border-radius:16px;
+  padding:13px;margin:10px 0;direction:ltr;background:#fafbfc}
+.sort-zones{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.zone{border:2px dashed #d8dce3;border-radius:18px;padding:13px;min-height:130px;cursor:pointer;transition:.18s}
+.zone[data-zone="this"]{background:linear-gradient(180deg,#ecfdf5,#fff)}
+.zone[data-zone="other"]{background:linear-gradient(180deg,#fff7ed,#fff)}
+.zone:hover{border-color:#9ca3af;transform:translateY(-2px);box-shadow:0 10px 22px rgba(17,24,39,.08)}
+.zone h4{margin:0 0 10px;font-size:15px;color:#111827}
+.zone .drop{display:flex;flex-wrap:wrap;gap:9px;min-height:72px;direction:ltr}
+.tok.sel{outline:3px solid #C8102E;outline-offset:2px;transform:translateY(-2px) scale(1.04)}
+.tok.ok{border-color:#15803d;background:#ecfdf5;color:#12602f}
+.tok.bad{border-color:#dc2626;background:#fef2f2;color:#991b1b}
+@media (max-width:640px){.sort-zones{grid-template-columns:1fr}}
 
 /* flashcards */
 .flash-grid{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:6mm}
@@ -17,4 +20,4 @@
 .flash img{max-height:22mm;object-fit:contain;margin-bottom:2mm}
 .flash .w{font-weight:900;font-size:15pt;direction:ltr}
 .flash .d{font-size:9.5pt;color:#555;margin-top:1.5mm;direction:ltr;line-height:1.35}
-@media print{ .flash{page-break-inside:avoid} }
+@media print{.flash{page-break-inside:avoid}}

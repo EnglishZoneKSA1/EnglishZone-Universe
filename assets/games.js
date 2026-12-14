@@ -22,7 +22,7 @@
   }
   function burst() {
     var w = el("div", "confetti", ""); document.body.appendChild(w);
-    var c = ["#0f766e", "#111", "#b45309", "#15803d"];
+    var c = ["#0f766e", "#C8102E", "#f59e0b", "#15803d", "#1d4ed8"];
     for (var i = 0; i < 60; i++) {
       var p = el("i", "cf"); p.style.left = Math.random() * 100 + "%";
       p.style.background = c[i % c.length];
@@ -44,7 +44,8 @@
     });
     shuffle(deck);
     var board = el("div", "mem-grid"), moves = 0, found = 0, lock = false, first = null;
-    var hud = el("div", "hud", '<span>الحركات: <b id="mv">0</b></span><span>الأزواج: <b id="fd">0</b>/' + pairs.length + "</span>");
+    var hud = el("div", "hud", '<span>🎯 الحركات <b id="mv">0</b></span><span>⭐ الأزواج <b id="fd">0</b>/' + pairs.length + "</span>");
+    var prog = el("div", "ez-prog", "<i></i>"); root.appendChild(prog);
     root.appendChild(hud);
     root.appendChild(board);
     deck.forEach(function (card) {
@@ -59,7 +60,7 @@
         if (first._k === card.k) {
           first.classList.add("done"); c.classList.add("done");
           first = null; found++;
-          var fd = $("#fd"); if (fd) fd.textContent = found;
+          var fd = $("#fd"); if (fd) fd.textContent = found; prog.firstChild.style.width = (found / pairs.length * 100) + "%";
           toast("✔ زوج صحيح");
           if (found === pairs.length) { burst(); toast("🎉 أنهيت اللعبة في " + moves + " حركة"); }
         } else {
@@ -80,9 +81,9 @@
     if (!qs.length) return;
     var i = 0, score = 0, streak = 0, best = 0, timer = null, left = 20;
     var box = el("div", "quiz-box");
-    box.innerHTML = '<div class="quiz-hud"><span>سؤال <b id="qi">1</b>/' + qs.length +
-      '</span><span>النقاط: <b id="qs">0</b></span><span>التتابع: <b id="qst">0</b></span>' +
-      '<span class="qtime"><i id="qbar"></i></span></div>' +
+    box.innerHTML = '<div class="quiz-hud"><span>🎯 سؤال <b id="qi">1</b>/' + qs.length +
+      '</span><span>⭐ النقاط <b id="qs">0</b></span><span>🔥 التتابع <b id="qst">0</b></span>' +
+      '<span class="qtime"><i id="qbar"></i></span></div><div class="ez-prog"><i id="qprog"></i></div>' +
       '<h3 class="qstem" id="qstem"></h3><div class="qopts" id="qopts"></div>' +
       '<div class="fb" id="qfb"></div>';
     root.appendChild(box);
@@ -115,11 +116,12 @@
     }
     function render() {
       var q = qs[i];
-      $("#qi").textContent = i + 1;
+      $("#qi").textContent = i + 1; var qp = $("#qprog"); if (qp) qp.style.width = (i / qs.length * 100) + "%";
+      var st = $("#qstem"); st.classList.remove("in"); void st.offsetWidth; st.classList.add("in");
       $("#qstem").textContent = q.q;
       var opts = $("#qopts"); opts.innerHTML = "";
-      shuffle(q.o.slice()).forEach(function (o) {
-        var b = el("button", "opt", o);
+      shuffle(q.o.slice()).forEach(function (o, k) {
+        var b = el("button", "opt", '<span class="key">' + "ABCD"[k] + "</span>" + o);
         b.dataset.ok = o === q.a ? "1" : "0";
         b.addEventListener("click", function () { if (!b.disabled) { $$(".qopts .opt", box).forEach(function (x) { x.disabled = true; }); answer(b); } });
         opts.appendChild(b);
@@ -128,7 +130,7 @@
       left = 20; clearInterval(timer); timer = setInterval(tick, 100);
     }
     function finish() {
-      box.innerHTML = '<div class="quiz-end"><h3>انتهت اللعبة</h3>' +
+      box.innerHTML = '<div class="quiz-end"><div class="ez-medal">🏆</div><h3>انتهت اللعبة</h3>' +
         '<p>النقاط: <b>' + score + "</b> · أطول تتابع: <b>" + best + "</b></p>" +
         '<button class="btn" id="again">العب مرة أخرى</button></div>';
       $("#again").addEventListener("click", function () { location.reload(); });
@@ -143,7 +145,7 @@
     if (!items.length) return;
     var idx = 0, score = 0;
     var box = el("div", "scr-box");
-    box.innerHTML = '<div class="quiz-hud"><span>كلمة <b id="si">1</b>/' + items.length +
+    box.innerHTML = '<div class="quiz-hud"><span>🎯 كلمة <b id="si">1</b>/' + items.length +
       '</span><span>النقاط: <b id="ss">0</b></span></div>' +
       '<div class="scr-clue" id="sclue"></div><div class="scr-line" id="sline"></div>' +
       '<div class="scr-bank" id="sbank"></div>' +
@@ -181,7 +183,7 @@
     function next() {
       idx++;
       if (idx >= items.length) {
-        box.innerHTML = '<div class="quiz-end"><h3>أحسنت!</h3><p>النقاط: <b>' + score + "</b></p>" +
+        box.innerHTML = '<div class="quiz-end"><div class="ez-medal">🏆</div><h3>أحسنت!</h3><p>النقاط: <b>' + score + "</b></p>" +
           '<button class="btn" id="again">العب مرة أخرى</button></div>';
         $("#again").addEventListener("click", function () { location.reload(); });
         burst(); return;
@@ -197,7 +199,7 @@
     if (!items.length) return;
     var idx = 0, score = 0, t0 = Date.now();
     var box = el("div", "bld-box");
-    box.innerHTML = '<div class="quiz-hud"><span>جملة <b id="bi">1</b>/' + items.length +
+    box.innerHTML = '<div class="quiz-hud"><span>🎯 جملة <b id="bi">1</b>/' + items.length +
       '</span><span>النقاط: <b id="bs">0</b></span></div>' +
       '<div class="bld-line" id="bline"></div><div class="bld-bank" id="bbank"></div>' +
       '<div class="row"><button class="btn ghost" id="bcheck">تحقق</button></div><div class="fb" id="bfb"></div>';
@@ -224,7 +226,7 @@
         idx++;
         if (idx >= items.length) {
           var secs = Math.round((Date.now() - t0) / 1000);
-          box.innerHTML = '<div class="quiz-end"><h3>أنهيت كل الجمل 🎉</h3><p>النقاط: <b>' + score +
+          box.innerHTML = '<div class="quiz-end"><div class="ez-medal">🏆</div><h3>أنهيت كل الجمل 🎉</h3><p>النقاط: <b>' + score +
             "</b> · الزمن: <b>" + secs + "s</b></p><button class='btn' id='again'>العب مرة أخرى</button></div>";
           $("#again").addEventListener("click", function () { location.reload(); });
           burst(); return;
