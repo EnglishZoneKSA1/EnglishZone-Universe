@@ -21,3 +21,21 @@
 .flash .w{font-weight:900;font-size:15pt;direction:ltr}
 .flash .d{font-size:9.5pt;color:#555;margin-top:1.5mm;direction:ltr;line-height:1.35}
 @media print{.flash{page-break-inside:avoid}}
+
+/* ===== English Zone — COLORED storybook edition (2026-12-14) =====
+   Warm colorful illustrated theme in Anas's new drawing style.
+   Visual only: class names, data and game logic unchanged. */
+body{background:
+ radial-gradient(600px 300px at 8% -40px,rgba(255,183,71,.35),transparent 60%),
+ radial-gradient(700px 340px at 96% 0,rgba(45,212,191,.28),transparent 60%),
+ radial-gradient(800px 420px at 50% 110%,rgba(244,114,182,.20),transparent 60%),
+ linear-gradient(180deg,#fff7e8,#fff1f2 55%,#ecfeff)!important}
+
+.sort-bank{border-color:#f59e0b!important;background:linear-gradient(180deg,#fffbeb,#fff7ed)!important}
+.zone{border-width:3px!important}
+.zone[data-zone="this"]{background:linear-gradient(180deg,#bbf7d0,#f0fdf4)!important;border-color:#22c55e!important}
+.zone[data-zone="other"]{background:linear-gradient(180deg,#fde68a,#fffbeb)!important;border-color:#f59e0b!important}
+.zone h4{color:#7c2d12!important;font-size:16px!important}
+.flash{border:2.5px solid #fbbf24!important;background:linear-gradient(180deg,#fff,#fffbeb)!important}
+.flash:nth-child(4n+2){border-color:#2dd4bf!important}.flash:nth-child(4n+3){border-color:#f472b6!important}
+.flash:nth-child(4n){border-color:#60a5fa!important}

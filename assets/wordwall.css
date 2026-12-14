@@ -25,3 +25,24 @@
 .mw-bank{display:flex;flex-wrap:wrap;gap:11px;direction:ltr}
 @media (max-width:640px){.ob-grid{grid-template-columns:repeat(2,1fr)}.mw-sentence{font-size:19px}}
 @media print{.wheel-wrap,.ob-grid{display:none}}
+
+/* ===== English Zone — COLORED storybook edition (2026-12-14) =====
+   Warm colorful illustrated theme in Anas's new drawing style.
+   Visual only: class names, data and game logic unchanged. */
+body{background:
+ radial-gradient(600px 300px at 8% -40px,rgba(255,183,71,.35),transparent 60%),
+ radial-gradient(700px 340px at 96% 0,rgba(45,212,191,.28),transparent 60%),
+ radial-gradient(800px 420px at 50% 110%,rgba(244,114,182,.20),transparent 60%),
+ linear-gradient(180deg,#fff7e8,#fff1f2 55%,#ecfeff)!important}
+
+.wheel-card{background:linear-gradient(180deg,#fffdf7,#fff6e9)!important;border:3px solid #ffb347!important;
+ box-shadow:0 16px 36px rgba(194,65,12,.18)!important}
+.ob-box{background:linear-gradient(145deg,#f97316,#ef4444 60%,#ec4899)!important;border:3px solid #fff7ed;
+ box-shadow:0 8px 0 rgba(154,52,18,.45),0 16px 30px rgba(239,68,68,.28)!important}
+.ob-box:nth-child(6n+2){background:linear-gradient(145deg,#14b8a6,#0284c7 65%,#2563eb)!important}
+.ob-box:nth-child(6n+3){background:linear-gradient(145deg,#f59e0b,#f97316 60%,#eab308)!important}
+.ob-box:nth-child(6n+4){background:linear-gradient(145deg,#a855f7,#ec4899 65%,#f43f5e)!important}
+.ob-box:nth-child(6n+5){background:linear-gradient(145deg,#22c55e,#14b8a6 60%,#06b6d4)!important}
+.ob-box:nth-child(6n){background:linear-gradient(145deg,#3b82f6,#8b5cf6 65%,#d946ef)!important}
+.ob-box.opened{background:linear-gradient(180deg,#fff,#fffbeb)!important;border:3px solid #fbbf24!important;box-shadow:0 6px 0 #fde68a!important}
+.gap-slot{color:#db2777!important;border-bottom-color:#db2777!important;background:#fdf2f8!important}
