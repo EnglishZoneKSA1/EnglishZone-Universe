@@ -15,7 +15,7 @@
 .ob-a{font-size:14px;font-weight:800;color:#15803d;direction:ltr}
 .mw-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
 .mw-sentence{font-size:21px;font-weight:800;direction:ltr;text-align:left;margin:14px 0;line-height:1.6}
-.gap-slot{color:#0f766e;border-bottom:3px solid #0f766e;padding:0 6px}
+.gap-slot{color:#C8102E;border-bottom:3px solid #C8102E;padding:0 6px}
 .mw-bank{display:flex;flex-wrap:wrap;gap:10px}
 .mw-bank .opt{font-size:16px;padding:12px 18px}
 @media (max-width:640px){ .ob-grid{grid-template-columns:repeat(2,1fr)} }

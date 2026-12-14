@@ -13,8 +13,8 @@
 .arc-ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
 .arc-ring circle{fill:none;stroke-width:4}
 .arc-ring .bg{stroke:rgba(255,255,255,.7)}
-.arc-ring .fg{stroke:#0f766e;stroke-linecap:round;transition:stroke-dashoffset .35s}
-.arc-ring span{font-size:12px;font-weight:800;color:#0f766e;background:rgba(255,255,255,.85);
+.arc-ring .fg{stroke:#C8102E;stroke-linecap:round;transition:stroke-dashoffset .35s}
+.arc-ring span{font-size:12px;font-weight:800;color:#C8102E;background:rgba(255,255,255,.85);
   border-radius:999px;padding:2px 6px}
 .arc-ask{margin-top:16px;direction:ltr;text-align:left;background:#fff;border:1px solid #e8e8ed;
   border-radius:20px;padding:18px 20px;box-shadow:0 8px 24px rgba(17,24,39,.05)}

@@ -3,7 +3,7 @@
    buttons, cards and motion. Loaded after the page's own styles. */
 
 :root {
-  --ez-teal: #124b45;
+  --ez-teal: #C8102E;
   --ez-teal-2: #1d7a6c;
   --ez-violet: #6b46c1;
   --ez-cyan: #22d3ee;
@@ -11,7 +11,7 @@
   --ez-line: #e6ddc9;
   --ez-ink: #20302c;
   --ez-muted: #6b7a75;
-  --holo: linear-gradient(120deg, #0f8b7d 0%, #22d3ee 25%, #7c5cff 50%, #22d3ee 75%, #0f8b7d 100%);
+  --holo: linear-gradient(120deg, #0f8b7d 0%, #22d3ee 25%, #C8102E 50%, #22d3ee 75%, #0f8b7d 100%);
   --holo-soft: linear-gradient(135deg, rgba(34, 211, 238, .18), rgba(124, 92, 255, .18));
   --shadow-sm: 0 1px 2px rgba(18, 75, 69, .06), 0 6px 18px rgba(18, 75, 69, .07);
   --shadow-lg: 0 10px 30px rgba(18, 75, 69, .16), 0 2px 6px rgba(18, 75, 69, .08);

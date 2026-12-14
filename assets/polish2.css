@@ -32,7 +32,7 @@
   position: absolute;
   inset: 0 0 auto 0;
   height: 6px;
-  background: linear-gradient(90deg, #0f8b7d, #22d3ee 35%, #7c5cff 70%, #0f8b7d);
+  background: linear-gradient(90deg, #0f8b7d, #22d3ee 35%, #C8102E 70%, #0f8b7d);
   background-size: 220% 100%;
   animation: ez-holo 8s linear infinite;
 }
@@ -98,7 +98,7 @@
   border-radius: 14px !important;
   border: 1px solid rgba(18, 75, 69, .22) !important;
   background: rgba(255, 255, 255, .9) !important;
-  color: #124b45 !important;
+  color: #C8102E !important;
   font-weight: 700 !important;
   padding: 12px 18px !important;
   transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
