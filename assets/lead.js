@@ -248,7 +248,9 @@
   }
 
   var PREVIEW_KEY = "ez_preview_v1";
-  var LOCKED = ["/pdfs/", "/print/", "/w/", ".pdf", ".docx"];
+  var LOCKED = ["/pdfs/", "/print/", "/w/", ".pdf", ".docx",
+                "materials/exam-review/colored/", "materials/exam-review/student/",
+                "materials/final-revision/student/", "revise/student/"];
 
   function inPreview() {
     try { return sessionStorage.getItem(PREVIEW_KEY) === "1"; } catch (e) { return false; }
@@ -334,8 +336,21 @@
     if (!mine) return;
     var cards = document.querySelectorAll('a[href]');
     var hidden = 0;
+    var NUM_KEY = {1:"grade1",2:"grade2",3:"grade3",4:"grade4",5:"grade5",6:"grade6",
+                   7:"inter1",8:"inter2",9:"inter3",10:"sec1",11:"sec2",12:"sec3"};
     Array.prototype.forEach.call(cards, function (a) {
       var href = a.getAttribute("href") || "";
+      var gm = href.match(/materials\/exam-review\/(?:colored|student)\/grade(1[0-2]|[1-9])\.html/);
+      if (gm) {
+        if (NUM_KEY[gm[1]] !== mine) {
+          var holder2 = a.closest(".card, .grade-card, li, .tile") || a;
+          if (holder2 && holder2.style.display !== "none") {
+            holder2.style.display = "none";
+            hidden++;
+          }
+        }
+        return;
+      }
       var keys = Object.keys(GRADE_LABEL);
       for (var i = 0; i < keys.length; i++) {
         var k = keys[i];
