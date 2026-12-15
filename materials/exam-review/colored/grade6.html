@@ -1,1 +1,39 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مراجعة الاختبار النهائي الملونة — الصف 6</title><style>body{margin:0;font-family:Arial,sans-serif;background:#111}header{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;color:#fff}a{background:#e63946;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none}iframe{width:100%;height:calc(100vh - 58px);border:0;background:#fff}</style></head><body><header><strong>مراجعة الاختبار النهائي الملونة — الصف 6</strong><a id="dl" download="Grade6-TopGoal3-Final-Exam-Review-Term1-COLORED.pdf" href="#">تحميل PDF</a></header><iframe id="f"></iframe><script>window.B="";</script><script src="grade6-1.js?v=20261215-2020"></script><script src="grade6-2.js?v=20261215-2020"></script><script src="grade6-3.js?v=20261215-2020"></script><script src="grade6-4.js?v=20261215-2020"></script><script src="grade6-5.js?v=20261215-2020"></script><script src="grade6-6.js?v=20261215-2020"></script><script>const bin=atob(window.B);const arr=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);const url=URL.createObjectURL(new Blob([arr],{type:"application/pdf"}));document.getElementById("f").src=url;document.getElementById("dl").href=url;</script></body></html>
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مراجعة الاختبار النهائي الملونة — الصف 6</title>
+<style>body{margin:0;font-family:Arial,sans-serif;background:#333}header{position:sticky;top:0;z-index:9;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;color:#fff;background:#111}header strong{font-size:15px}.btns{display:flex;gap:8px}a{background:#e63946;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;font-size:14px;white-space:nowrap}a.alt{background:#2a9d8f}#status{color:#fff;text-align:center;padding:18px;font-size:16px}#pages{max-width:900px;margin:0 auto;padding:8px}.page{background:#fff;margin:0 auto 10px;box-shadow:0 2px 10px rgba(0,0,0,.5);min-height:60vh;display:flex;align-items:center;justify-content:center;color:#888}.page canvas{width:100%;height:auto;display:block}</style></head>
+<body><header><strong>مراجعة الاختبار النهائي الملونة — الصف 6</strong><span class="btns"><a class="alt" id="open" target="_blank" href="#">فتح كامل</a><a id="dl" download="Grade6-TopGoal3-Final-Exam-Review-Term1-COLORED.pdf" href="#">تحميل PDF</a></span></header>
+<div id="status">جارٍ تحميل المذكرة… مرّر للأسفل لتصفح كل الصفحات</div><div id="pages"></div>
+<script>window.B="";</script>
+<script src="grade6-1.js?v=20261215-2100"></script>
+<script src="grade6-2.js?v=20261215-2100"></script>
+<script src="grade6-3.js?v=20261215-2100"></script>
+<script src="grade6-4.js?v=20261215-2100"></script>
+<script src="grade6-5.js?v=20261215-2100"></script>
+<script src="grade6-6.js?v=20261215-2100"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function(){
+var status=document.getElementById("status");
+try{
+var bin=atob(window.B);var arr=new Uint8Array(bin.length);
+for(var i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);
+var url=URL.createObjectURL(new Blob([arr],{type:"application/pdf"}));
+document.getElementById("dl").href=url;document.getElementById("open").href=url;
+if(!window.pdfjsLib){status.textContent="اضغط «فتح كامل» أو «تحميل PDF» لعرض كل الصفحات";return;}
+pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+pdfjsLib.getDocument({data:arr.slice()}).promise.then(function(pdf){
+status.textContent="عدد الصفحات: "+pdf.numPages+" — مرّر للأسفل";
+var box=document.getElementById("pages");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);render(+e.target.dataset.n,e.target);}});},{rootMargin:"900px"});
+for(var n=1;n<=pdf.numPages;n++){var d=document.createElement("div");d.className="page";d.dataset.n=n;d.textContent="صفحة "+n;box.appendChild(d);io.observe(d);}
+function render(n,el){pdf.getPage(n).then(function(p){
+var w=Math.min(box.clientWidth-16,900);var vp1=p.getViewport({scale:1});
+var scale=(w/vp1.width)*Math.min(window.devicePixelRatio||1,2);
+var vp=p.getViewport({scale:scale});
+var c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;
+el.textContent="";el.style.minHeight="0";el.appendChild(c);
+p.render({canvasContext:c.getContext("2d"),viewport:vp});
+}).catch(function(){el.textContent="تعذر رسم صفحة "+n;});}
+}).catch(function(){status.textContent="اضغط «فتح كامل» أو «تحميل PDF» لعرض كل الصفحات";});
+}catch(err){status.textContent="اضغط «فتح كامل» أو «تحميل PDF» لعرض كل الصفحات";}
+})();
+</script></body></html>
