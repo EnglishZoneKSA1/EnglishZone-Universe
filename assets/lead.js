@@ -1,6 +1,6 @@
 /* English Zone — first-visit registration gate (lead capture)
  * - shows once per browser (localStorage flag)
- * - validates: 4-part name, Saudi mobile, optional email, service consent, guardian consent
+ * - validates: 4-part name, Saudi mobile, required email, service consent, guardian consent
  * - marketing consent is OPTIONAL and never pre-checked (Saudi PDPL friendly)
  * - sends to window.EZ_LEAD_ENDPOINT when configured; otherwise keeps a local queue
  *   and lets the teacher export it as CSV (privacy: nothing is committed to the repo)
@@ -25,14 +25,14 @@
     return;
   }
 
-  var KEY = "ez_lead_v1";
+  var KEY = "ez_lead_v2";
   var PENDING = "ez_lead_queue_v1";
   var ENDPOINT = (window.EZ_LEAD_ENDPOINT || "").trim();
 
   function stored() {
     try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { return null; }
   }
-  var EZ_COOKIE = "ez_registered";
+  var EZ_COOKIE = "ez_registered_v2";
 
   function setCookie() {
     try {
@@ -48,7 +48,7 @@
 
   function mark(d) {
     try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
-    if (d && d.name && d.phone) setCookie();
+    if (d && d.name && d.phone && d.email && d.grade) setCookie();
   }
   function queue(payload) {
     try {
@@ -99,7 +99,7 @@
           '<input id="ez-name" type="text" placeholder="الاسم الأول - الأب - الجد - العائلة" autocomplete="name"></div>' +
         '<div class="ez-field"><label>رقم الجوال (السعودية) *</label>' +
           '<input id="ez-phone" type="tel" inputmode="numeric" placeholder="05XXXXXXXX" autocomplete="tel"></div>' +
-        '<div class="ez-field"><label>البريد الإلكتروني (اختياري)</label>' +
+        '<div class="ez-field"><label>البريد الإلكتروني *</label>' +
           '<input id="ez-email" type="email" placeholder="name@example.com" autocomplete="email"></div>' +
         '<div class="ez-field"><label>الصف *</label>' +
           '<select id="ez-grade"><option value="">— اختر —</option>' +
@@ -116,7 +116,6 @@
           '<span>لا مانع لديّ من استقبال رسائل دعائية من <b>English Zone</b> وفق الأنظمة المرعية في المملكة العربية السعودية (اختياري — يمكنك إلغاؤه في أي وقت).</span></label>' +
         '<div class="ez-actions">' +
           '<button class="ez-ok" id="ez-send" disabled>ابدأ الآن</button>' +
-          '<button class="ez-later" id="ez-preview">معاينة محدودة</button>' +
         '</div>' +
         '<div class="ez-err" id="ez-err"></div>' +
         '<div class="ez-note">لن نشارك بياناتك مع أي طرف ثالث، ولن نستخدمها إلا للتواصل التعليمي/التسويقي بموافقتك. تحذف بياناتك بطلب واحد.</div>' +
@@ -173,7 +172,8 @@
     }
     if (!phone) return bad("رقم الجوال غير صحيح — اكتبه بهذه الصورة 05XXXXXXXX.");
     if (/^(\d)\1{7}$/.test(phone.slice(1)) || phone === "0500000000") return bad("أدخل رقم جوالك الحقيقي.");
-    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad("البريد الإلكتروني غير صحيح.");
+    if (!email) return bad("اكتب البريد الإلكتروني.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad("البريد الإلكتروني غير صحيح.");
     if (!document.getElementById("ez-grade").value) return bad("اختر صفّك الدراسي.");
     if (!document.getElementById("ez-terms").checked) return bad("يجب الموافقة على سياسة الخصوصية.");
     if (!document.getElementById("ez-guardian").checked) return bad("يجب تأكيد أنك ولي أمر أو أن عمرك ١٨+.");
@@ -431,7 +431,7 @@
     };
     var s = stored();
     var force = /[?&]ezform=1/.test(location.search);
-    var registered = !!((s && s.name && s.phone) || hasCookie());
+    var registered = !!((s && s.name && s.phone && s.email && s.grade) || hasCookie());
     if (registered) { try { sessionStorage.removeItem(PREVIEW_KEY); } catch (e) {} }
     if (inPreview()) lockTools();
     applyGradeScope();
